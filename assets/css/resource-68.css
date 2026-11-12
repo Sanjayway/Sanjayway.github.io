@@ -1,0 +1,55 @@
+
+
+.termly-styles-root-b0aebb { --termly-prompt-padding: 2.5em; box-shadow: rgba(0, 0, 0, 0.25) 0px 0px 35px 0px; padding-top: ; padding-right: ; padding-left: ; padding-bottom: 0px; box-sizing: border-box; max-height: 75vh; border-radius: 5px; display: flex; flex-direction: column; min-height: 0px; overflow-y: auto; }
+
+.termly-styles-root-b0aebb.termly-styles-modal-f41b40 { width: 45.7em; }
+
+.termly-styles-root-b0aebb.termly-styles-compact-af2a7f { --termly-prompt-padding: 1.5em; padding-top: ; padding-right: ; padding-left: ; padding-bottom: 0px; }
+
+.termly-styles-root-b0aebb.termly-styles-compact-af2a7f.termly-styles-modal-f41b40, .termly-styles-root-b0aebb.termly-styles-compact-af2a7f.termly-styles-tooltip-d3b548 { max-width: 392px; width: calc(-40px + 100vw); }
+
+@media screen and (max-width: 36.5em) {
+  .termly-styles-root-b0aebb { padding-bottom: 0px; }
+}
+
+.termly-styles-message-e9e76f { line-height: 1.75; }
+
+.termly-styles-buttons-bb7ad2 { flex-direction: row; display: flex; justify-items: center; justify-content: center; gap: 12px; position: sticky; bottom: 0px; background: inherit; flex-shrink: 0; padding-top: max(var(--termly-prompt-padding)*.6,1.25em); padding-bottom: var(--termly-prompt-padding); z-index: 1; width: auto; }
+
+@media screen and (max-width: 58em) {
+  .termly-styles-buttons-bb7ad2 { flex-direction: row; }
+}
+
+@media screen and (max-width: 36.5em) {
+  .termly-styles-buttons-bb7ad2 { flex-direction: column-reverse; width: 100%; position: sticky; bottom: 0px; box-sizing: border-box; padding: 2.5em; }
+  .termly-styles-buttons-bb7ad2 > * { justify-content: center; }
+  .termly-styles-buttons-bb7ad2.termly-styles-compact-af2a7f { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; flex-direction: column-reverse; margin-top: 1rem; padding: 0 0 var(--termly-prompt-padding); }
+}
+
+.termly-styles-tcfButtons-d6865a { flex-direction: column-reverse; display: flex; justify-items: center; justify-content: center; gap: 12px; position: sticky; bottom: 0px; background: inherit; flex-shrink: 0; padding-top: max(var(--termly-prompt-padding)*.6,1.25em); padding-bottom: var(--termly-prompt-padding); z-index: 1; width: auto; }
+
+@media screen and (max-width: 58em) {
+  .termly-styles-tcfButtons-d6865a { flex-direction: row; }
+}
+
+@media screen and (max-width: 36.5em) {
+  .termly-styles-tcfButtons-d6865a { flex-direction: column-reverse; width: 100%; position: sticky; bottom: 0px; box-sizing: border-box; padding: 2.5em; }
+  .termly-styles-tcfButtons-d6865a > * { justify-content: center; }
+  .termly-styles-tcfButtons-d6865a.termly-styles-compact-af2a7f { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; flex-direction: column-reverse; margin-top: 1rem; padding: 0 0 var(--termly-prompt-padding); }
+}
+
+.termly-styles-button-a4543c { width: 12.86em; max-width: 16em; }
+
+.termly-styles-button-a4543c.termly-styles-compact-af2a7f { width: 8.28em; height: 2.34em; padding: 0px; }
+
+.termly-styles-button-a4543c.termly-styles-compact-af2a7f.termly-styles-modal-f41b40, .termly-styles-button-a4543c.termly-styles-compact-af2a7f.termly-styles-tooltip-d3b548 { width: 32%; }
+
+@media screen and (max-width: 36.5em) {
+  .termly-styles-button-a4543c { min-width: 100%; }
+}
+
+.termly-styles-main-bf5ef8 { max-width: 122.5em; margin: auto; }
+
+.termly-styles-logo-cc6217 { margin-bottom: 15px; }
+
+.termly-styles-logoImage-af4626 { vertical-align: middle; }

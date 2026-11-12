@@ -1,0 +1,19 @@
+
+
+.termly-styles-root-f9c495 { background: var(--termly-theme-mask-background); position: fixed; overflow: auto; width: 100%; height: 100%; top: 0px; left: 0px; z-index: var(--termly-z-index); max-width: none; max-height: none; margin: 0px; padding: 0px; border: 0px; color: inherit; }
+
+.termly-styles-root-f9c495::backdrop { background: rgba(0, 0, 0, 0); }
+
+.termly-styles-preventBodyScroll-caaa62 { overflow: hidden; }
+
+.termly-styles-modal-md-d8dcf1, .termly-styles-modal-xl-e30570 { max-width: 461px; width: 95%; border-radius: 5px; box-shadow: rgba(0, 0, 0, 0.3) 0px 0px 8px; opacity: 0; margin-top: -100px; box-sizing: border-box; background: var(--termly-theme-background-color); }
+
+.termly-styles-modal-md-d8dcf1 { max-width: 645px; }
+
+.termly-styles-modal-xl-e30570 { max-width: 940px; width: 95%; padding: 50px 52px; }
+
+@media only screen and (max-width: 576px) {
+  .termly-styles-modal-xl-e30570 { padding: 0px 0px 25px; }
+}
+
+.termly-styles-consent-banner-fa199d { left: 50%; top: 50%; transform: translate(-50%, -50%); position: fixed; opacity: 0; }

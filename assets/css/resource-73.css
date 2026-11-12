@@ -1,0 +1,17 @@
+
+
+.termly-styles-module-root-cddca8 { display: flex; font-family: Roboto, "Open Sans", Helvetica, Arial; gap: 8px; }
+
+.termly-styles-module-root-cddca8.termly-styles-module-disabled-ca5cf0 { cursor: not-allowed; opacity: 0.5; }
+
+.termly-styles-module-root-cddca8:not(.termly-styles-module-disabled-ca5cf0) { cursor: pointer; }
+
+.termly-styles-module-checkbox-e54be9 { background-color: rgb(255, 255, 255); width: 18px; height: 18px; border: 1px solid rgb(225, 227, 230); border-radius: 3px; display: flex; flex: 0 0 18px; background-repeat: no-repeat; background-position: center center; }
+
+.termly-styles-module-checkbox-e54be9.termly-styles-module-checked-dd6538 { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSI5IiB2aWV3Qm94PSIwIDAgMTIgOSI+CiAgICA8cGF0aCBmaWxsPSIjMDAzQUZBIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02IDE5di0zSDR2NWgxMHYtMkg2eiIgdHJhbnNmb3JtPSJyb3RhdGUoLTQ1IC0xMC42MDcgMTQuNjIxKSIvPgo8L3N2Zz4K"); }
+
+.termly-styles-module-checkbox-e54be9.termly-styles-module-indeterminate-f324e8 { background-image: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iMiIgdmlld0JveD0iMCAwIDEwIDIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xMCAtOC43NDIyOGUtMDdMMTAgMkwxLjc0ODQ2ZS0wNyAyTDAgMEwxMCAtOC43NDIyOGUtMDdaIiBmaWxsPSIjMDAzQUZBIi8+Cjwvc3ZnPgo="); }
+
+.termly-styles-module-input-eb43c7 { display: none; }
+
+.termly-styles-module-label-f2f89a { display: flex; align-items: center; min-width: 0px; }

@@ -1,0 +1,58 @@
+
+
+[_nghost-ng-c383138374] { display: block; }
+
+.gw-banner[_ngcontent-ng-c383138374] { position: relative; width: 100%; height: 95svh; overflow: hidden; background: rgb(16, 18, 35); }
+
+.gw-banner__video[_ngcontent-ng-c383138374] { position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+
+.gw-banner__video--fallback[_ngcontent-ng-c383138374] { background: rgb(21, 23, 46); }
+
+.gw-banner__scrim[_ngcontent-ng-c383138374] { position: absolute; inset: 0px; pointer-events: none; }
+
+.gw-banner__content[_ngcontent-ng-c383138374] { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: clamp(0.75rem, 2.5vh, 1.4375rem); height: 100%; max-width: 73.5rem; margin: 0px auto; padding: 0px; box-sizing: border-box; }
+
+.gw-banner__intro[_ngcontent-ng-c383138374] { display: flex; flex-direction: column; align-items: flex-start; gap: clamp(0.75rem, 2.5vh, 1.4375rem); }
+
+.gw-banner__title[_ngcontent-ng-c383138374] { margin: 0px; font-family: "Plus Jakarta Sans", sans-serif; font-weight: 700; font-size: clamp(2rem, min(5.5vw, 10.5vh), 5rem); line-height: normal; color: rgb(255, 255, 255); max-width: 525px; }
+
+.gw-banner__subtitle[_ngcontent-ng-c383138374] { margin: 0px; font-family: Inter, sans-serif; font-weight: 400; font-size: 16px; line-height: 1.5; color: rgb(255, 255, 255); max-width: 525px; }
+
+.gw-banner__cta[_ngcontent-ng-c383138374] { display: inline-flex; align-items: center; justify-content: center; min-width: 102px; padding: 16px 24px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 8px; background: rgb(12, 240, 187); color: rgb(2, 49, 38); font-family: "Plus Jakarta Sans", sans-serif; font-weight: 600; font-size: 16px; line-height: 1.25; cursor: pointer; }
+
+.gw-banner__trust[_ngcontent-ng-c383138374] { display: flex; align-items: center; gap: 12px; }
+
+.gw-banner__trust-avatars[_ngcontent-ng-c383138374] { display: grid; grid-template-columns: max-content; grid-template-rows: max-content; width: 51px; height: 32px; }
+
+.gw-banner__trust-avatar[_ngcontent-ng-c383138374] { grid-area: 1 / 1; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; box-sizing: border-box; display: block; }
+
+.gw-banner__trust-avatar--1[_ngcontent-ng-c383138374] { margin-left: 0px; z-index: 3; }
+
+.gw-banner__trust-avatar--2[_ngcontent-ng-c383138374] { margin-left: 9px; z-index: 2; }
+
+.gw-banner__trust-avatar--3[_ngcontent-ng-c383138374] { margin-left: 19px; z-index: 1; }
+
+.gw-banner__trust-text[_ngcontent-ng-c383138374] { margin: 0px; font-family: Inter, sans-serif; font-weight: 600; font-size: 14px; line-height: 1.5; color: rgb(255, 255, 255); width: 107px; }
+
+.gw-banner__trust-muted[_ngcontent-ng-c383138374] { font-weight: 600; color: inherit; }
+
+@media (max-width: 1200px) {
+  .gw-banner__content[_ngcontent-ng-c383138374] { padding: 0px 3.75rem; }
+}
+
+@media (max-width: 768px) {
+  .gw-banner[_ngcontent-ng-c383138374] { display: flex; flex-direction: column; align-items: stretch; gap: 24px; height: auto; padding: 40px 20px; background: rgb(255, 255, 255); overflow: visible; }
+  .gw-banner__video[_ngcontent-ng-c383138374] { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 335 / 339; object-fit: cover; object-position: center center; order: 2; }
+  .gw-banner__scrim[_ngcontent-ng-c383138374] { display: none; }
+  .gw-banner__content[_ngcontent-ng-c383138374] { display: contents; height: auto; max-width: none; padding: 0px; }
+  .gw-banner__intro[_ngcontent-ng-c383138374] { order: 1; gap: 20px; width: 100%; }
+  .gw-banner__title[_ngcontent-ng-c383138374] { font-size: 32px; font-weight: 700; color: rgb(21, 23, 46); max-width: 301px; }
+  .gw-banner__subtitle[_ngcontent-ng-c383138374] { font-size: 14px; line-height: 1.5; color: rgb(85, 89, 99); max-width: none; }
+  .gw-banner__cta[_ngcontent-ng-c383138374] { order: 3; width: 100%; height: 52px; padding: 16px 24px; }
+  .gw-banner__trust[_ngcontent-ng-c383138374] { order: 4; width: 100%; }
+  .gw-banner__trust-avatars[_ngcontent-ng-c383138374] { width: 70px; }
+  .gw-banner__trust-avatar--2[_ngcontent-ng-c383138374] { margin-left: 19px; }
+  .gw-banner__trust-avatar--3[_ngcontent-ng-c383138374] { margin-left: 38px; }
+  .gw-banner__trust-text[_ngcontent-ng-c383138374] { width: auto; color: rgb(21, 23, 46); white-space: nowrap; }
+  .gw-banner__trust-muted[_ngcontent-ng-c383138374] { font-weight: 500; color: rgb(85, 89, 99); }
+}

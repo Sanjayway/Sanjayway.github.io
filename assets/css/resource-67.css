@@ -1,0 +1,47 @@
+
+
+.termly-styles-termly-tooltip-c26ee2, .termly-styles-termly-stretch-c62824, .termly-styles-termly-banner-e1ed59 { display: block; border-radius: 5px; box-sizing: border-box; opacity: 1; position: fixed; z-index: var(--termly-z-index); border-width: 0px; margin: 1.667em; }
+
+@media screen and (max-width: 46em) {
+  .termly-styles-standard-b726f8.termly-styles-termly-tooltip-c26ee2, .termly-styles-standard-b726f8.termly-styles-termly-stretch-c62824, .termly-styles-standard-b726f8.termly-styles-termly-banner-e1ed59 { border-radius: 0px; max-width: 100vw; left: 0px; right: 0px; width: 100% !important; margin: 0px !important; }
+}
+
+.termly-styles-top-a9b7ed.termly-styles-termly-stretch-c62824, .termly-styles-top-a9b7ed.termly-styles-termly-banner-e1ed59 { top: 0px; }
+
+.termly-styles-bottom-d26761.termly-styles-termly-stretch-c62824, .termly-styles-bottom-d26761.termly-styles-termly-banner-e1ed59 { bottom: 0px; }
+
+.termly-styles-termly-stretch-c62824 .termly-styles-logo-c34670, .termly-styles-termly-banner-e1ed59 .termly-styles-logo-c34670 { justify-content: left; }
+
+@media screen and (max-width: 58em) {
+  .termly-styles-termly-stretch-c62824 .termly-styles-logo-c34670, .termly-styles-termly-banner-e1ed59 .termly-styles-logo-c34670 { justify-content: center; }
+}
+
+.termly-styles-termly-stretch-c62824 .termly-styles-content-fcefe4, .termly-styles-termly-banner-e1ed59 .termly-styles-content-fcefe4 { display: flex; flex: 1 1 0%; align-items: center; }
+
+@media screen and (max-width: 58em) {
+  .termly-styles-termly-stretch-c62824 .termly-styles-content-fcefe4, .termly-styles-termly-banner-e1ed59 .termly-styles-content-fcefe4 { flex-direction: column; }
+}
+
+.termly-styles-termly-stretch-c62824 .termly-styles-message-d6c726, .termly-styles-termly-banner-e1ed59 .termly-styles-message-d6c726 { margin-right: 2em; margin-bottom: var(--termly-prompt-padding); }
+
+@media screen and (max-width: 58em) {
+  .termly-styles-termly-stretch-c62824 .termly-styles-message-d6c726, .termly-styles-termly-banner-e1ed59 .termly-styles-message-d6c726 { margin-right: 0px; margin-bottom: 0px; }
+}
+
+.termly-styles-termly-banner-e1ed59 { border-width: 0px; max-width: 1408px; left: 0px; right: 0px; margin-left: auto; margin-right: auto; }
+
+@media only screen and (max-width: 70em) {
+  .termly-styles-termly-banner-e1ed59 { width: calc(100% - 20px); margin: 10px; }
+}
+
+.termly-styles-termly-stretch-c62824 { border-radius: 0px; max-width: 100vw; left: 0px; right: 0px; width: 100% !important; margin: 0px !important; }
+
+.termly-styles-termly-tooltip-c26ee2 { width: 45.7em; }
+
+.termly-styles-termly-tooltip-c26ee2.termly-styles-top_left-a763e6 { top: 0px; left: 0px; }
+
+.termly-styles-termly-tooltip-c26ee2.termly-styles-top_right-f0c2ab { top: 0px; right: 0px; }
+
+.termly-styles-termly-tooltip-c26ee2.termly-styles-bottom_left-c53472 { left: 0px; bottom: 0px; }
+
+.termly-styles-termly-tooltip-c26ee2.termly-styles-bottom_right-e3477a { right: 0px; bottom: 0px; }

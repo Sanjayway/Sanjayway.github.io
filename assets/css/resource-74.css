@@ -1,0 +1,31 @@
+
+
+.termly-styles-module-primary-ce76ad { color: rgb(70, 114, 255); }
+
+.termly-styles-module-secondary-d6427d { color: rgb(0, 201, 153); }
+
+.termly-styles-module-dangerous-e5b0e2 { color: rgb(237, 116, 116); }
+
+.termly-styles-module-root-ffccfb { font-size: 0.875em; font-family: Roboto, "Open Sans", Helvetica, Arial; }
+
+.termly-styles-module-root-ffccfb.termly-styles-module-disabled-ac2364 { opacity: 0.5; cursor: not-allowed; }
+
+.termly-styles-module-root-ffccfb:not(.termly-styles-module-disabled-ac2364) { cursor: pointer; }
+
+.termly-styles-module-outline-bdc972 { border-width: 1px; border-radius: 3px; border-style: solid; background: rgb(255, 255, 255); padding: 0.625em 2em; }
+
+.termly-styles-module-outline-bdc972.termly-styles-module-primary-ce76ad { border-color: rgb(70, 114, 255); }
+
+.termly-styles-module-outline-bdc972.termly-styles-module-secondary-d6427d { border-color: rgb(0, 201, 153); }
+
+.termly-styles-module-outline-bdc972.termly-styles-module-dangerous-e5b0e2 { border-color: rgb(237, 116, 116); }
+
+.termly-styles-module-solid-b00f91 { border-width: 1px; border-radius: 3px; border-style: solid; color: rgb(255, 255, 255); padding: 0.625em 2em; }
+
+.termly-styles-module-solid-b00f91.termly-styles-module-primary-ce76ad { border-color: rgb(70, 114, 255); background: rgb(70, 114, 255); }
+
+.termly-styles-module-solid-b00f91.termly-styles-module-secondary-d6427d { border-color: rgb(0, 201, 153); background: rgb(0, 201, 153); }
+
+.termly-styles-module-solid-b00f91.termly-styles-module-dangerous-e5b0e2 { border-color: rgb(237, 116, 116); background: rgb(237, 116, 116); }
+
+.termly-styles-module-text-ae2608 { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: rgba(0, 0, 0, 0); padding: 0px; }

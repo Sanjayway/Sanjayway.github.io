@@ -1,0 +1,15 @@
+
+
+.termly-styles-module-root-d77b78 { display: flex; font-family: Roboto, "Open Sans", Helvetica, Arial; gap: 5px; }
+
+.termly-styles-module-root-d77b78.termly-styles-module-disabled-d22685 { cursor: not-allowed; }
+
+.termly-styles-module-root-d77b78:not(.termly-styles-module-disabled-d22685) { cursor: pointer; }
+
+.termly-styles-module-input-e90247 { display: none; }
+
+.termly-styles-module-radio-b98f11 { width: 15px; height: 15px; border-radius: 9px; border: 1px solid rgb(206, 208, 218); background-image: linear-gradient(to top, rgb(242, 244, 251), rgb(254, 255, 255)); display: flex; justify-content: center; align-items: center; }
+
+.termly-styles-module-radio-b98f11.termly-styles-module-checked-f2e5c0 .termly-styles-module-radio__inner-e3c9ef { width: 7px; height: 7px; border-radius: 4px; background-color: rgb(35, 158, 235); }
+
+.termly-styles-module-radio-b98f11.termly-styles-module-disabled-d22685 { opacity: 0.5; }

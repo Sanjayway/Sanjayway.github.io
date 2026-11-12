@@ -1,0 +1,364 @@
+
+
+.landing-header-container[_ngcontent-ng-c3796730745] { background-color: rgb(255, 255, 255); z-index: 10; position: sticky; top: 0px; overflow: visible; }
+
+@media (min-width: 992px) {
+  .landing-header-container[_ngcontent-ng-c3796730745] { top: var(--fifa-banner-h, 0px); }
+}
+
+.landing-header-container.light-header[_ngcontent-ng-c3796730745] { z-index: 100; }
+
+.landing-header-container.animate-bg[_ngcontent-ng-c3796730745] { transition: background-color 0.2s; }
+
+.header-mondee[_ngcontent-ng-c3796730745] { display: flex; align-items: center; justify-content: space-between; padding: 20px 0px; box-sizing: border-box; gap: 65px; max-width: 1080px; text-align: left; font-size: 14px; color: var(--black); margin: 0px auto; }
+
+.header-mondee[_ngcontent-ng-c3796730745] .mondee-logo[_ngcontent-ng-c3796730745] { width: 155px; }
+
+.header-items-block[_ngcontent-ng-c3796730745] { display: flex; align-items: center; justify-content: space-between; padding: 20px 0px 40px; box-sizing: border-box; gap: 20px; max-width: 1180px; text-align: left; font-size: 14px; color: var(--black); margin: 0px auto; position: relative; overflow: visible; }
+
+.header-items-block[_ngcontent-ng-c3796730745] .way-logo[_ngcontent-ng-c3796730745] { display: inline-block; width: 104px; height: 31px; object-fit: contain; }
+
+.header-items-block[_ngcontent-ng-c3796730745] .way-white-logo[_ngcontent-ng-c3796730745] { display: none; }
+
+.header-items-block[_ngcontent-ng-c3796730745] .way-red-logo[_ngcontent-ng-c3796730745] { display: block; }
+
+.new-tag[_ngcontent-ng-c3796730745] { display: inline-block; background: rgb(231, 254, 248); border-radius: 52px; color: rgb(5, 97, 76); font-size: 12px; margin-left: 3px; position: relative; top: 2px; left: -2px; padding: 0px 5px !important; border-bottom-width: medium !important; border-bottom-style: none !important; border-bottom-color: currentcolor !important; }
+
+.menu-items-block[_ngcontent-ng-c3796730745] { display: flex; align-items: center; justify-content: flex-start; gap: 8px; padding: 0px; box-sizing: border-box; max-width: 100%; overflow-x: auto; scroll-behavior: smooth; scrollbar-width: none; }
+
+.menu-items-block[_ngcontent-ng-c3796730745]::-webkit-scrollbar { display: none; }
+
+.menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745] { font-family: var(--inter-400); color: var(--black); cursor: pointer; white-space: nowrap; font-size: 14px; padding: 0px 4px; display: flex; align-items: center; height: 100%; position: relative; }
+
+.menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745] span[_ngcontent-ng-c3796730745] { position: relative; display: inline-block; vertical-align: baseline; }
+
+.menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745] { font-family: var(--inter-500); }
+
+.menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745] span[_ngcontent-ng-c3796730745] { display: inline-block; vertical-align: baseline; }
+
+.menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745]::after { content: ""; position: absolute; bottom: -40px; left: 4px; right: 12px; height: 2px; background-color: rgb(12, 240, 187); }
+
+@media (hover: hover) {
+  .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:hover { color: var(--black); text-decoration: none; font-family: var(--inter-500); }
+  .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:hover::after { content: ""; position: absolute; bottom: -40px; left: 4px; right: 12px; height: 2px; background-color: rgb(32, 204, 122); }
+}
+
+@media screen and (max-width: 767px) and (hover: hover) {
+  .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:hover { font-family: var(--inter-500); }
+}
+
+.new-tag[_ngcontent-ng-c3796730745] { margin-left: 4px; vertical-align: middle; display: inline-block; border-radius: 52px; background: var(--Surface-Teal-Green-Subtle, color(display-p3 .9059 .9961 .9725)); overflow: hidden; color: var(--Text-Additional-Green-Default, color(display-p3 .0196 .3804 .298)); text-align: center; text-overflow: ellipsis; font-family: var(--Font-Family-Paragraph, Inter); font-size: 10px; font-style: normal; font-weight: 500; max-width: 38px; max-height: 15px; line-height: 13px; padding: 0px 6px !important; border: 1px solid var(--Stroke-Border-Green-1, color(display-p3 .8078 .9922 .949)) !important; }
+
+.refer-earn-btn-sm[_ngcontent-ng-c3796730745] { display: none; width: 160px; color: rgb(32, 204, 122); border: 1px solid rgb(32, 204, 122); border-radius: 18px; padding: 8px 14px 8px 40px; font-family: var(--inter-500); font-size: 12px; background: url("https://www.way.com/assets/images/parking/parking-homepage-sprite.png") -100px -88px / 132px 127px no-repeat; }
+
+.fifa-tag-sm[_ngcontent-ng-c3796730745] { display: none; width: 160px; overflow: hidden; }
+
+.fifa-tag-sm[_ngcontent-ng-c3796730745] dotlottie-player[_ngcontent-ng-c3796730745] { display: block; width: 100%; height: 100%; }
+
+.right-menu-items-block[_ngcontent-ng-c3796730745] { display: flex; align-items: center; }
+
+.right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { cursor: pointer; border: 0px; padding: 12px 20px; background-color: var(--way-light-green); border-radius: 20px; overflow: hidden; display: flex; flex-direction: row; align-items: center; justify-content: center; white-space: nowrap; font-size: 14px; color: var(--black); font-family: var(--inter-500); margin-right: 12px; }
+
+.cart-btn-container[_ngcontent-ng-c3796730745] { display: flex; align-items: center; justify-content: center; padding: 8px; border-radius: 4px; transition: background-color 0.2s; }
+
+.cart-btn-container[_ngcontent-ng-c3796730745] .show-cart-btn[_ngcontent-ng-c3796730745] { transition: transform 0.2s; }
+
+.cart-btn-container[_ngcontent-ng-c3796730745]:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+.cart-btn-container[_ngcontent-ng-c3796730745]:hover .show-cart-btn[_ngcontent-ng-c3796730745] { transform: scale(1.1); }
+
+.show-cart-btn[_ngcontent-ng-c3796730745] { min-width: 20px; height: 24px; background: url("https://www.way.com/assets/images/parking/parking-homepage-sprite.png") -10px -4px / 132px 127px no-repeat; border: 0px; position: relative; padding: 0px; }
+
+.show-cart-btn[_ngcontent-ng-c3796730745] span[_ngcontent-ng-c3796730745] { color: rgb(255, 255, 255); font-family: Inter; font-size: 8px; font-style: normal; font-weight: 500; line-height: 1.5; border-radius: 7px; border: 1px solid rgb(255, 253, 253); background: var(--Way-Red, #E71346); width: 14px; height: 14px; display: block; position: absolute; top: -4px; right: -6px; }
+
+.profile-btn[_ngcontent-ng-c3796730745] { width: 31px; height: 18px; background: url("https://www.way.com/assets/images/parking/parking-homepage-sprite.png") -34px -7px / 132px 127px no-repeat; border: 0px; cursor: pointer; }
+
+.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] { position: relative; display: flex; align-items: center; }
+
+.menu-list-container[_ngcontent-ng-c3796730745] { display: none; }
+
+.dropdown-menu[_ngcontent-ng-c3796730745] { position: absolute; top: 100%; left: 0px; z-index: 1000; display: none; float: left; min-width: 10rem; padding: 0.5rem 0px; margin: 0.125rem 0px 0px; font-size: 1rem; color: rgb(33, 37, 41); text-align: left; list-style: none; background-color: rgb(255, 255, 255); background-clip: padding-box; border: 1px solid rgba(0, 0, 0, 0.15); border-radius: 0.25rem; }
+
+.dropdown-menu.show[_ngcontent-ng-c3796730745] { display: block; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] { position: absolute; width: 240px; max-height: calc(-88px + 100vh); z-index: 1000; border: 1px solid var(--gainsboro); padding: 20px 0px; overflow-y: auto; overscroll-behavior: contain; box-shadow: rgba(16, 24, 40, 0.08) 0px 6px 15px -2px, rgba(16, 24, 40, 0.08) 0px 6px 15px -2px; scrollbar-width: thin; scrollbar-color: var(--Icon-Disable, #BDC0C6) #FFF; left: auto !important; right: 0px !important; top: 15px !important; transform: translateY(29px) !important; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] { padding: 0px; margin: 0px; list-style: none; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745]:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745] { padding: 12px 32px; color: var(--Text-Secondary, #555963); white-space: nowrap; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745] a[_ngcontent-ng-c3796730745] { color: inherit; text-decoration: none; display: block; white-space: nowrap; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745] { font-family: var(--Font-Family-Paragraph, Inter); font-size: 14px; font-style: normal; font-weight: 500; line-height: 140%; cursor: pointer; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745]:hover { background-color: var(--Surface-Oxford-blue-Subtle, #F1F2FB); }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.refer-earn[_ngcontent-ng-c3796730745] { display: flex; align-items: center; justify-content: space-around; border-radius: 8px; border: 1px solid var(--Stroke-Border-Green-1, #CEFDF2); background: radial-gradient(332.65% 138.52% at 100% 0%, rgba(0, 255, 196, 0.12), rgba(255, 255, 255, 0.2) 24%, rgba(255, 255, 255, 0.2) 63.33%, rgba(181, 255, 238, 0.2)), rgb(255, 255, 255); padding: 16px; color: var(--Text-Primary, #15172E); font-family: var(--Font-Family-Heading, "Plus Jakarta Sans"); font-size: 14px; font-style: normal; font-weight: 600; line-height: 140%; margin-top: 20px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.refer-earn-link[_ngcontent-ng-c3796730745] { margin-bottom: 20px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] .refer-icon[_ngcontent-ng-c3796730745] { background: url("https://www.way.com/assets/images/header/header-redesign-sprite.png") -181px -33px / 245px 64px no-repeat; width: 23px; height: 19px; display: inline-block; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] .refer-earn-right-arrow[_ngcontent-ng-c3796730745] { display: none; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] .menu-category-blck[_ngcontent-ng-c3796730745] { padding: 20px 0px; border-top: 1px solid rgb(233, 234, 236); }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] .menu-category-blck.not-logged-in-vert-cat[_ngcontent-ng-c3796730745] { border-top-width: medium; border-top-style: none; border-top-color: currentcolor; padding-top: 0px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] .menu-category-blck.logout-cat[_ngcontent-ng-c3796730745] { padding-bottom: 0px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] .menu-category-blck.logout-cat[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745] { color: var(--Text-Tertiary, #717683); font-weight: 400; text-decoration: underline; }
+
+@media screen and (max-width: 425px) {
+  .header-items-block[_ngcontent-ng-c3796730745] { max-width: 100%; padding: 15px; }
+  .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { display: none; }
+}
+
+@media screen and (min-width: 425px) and (max-width: 767px) {
+  .header-items-block[_ngcontent-ng-c3796730745] { max-width: 100%; padding: 20px; }
+  .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { display: none; }
+}
+
+@media screen and (min-width: 767px) and (max-width: 1200px) {
+  .header-items-block[_ngcontent-ng-c3796730745] { max-width: 610px; }
+}
+
+@media screen and (max-width: 1279px) {
+  .header-items-block[_ngcontent-ng-c3796730745] .fifa-tag-sm[_ngcontent-ng-c3796730745], .header-items-block[_ngcontent-ng-c3796730745] .refer-earn-btn-sm[_ngcontent-ng-c3796730745] { display: block; grid-area: 1 / 2 / auto / 3; justify-self: flex-end; }
+}
+
+@media screen and (min-width: 767px) and (max-width: 1279px) {
+  .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { padding: 8px 20px; }
+}
+
+@media (min-width: 1px) and (max-width: 1279px) {
+  .header-mondee[_ngcontent-ng-c3796730745] { padding: 20px 0px 20px 14px; }
+  .header-items-block[_ngcontent-ng-c3796730745] { display: grid; grid-template-columns: 0.5fr 1.5fr auto; gap: 30px 12px; }
+  .header-items-block[_ngcontent-ng-c3796730745] .way-logo[_ngcontent-ng-c3796730745] { grid-area: 1 / 1 / auto / 2; max-width: 83px; height: 25px; width: auto; object-fit: contain; }
+  .header-items-block[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] { grid-area: 2 / 1 / auto / 4; padding-bottom: 10px; overflow-x: auto; }
+  .header-items-block[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745] { color: var(--Text-Negative-Secondary, #D3D5D9); text-align: center; font-family: var(--Font-Family-Paragraph, Inter); font-size: 12px; font-style: normal; font-weight: 400; line-height: 150%; padding-left: 15px; padding-right: 15px; }
+  .header-items-block[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:first-child { padding-left: 0px; }
+  .header-items-block[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] { grid-area: 1 / 3 / auto / 4; justify-self: flex-end; }
+}
+
+@media (min-width: 1px) and (max-width: 1200px) {
+  .header-items-block[_ngcontent-ng-c3796730745] { max-width: 1100px; }
+}
+
+@media (min-width: 1px) and (max-width: 1160px) {
+  .header-items-block[_ngcontent-ng-c3796730745] { max-width: 960px; }
+}
+
+@media (min-width: 1px) and (max-width: 1024px) {
+  .header-items-block[_ngcontent-ng-c3796730745] { max-width: 610px; padding: 15px 20px 10px !important; }
+}
+
+.transparent-header[_ngcontent-ng-c3796730745] { background-color: transparent; overflow: visible !important; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] { max-width: 1176px; position: relative; padding: 20px 0px 12px; overflow: visible !important; }
+
+@media screen and (max-width: 767px) {
+  .transparent-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] { padding: 15px 20px; }
+}
+
+.transparent-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-logo[_ngcontent-ng-c3796730745] { width: 104px; height: 31px; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-white-logo[_ngcontent-ng-c3796730745] { display: block; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-red-logo[_ngcontent-ng-c3796730745] { display: none; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] { column-gap: 20px; position: relative; overflow: visible !important; }
+
+@media screen and (max-width: 767px) {
+  .transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] { overflow: auto !important; }
+}
+
+.transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745] { color: rgb(211, 213, 217); padding: 0px; display: flex; align-items: center; height: 100%; position: relative; overflow: visible !important; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745] { color: rgb(255, 255, 255); }
+
+.transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745]::after { content: ""; position: absolute; bottom: -24px; left: 0px; right: 0px; height: 2px; background-color: rgb(12, 240, 187); z-index: 10001; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:hover::after { content: ""; position: absolute; bottom: -24px; left: 0px; right: 0px; height: 2px; background-color: rgb(12, 240, 187); z-index: 10001; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { width: 129px; height: 44px; text-align: center; color: rgb(255, 255, 255); border-radius: 6px; border: 1px solid transparent; background-color: rgba(12, 240, 187, 0.06); position: relative; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745]::before { content: ""; position: absolute; inset: 0px; border-radius: 6px; padding: 1px; background: linear-gradient(to right, rgb(33, 138, 103), rgb(90, 163, 178)); mask: linear-gradient(rgb(255, 255, 255) 0px, rgb(255, 255, 255) 0px) content-box exclude, linear-gradient(rgb(255, 255, 255) 0px, rgb(255, 255, 255) 0px); }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .download-icon[_ngcontent-ng-c3796730745] { width: 20px; height: 20px; display: inline-block; cursor: pointer; background: url("https://www.way.com/assets/images/header/download-white-arrow.png") 0% 0% / contain no-repeat; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .slide-down[_ngcontent-ng-c3796730745] { animation: 0.3s ease 0s 1 normal forwards running _ngcontent-ng-c3796730745_slideDown; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .cart-btn-container[_ngcontent-ng-c3796730745] { padding-top: 6.5px; padding-bottom: 6.5px; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .show-cart-btn[_ngcontent-ng-c3796730745] { background: url("../images/services-sprite.webp") -18px -18px / 454px 282px no-repeat; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .show-cart-btn[_ngcontent-ng-c3796730745] span[_ngcontent-ng-c3796730745] { width: 15px; height: 15px; color: rgb(21, 23, 46); background-color: rgb(12, 240, 187); border: 0px; line-height: 14px; font-size: 10px; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] { padding: 6.5px 8px; border-radius: 4px; transition: background-color 0.2s; cursor: pointer; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { transition: transform 0.2s; }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745]:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745]:hover .profile-btn[_ngcontent-ng-c3796730745] { transform: scale(1.1); }
+
+.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { width: 34px; height: 22px; background: url("../images/services-sprite.webp") -58px -18px / 454px 282px no-repeat; }
+
+.light-header[_ngcontent-ng-c3796730745] { overflow: visible !important; }
+
+.light-header[_ngcontent-ng-c3796730745]::before { content: ""; width: 100%; height: 1px; background-color: rgb(233, 234, 236); position: absolute; bottom: 0px; left: 0px; right: 0px; z-index: 1; }
+
+@media screen and (max-width: 767px) {
+  .light-header[_ngcontent-ng-c3796730745]::before { display: none; }
+}
+
+.light-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] { max-width: 1176px; padding: 20px 0px 12px; position: relative; overflow: visible !important; }
+
+@media screen and (max-width: 767px) {
+  .light-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] { padding: 15px 20px; margin-bottom: 0px; }
+}
+
+.light-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] > a[_ngcontent-ng-c3796730745]:first-child { flex-shrink: 0; }
+
+.light-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-logo[_ngcontent-ng-c3796730745] { width: 104px; height: 31px; }
+
+.light-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-white-logo[_ngcontent-ng-c3796730745] { display: none; }
+
+.light-header[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-red-logo[_ngcontent-ng-c3796730745] { display: block; }
+
+.light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] { column-gap: 20px; position: relative; overflow: visible !important; }
+
+@media screen and (max-width: 767px) {
+  .light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] { overflow: scroll !important; }
+}
+
+.light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745] { color: rgb(113, 118, 131); padding: 0px; display: flex; align-items: center; height: 100%; position: relative; overflow: visible !important; }
+
+.light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745] { color: rgb(21, 23, 46); }
+
+.light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745]::after { content: ""; position: absolute; bottom: -24px; left: 0px; right: 0px; height: 2px; background-color: rgb(0, 248, 180); z-index: 10001; }
+
+@media screen and (max-width: 767px) {
+  .light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745]::after { bottom: -10px; }
+}
+
+.light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:hover::after { content: ""; position: absolute; bottom: -24px; left: 0px; right: 0px; height: 2px; background-color: rgb(0, 248, 180); z-index: 10001; }
+
+@media screen and (max-width: 767px) {
+  .light-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item[_ngcontent-ng-c3796730745]:hover::after { bottom: -10px; }
+}
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { width: 129px; height: 44px; text-align: center; color: rgb(21, 23, 46); font-family: "Plus Jakarta Sans"; font-weight: 600; border-radius: 6px; border: 1px solid rgb(196, 235, 240); background: linear-gradient(273deg, rgb(225, 246, 251) 3.14%, rgb(225, 248, 247) 46.87%, rgb(225, 249, 245) 82.84%, rgb(215, 240, 248) 127.81%); position: relative; }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745]::before { content: ""; position: absolute; inset: 0px; border-radius: 6px; padding: 1px; mask: linear-gradient(rgb(255, 255, 255) 0px, rgb(255, 255, 255) 0px) content-box exclude, linear-gradient(rgb(255, 255, 255) 0px, rgb(255, 255, 255) 0px); }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .download-icon[_ngcontent-ng-c3796730745] { width: 20px; height: 20px; display: inline-block; cursor: pointer; background: url("https://www.way.com/assets/images/header/download-white-arrow.png") 0% 0% / contain no-repeat; }
+
+@keyframes _ngcontent-ng-c3796730745_slideDown { 
+  0% { transform: translateY(-100%); opacity: 0; }
+  100% { transform: translateY(0px); opacity: 1; }
+}
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .slide-down[_ngcontent-ng-c3796730745] { animation: 0.3s ease 0s 1 normal forwards running _ngcontent-ng-c3796730745_slideDown; }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .cart-btn-container[_ngcontent-ng-c3796730745]:hover { background: var(--Surface-Oxford-blue-Subtle, color(display-p3 .9451 .949 .9765)); }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .cart-btn-container[_ngcontent-ng-c3796730745]:hover .show-cart-btn[_ngcontent-ng-c3796730745] { transform: scale(1.1); }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .show-cart-btn[_ngcontent-ng-c3796730745] { background: url("../images/mileage-tracker-header.webp") -10px -12px / 267px 72px no-repeat; width: 20px; height: 21px; }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .show-cart-btn[_ngcontent-ng-c3796730745] span[_ngcontent-ng-c3796730745] { width: 15px; height: 15px; color: rgb(255, 255, 255); background-color: rgb(28, 30, 33); border: 0px; line-height: 14px; font-size: 10px; }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] { padding: 8px; border-radius: 4px; transition: background-color 0.2s; cursor: pointer; }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { transition: transform 0.2s; }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745]:hover { background: var(--Surface-Oxford-blue-Subtle, color(display-p3 .9451 .949 .9765)); }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745]:hover .profile-btn[_ngcontent-ng-c3796730745] { transform: scale(1.1); }
+
+.light-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { background: url("../images/mileage-tracker-header.webp") -38px -12px / 267px 72px no-repeat; width: 34px; height: 20px; }
+
+@media screen and (min-width: 768px) {
+  .auto-repair-header[_ngcontent-ng-c3796730745] .show-cart-btn[_ngcontent-ng-c3796730745] span[_ngcontent-ng-c3796730745] { background: var(--Surface-Dark, #1c1e21); border-color: rgb(255, 255, 255); border-radius: 52px; font-size: 10px; }
+}
+
+.compact-mobile[_ngcontent-ng-c3796730745] .nav-search-btn[_ngcontent-ng-c3796730745] { display: none; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 7px; border: 0px; border-radius: 4px; background-color: transparent; cursor: pointer; box-sizing: border-box; }
+
+.compact-mobile[_ngcontent-ng-c3796730745] .nav-search-icon[_ngcontent-ng-c3796730745] { width: 16px; height: 16px; display: block; background: url("https://www.way.com/assets/images/services/rm/landing/hero-search-icon.svg") center center / contain no-repeat; }
+
+@media screen and (max-width: 767px) {
+  .compact-mobile[_ngcontent-ng-c3796730745]::before { display: block; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] { grid-template-columns: auto 1fr auto; padding: 12px 20px !important; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .header-items-block[_ngcontent-ng-c3796730745] .way-logo[_ngcontent-ng-c3796730745] { width: auto; height: 31px; max-width: none; object-fit: contain; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] { display: none; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .nav-search-btn[_ngcontent-ng-c3796730745] { display: flex; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] { gap: 4px; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .get-way-app-btn[_ngcontent-ng-c3796730745] { margin-right: 0px; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .cart-btn-container[_ngcontent-ng-c3796730745], .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] { padding: 7px; box-sizing: border-box; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .cart-btn-container[_ngcontent-ng-c3796730745] { width: 32px; height: 32px; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] { padding: 6px 7px; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { display: block; height: 20px; }
+  .compact-mobile[_ngcontent-ng-c3796730745] .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul.menu-category-blck[_ngcontent-ng-c3796730745] li.active[_ngcontent-ng-c3796730745] { color: rgb(21, 23, 46); font-weight: 600; background: var(--Surface-Oxford-blue-Subtle, #F1F2FB); border-left: 2px solid rgb(0, 248, 180); }
+  .compact-mobile[_ngcontent-ng-c3796730745] .overlay.menu-list-container[_ngcontent-ng-c3796730745] { max-height: calc(-56px + 100vh); top: 56px !important; transform: none !important; }
+  .compact-mobile.transparent-header[_ngcontent-ng-c3796730745]::before { display: none; }
+  .compact-mobile.transparent-header[_ngcontent-ng-c3796730745] .nav-search-icon[_ngcontent-ng-c3796730745] { filter: brightness(0) invert(1); }
+  .compact-mobile.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .cart-btn-container[_ngcontent-ng-c3796730745] { padding: 4px 7px; }
+  .compact-mobile.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] { padding: 5px 7px; }
+  .compact-mobile.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { height: 22px; }
+}
+
+@media screen and (max-width: 1279px) {
+  .transparent-header[_ngcontent-ng-c3796730745] .menu-items-block[_ngcontent-ng-c3796730745] .menu-item.active[_ngcontent-ng-c3796730745]::after { content: ""; position: absolute; bottom: -10px; left: 0px; right: 0px; height: 2px; background-color: rgb(12, 240, 187); z-index: 100; }
+}
+
+.sr-only[_ngcontent-ng-c3796730745] { position: absolute; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border: 0px; }
+
+@media screen and (max-width: 767px) {
+  .new-tag[_ngcontent-ng-c3796730745] { top: 0px; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] { width: 100vw; max-height: calc(-40px + 100vh); padding: 20px 20px 300px; border-radius: 0px; z-index: 9999; background-color: rgb(255, 255, 255); overflow-y: auto; position: fixed !important; top: 40px !important; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] { padding-bottom: 20px; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745] { padding: 20px 12px; border-bottom: 1px solid var(--Stroke-Divider-Base-1, #F3F5F9); }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745] a[_ngcontent-ng-c3796730745] { color: inherit; text-decoration: none; display: block; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li[_ngcontent-ng-c3796730745]:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; padding-bottom: 0px; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.refer-earn-link[_ngcontent-ng-c3796730745] { margin-bottom: 0px; padding-bottom: 20px; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.refer-earn[_ngcontent-ng-c3796730745] { justify-content: flex-start; column-gap: 8px; padding: 16px; border: 1px solid var(--Stroke-Border-Green-1, #CEFDF2); }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.refer-earn[_ngcontent-ng-c3796730745] .refer-earn-right-arrow[_ngcontent-ng-c3796730745] { width: 7px; height: 12px; background: url("https://www.way.com/assets/images/header/header-redesign-sprite.png") -217px -35px / 245px 64px no-repeat; display: inline-block; margin-left: auto; }
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul.menu-category-blck[_ngcontent-ng-c3796730745] { border-top: 1px solid var(--Stroke-Divider-Base-1, #F3F5F9); padding-top: 0px; }
+}
+
+.landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.show[_ngcontent-ng-c3796730745], .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.show[_ngcontent-ng-c3796730745]:hover { background: transparent; }
+
+.landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn.is-open[_ngcontent-ng-c3796730745] { position: relative; background: none; color: rgb(21, 23, 46); transform: none; }
+
+.landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.show[_ngcontent-ng-c3796730745], .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.show[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745] { transition: none; }
+
+.landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.hover-off[_ngcontent-ng-c3796730745], .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.hover-off[_ngcontent-ng-c3796730745]:hover { background: transparent; transition: none; }
+
+.landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.hover-off[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745], .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown.hover-off[_ngcontent-ng-c3796730745]:hover .profile-btn[_ngcontent-ng-c3796730745] { transform: none; transition: none; }
+
+@media (hover: none) {
+  .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745], .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745]:hover { background: transparent; }
+  .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn[_ngcontent-ng-c3796730745], .landing-header-container[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745]:hover .profile-btn[_ngcontent-ng-c3796730745] { transform: none; }
+}
+
+.landing-header-container.transparent-header[_ngcontent-ng-c3796730745] .right-menu-items-block[_ngcontent-ng-c3796730745] .d-flex.menu-dropdown.dropdown[_ngcontent-ng-c3796730745] .profile-btn.is-open[_ngcontent-ng-c3796730745] { color: rgb(255, 255, 255); }
+
+.menu-close-icon[_ngcontent-ng-c3796730745] { position: absolute; top: 50%; left: 50%; width: 18px; height: 18px; transform: translate(-50%, -50%); }
+
+.menu-close-icon[_ngcontent-ng-c3796730745]::before, .menu-close-icon[_ngcontent-ng-c3796730745]::after { content: ""; position: absolute; top: 50%; left: 0px; width: 100%; height: 2px; margin-top: -1px; border-radius: 1px; background-color: currentcolor; }
+
+.menu-close-icon[_ngcontent-ng-c3796730745]::before { transform: rotate(45deg); }
+
+.menu-close-icon[_ngcontent-ng-c3796730745]::after { transform: rotate(-45deg); }
+
+@media screen and (min-width: 768px) {
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.menu-mobile-only[_ngcontent-ng-c3796730745] { display: none; }
+}
+
+@media screen and (max-width: 767px) {
+  .overlay.menu-list-container[_ngcontent-ng-c3796730745] .menu-list-block[_ngcontent-ng-c3796730745] ul[_ngcontent-ng-c3796730745] li.menu-desktop-only[_ngcontent-ng-c3796730745] { display: none; }
+}
