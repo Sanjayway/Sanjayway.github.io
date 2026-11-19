@@ -1,0 +1,17 @@
+
+
+.termly-styles-module-root-c8016f { height: 100%; }
+
+.termly-styles-module-spinner-ceebdc { animation: 2s linear 0s infinite normal none running termly-styles-module-rotate-d2b909; z-index: 2; position: relative; width: 100%; height: 100%; display: flex; }
+
+.termly-styles-module-spinner-ceebdc .termly-styles-module-path-a32cc8 { stroke: var(--loading-circle-color, hsl(210, 70%, 75%)); stroke-linecap: round; animation: 1.5s ease-in-out 0s infinite normal none running termly-styles-module-dash-e768d0; }
+
+@keyframes termly-styles-module-rotate-d2b909 { 
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes termly-styles-module-dash-e768d0 { 
+  0% { stroke-dasharray: 1, 150; stroke-dashoffset: 0; }
+  50% { stroke-dasharray: 90, 150; stroke-dashoffset: -35; }
+  100% { stroke-dasharray: 90, 150; stroke-dashoffset: -124; }
+}

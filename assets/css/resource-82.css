@@ -1,0 +1,20 @@
+
+
+.spinner[_ngcontent-ng-c800086641] { display: none; width: 100%; position: fixed; top: 0px; background: rgba(255, 255, 255, 0.5); left: 0px; z-index: 1052; height: 100vh; pointer-events: none; }
+
+.spinner.show[_ngcontent-ng-c800086641] { display: block; }
+
+.spinner[_ngcontent-ng-c800086641] [_ngcontent-ng-c800086641], .spinner[_ngcontent-ng-c800086641]::before, .spinner[_ngcontent-ng-c800086641]::after { pointer-events: none; }
+
+.spin-c[_ngcontent-ng-c800086641] { top: 50%; left: calc(50% - 30.5px); position: absolute; }
+
+.spin-c[_ngcontent-ng-c800086641] > div[_ngcontent-ng-c800086641] { width: 18px; height: 18px; background-color: rgb(0, 132, 137); border-radius: 100%; display: inline-block; animation: 1.4s ease-in-out 0s infinite normal both running _ngcontent-ng-c800086641_skbd; }
+
+.spin-c[_ngcontent-ng-c800086641] .bounce1[_ngcontent-ng-c800086641] { animation-delay: -0.32s; }
+
+.spin-c[_ngcontent-ng-c800086641] .bounce2[_ngcontent-ng-c800086641] { animation-delay: -0.16s; }
+
+@keyframes _ngcontent-ng-c800086641_skbd { 
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1); }
+}

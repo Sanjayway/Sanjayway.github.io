@@ -1,0 +1,51 @@
+
+
+:root { --blue: #007bff; --indigo: #6610f2; --purple: #6f42c1; --pink: #e83e8c; --red: #dc3545; --orange: #fd7e14; --yellow: #ffc107; --green: #28a745; --teal: #20c997; --cyan: #17a2b8; --white: #fff; --gray: #6c757d; --gray-dark: #343a40; --primary: #007bff; --secondary: #6c757d; --success: #28a745; --info: #17a2b8; --warning: #ffc107; --danger: #dc3545; --light: #f8f9fa; --dark: #343a40; --breakpoint-xs: 0; --breakpoint-sm: 576px; --breakpoint-md: 768px; --breakpoint-lg: 992px; --breakpoint-xl: 1200px; --font-family-sans-serif: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol"; --font-family-monospace: SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace; }
+
+*, ::after, ::before { box-sizing: border-box; }
+
+html { font-family: sans-serif; line-height: 1.15; text-size-adjust: 100%; }
+
+header, section { display: block; }
+
+body { margin: 0px; font-family: -apple-system, BlinkMacSystemFont, "segoe ui", Roboto, "helvetica neue", Arial, sans-serif, "apple color emoji", "segoe ui emoji", "segoe ui symbol"; color: rgb(33, 37, 41); text-align: left; background-color: rgb(255, 255, 255); }
+
+h1, h2 { margin-top: 0px; }
+
+p { margin-top: 0px; margin-bottom: 1rem; }
+
+strong { font-weight: bolder; }
+
+a { color: rgb(0, 123, 255); text-decoration: none; background-color: transparent; }
+
+::-webkit-file-upload-button { font: inherit; appearance: button; }
+
+h1, h2 { margin-bottom: 0.5rem; font-family: inherit; font-weight: 500; line-height: 1.2; color: inherit; }
+
+h1 { font-size: 2.5rem; }
+
+h2 { font-size: 2rem; }
+
+.border-0 { border: 0px !important; }
+
+.mr-2 { margin-right: 0.5rem !important; }
+
+.mb-4 { margin-bottom: 1.5rem !important; }
+
+.p-0 { padding: 0px !important; }
+
+.mx-auto { margin-right: auto !important; }
+
+.mx-auto { margin-left: auto !important; }
+
+.text-center { text-align: center !important; }
+
+@font-face { font-family: CircularStdBook; font-display: swap; src: url("https://www.way.com/assets/fonts/Muli-Light.woff2") format("woff2"), url("https://www.way.com/assets/fonts/Muli-Light.woff") format("woff"); font-weight: 400; font-style: normal; font-variant: normal; }
+
+body { font-family: CircularStdBook; font-weight: 400; font-size: 14px; line-height: 1.42857; }
+
+.hidden { display: none !important; visibility: hidden !important; }
+
+.about-venue b { font-family: Montserrat-Medium; font-size: 16px; font-weight: 600; }
+
+.about-venue p { margin-bottom: 0px; }

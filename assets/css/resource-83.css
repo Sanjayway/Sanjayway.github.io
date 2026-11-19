@@ -1,0 +1,85 @@
+
+
+@media (min-width: 1441px) {
+  .header-panels { padding-left: 100px; padding-right: 100px; max-width: 100% !important; }
+}
+
+[hidden] { display: none !important; }
+
+.popover { border-radius: 0px !important; }
+
+.hide { display: none; }
+
+.col-xs-12 { width: 100%; }
+
+.hideAddToBag { display: none !important; }
+
+.visible-xs { display: none; }
+
+textarea { resize: none; }
+
+@media (min-width: 992px) {
+  .col-md-8 { width: 66.6667%; float: left; position: relative; min-height: 1px; }
+}
+
+@media (min-width: 1px) and (max-width: 1260px) {
+  .header-panels { max-width: 1100px !important; }
+}
+
+@media (min-width: 1px) and (max-width: 1160px) {
+  .header-panels { max-width: 960px !important; }
+}
+
+.visible-sm { display: none; }
+
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .visible-sm { display: block !important; }
+  .hidden-sm { display: none !important; }
+}
+
+@media screen and (max-width: 991px) {
+  .header-panels { max-width: 708px !important; }
+}
+
+@media screen and (max-width: 767px) {
+  .visible-xs { display: block !important; }
+  .hidden-xs { display: none !important; }
+}
+
+body { font-size: 14px; margin: 0px; }
+
+*, ::after, ::before { box-sizing: border-box; }
+
+.clearfix::before { display: table; content: " "; }
+
+.clearfix::after { clear: both; display: table; content: " "; }
+
+div.modal-backdrop { background-color: rgba(0, 0, 0, 0.5); }
+
+ngb-rating { outline: 0px; }
+
+.payment-return-container { display: flex; align-items: center; justify-content: center; height: 100vh; background: rgb(255, 255, 255); }
+
+.payment-return-content { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 24px; }
+
+.payment-return-spinner { width: 40px; height: 40px; border: 3px solid rgb(233, 234, 236); border-radius: 50%; margin-bottom: 24px; }
+
+.paypal-spinner { border-top-color: rgb(0, 182, 139); animation: 0.8s linear 0s infinite normal none running ppSpin; }
+
+.venmo-spinner { border-top-color: rgb(61, 149, 206); animation: 0.8s linear 0s infinite normal none running vmSpin; }
+
+.payment-return-title { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 600; color: rgb(21, 23, 46); margin: 0px 0px 8px; }
+
+.payment-return-subtitle { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 400; color: rgb(107, 114, 128); margin: 0px; }
+
+@keyframes ppSpin { 
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes vmSpin { 
+  100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 1024px) {
+  .termly-styles-root-b0aebb { box-shadow: rgba(0, 0, 0, 0.25) 0px 0px 35px 0px; padding: 2.5em 2.86em; box-sizing: border-box; max-height: 25vh !important; }
+}

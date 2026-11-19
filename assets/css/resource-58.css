@@ -1,0 +1,11 @@
+
+
+.floating-download-button[_ngcontent-ng-c2296302518] { position: fixed; bottom: 20px; left: 50%; transform: translate(-50%); z-index: 9999; opacity: 0; visibility: hidden; transition: 0.3s ease-in-out; cursor: pointer; }
+
+.floating-download-button.visible[_ngcontent-ng-c2296302518] { opacity: 1; visibility: visible; }
+
+.floating-download-button[_ngcontent-ng-c2296302518] .button-content[_ngcontent-ng-c2296302518] { background: rgb(0, 0, 0); border-radius: 36px; padding: 2px 14px; display: flex; align-items: center; }
+
+.floating-download-button[_ngcontent-ng-c2296302518] .download-icon[_ngcontent-ng-c2296302518] { width: 35px; height: 35px; object-fit: contain; }
+
+.floating-download-button[_ngcontent-ng-c2296302518] .button-text[_ngcontent-ng-c2296302518] { color: rgb(12, 240, 187); font-family: "Plus Jakarta Sans", sans-serif; font-size: 14px; font-weight: 600; margin-bottom: 3px; }

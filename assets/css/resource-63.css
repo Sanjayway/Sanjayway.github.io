@@ -1,0 +1,17 @@
+
+
+.termly-styles-root-c36810 { display: flex; align-items: center; gap: 0.75rem; background: rgb(0, 58, 250); color: rgb(255, 255, 255); font-family: Helvetica, Arial, sans-serif; font-size: 15px; padding: 1rem; border-radius: 5px; box-shadow: rgba(0, 50, 123, 0.1) 0px 4px 10px; max-width: 500px; min-width: 300px; }
+
+.termly-styles-icon-f711e2 { flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+
+.termly-styles-message-ea3e0e { flex: 1 1 0%; line-height: 1.5; }
+
+.termly-styles-link-b46a41 { color: rgb(255, 255, 255); text-decoration: none; margin-left: 0.25rem; display: inline-flex; align-items: center; justify-content: center; }
+
+.termly-styles-questionMark-e58ee5 { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; background: rgb(255, 255, 255); border-radius: 50%; color: rgb(0, 0, 0); font-weight: bold; font-size: 0.875rem; line-height: 1; }
+
+.termly-styles-closeButton-b843e0 { background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; color: rgb(255, 255, 255); cursor: pointer; font-size: 1.5rem; line-height: 1; padding: 0px; width: 1.5rem; height: 1.5rem; display: flex; align-items: center; justify-content: center; opacity: 0.7; transition: opacity 0.2s; }
+
+.termly-styles-closeButton-b843e0:hover { opacity: 1; }
+
+.termly-styles-closeButton-b843e0:focus { outline: rgb(255, 255, 255) solid 2px; outline-offset: 2px; }

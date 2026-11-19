@@ -1,0 +1,40 @@
+
+
+[_nghost-ng-c561735401] { display: block; width: 100%; }
+
+.mt-nav-bar[_ngcontent-ng-c561735401] { background: rgb(21, 23, 46); width: 100%; padding: 8px 132px; box-sizing: border-box; }
+
+.mt-nav-inner[_ngcontent-ng-c561735401] { display: flex; align-items: center; gap: 12px; }
+
+.mt-nav-label[_ngcontent-ng-c561735401] { font-family: "Plus Jakarta Sans", sans-serif; font-size: 14px; font-weight: 500; line-height: 1; color: rgb(211, 213, 217); padding: 4px 4px 6px; white-space: nowrap; user-select: none; pointer-events: none; flex-shrink: 0; }
+
+.mt-nav-tab[_ngcontent-ng-c561735401] { display: flex; align-items: flex-end; padding: 4px 0px; background: transparent; border-width: medium medium 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; cursor: pointer; flex-shrink: 0; transition: color 0.2s, border-color 0.2s; }
+
+.mt-nav-tab[_ngcontent-ng-c561735401]:focus-visible { outline: rgb(12, 240, 187) solid 2px; outline-offset: 3px; border-radius: 2px; }
+
+.mt-nav-tab[_ngcontent-ng-c561735401] .mt-nav-tab-text[_ngcontent-ng-c561735401] { display: flex; align-items: center; padding: 2px 4px; font-family: Inter, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; color: rgb(255, 255, 255); white-space: nowrap; text-align: center; transition: color 0.2s, font-weight 0.1s; }
+
+.mt-nav-tab[_ngcontent-ng-c561735401]:hover:not(.mt-nav-tab--active) .mt-nav-tab-text[_ngcontent-ng-c561735401] { color: rgba(255, 255, 255, 0.75); }
+
+.mt-nav-tab--active[_ngcontent-ng-c561735401] { border-bottom-color: rgb(12, 240, 187); }
+
+.mt-nav-tab--active[_ngcontent-ng-c561735401] .mt-nav-tab-text[_ngcontent-ng-c561735401] { color: rgb(12, 240, 187); font-weight: 500; }
+
+@media (max-width: 1200px) {
+  .mt-nav-bar[_ngcontent-ng-c561735401] { padding: 8px 60px; }
+}
+
+@media (max-width: 991px) {
+  .mt-nav-bar[_ngcontent-ng-c561735401] { padding: 8px 40px; }
+}
+
+@media (max-width: 768px) {
+  .mt-nav-bar[_ngcontent-ng-c561735401] { padding: 8px 24px; }
+  .mt-nav-tab[_ngcontent-ng-c561735401] .mt-nav-tab-text[_ngcontent-ng-c561735401] { font-size: 13px; }
+}
+
+@media (max-width: 480px) {
+  .mt-nav-bar[_ngcontent-ng-c561735401] { padding: 8px 20px; }
+  .mt-nav-label[_ngcontent-ng-c561735401] { font-size: 12px; }
+  .mt-nav-tab[_ngcontent-ng-c561735401] .mt-nav-tab-text[_ngcontent-ng-c561735401] { font-size: 12px; padding: 2px; }
+}
