@@ -1,15 +1,17 @@
 
 
-.termly-styles-module-root-d77b78 { display: flex; font-family: Roboto, "Open Sans", Helvetica, Arial; gap: 5px; }
+html { overflow: hidden; }
 
-.termly-styles-module-root-d77b78.termly-styles-module-disabled-d22685 { cursor: not-allowed; }
+body { font: 12px Roboto, Arial, sans-serif; background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); height: 100%; width: 100%; overflow: hidden; position: absolute; margin: 0px; padding: 0px; }
 
-.termly-styles-module-root-d77b78:not(.termly-styles-module-disabled-d22685) { cursor: pointer; }
+#player { width: 100%; height: 100%; }
 
-.termly-styles-module-input-e90247 { display: none; }
+h1 { text-align: center; color: rgb(255, 255, 255); }
 
-.termly-styles-module-radio-b98f11 { width: 15px; height: 15px; border-radius: 9px; border: 1px solid rgb(206, 208, 218); background-image: linear-gradient(to top, rgb(242, 244, 251), rgb(254, 255, 255)); display: flex; justify-content: center; align-items: center; }
+h3 { margin-top: 6px; margin-bottom: 3px; }
 
-.termly-styles-module-radio-b98f11.termly-styles-module-checked-f2e5c0 .termly-styles-module-radio__inner-e3c9ef { width: 7px; height: 7px; border-radius: 4px; background-color: rgb(35, 158, 235); }
+.player-unavailable { position: absolute; inset: 0px; padding: 25px; font-size: 13px; }
 
-.termly-styles-module-radio-b98f11.termly-styles-module-disabled-d22685 { opacity: 0.5; }
+.player-unavailable .message { text-align: left; margin: 0px -5px 15px; padding: 0px 5px 14px; border-bottom: 1px solid rgb(136, 136, 136); font-size: 19px; font-weight: normal; }
+
+.player-unavailable a { color: rgb(22, 122, 198); text-decoration: none; }

@@ -1,57 +1,85 @@
 
 
-.testimonials[_ngcontent-ng-c3794406119] { padding: 4rem 0px; background: rgb(255, 255, 255); }
+@media (min-width: 1441px) {
+  .header-panels { padding-left: 100px; padding-right: 100px; max-width: 100% !important; }
+}
 
-.testimonials[_ngcontent-ng-c3794406119] .container[_ngcontent-ng-c3794406119] { max-width: 1440px; margin: 0px auto; padding: 0px; }
+[hidden] { display: none !important; }
 
-.testimonials[_ngcontent-ng-c3794406119] .testimonials-header[_ngcontent-ng-c3794406119] { text-align: center; max-width: 834px; margin: 0px auto 64px; }
+.popover { border-radius: 0px !important; }
 
-.testimonials[_ngcontent-ng-c3794406119] .testimonials-header[_ngcontent-ng-c3794406119] h2[_ngcontent-ng-c3794406119] { text-align: center; font-size: 40px; font-weight: 600; line-height: 140%; font-family: "Plus Jakarta Sans"; color: rgb(21, 23, 46); }
+.hide { display: none; }
 
-.testimonials[_ngcontent-ng-c3794406119] .testimonials-header[_ngcontent-ng-c3794406119] p[_ngcontent-ng-c3794406119] { font-size: 18px; font-weight: 400; line-height: 140%; color: rgb(85, 89, 99); font-family: Inter; }
+.col-xs-12 { width: 100%; }
 
-.testimonials[_ngcontent-ng-c3794406119] .testimonials-wrapper[_ngcontent-ng-c3794406119] { position: relative; }
+.hideAddToBag { display: none !important; }
 
-.testimonials[_ngcontent-ng-c3794406119] .testimonials-grid[_ngcontent-ng-c3794406119] { width: 100%; margin: 0px auto 32px; display: flex; overflow-x: auto; gap: 20px; padding: 0px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.visible-xs { display: none; }
 
-.testimonials[_ngcontent-ng-c3794406119] .testimonials-grid[_ngcontent-ng-c3794406119]::-webkit-scrollbar { display: none; }
+textarea { resize: none; }
 
-.testimonials[_ngcontent-ng-c3794406119] .slider-bar-container[_ngcontent-ng-c3794406119] { display: flex; justify-content: center; margin-top: 24px; }
+@media (min-width: 992px) {
+  .col-md-8 { width: 66.6667%; float: left; position: relative; min-height: 1px; }
+}
 
-.testimonials[_ngcontent-ng-c3794406119] .slider-track[_ngcontent-ng-c3794406119] { width: 100px; height: 11px; background: rgb(243, 245, 249); border-radius: 8px; position: relative; cursor: pointer; }
+@media (min-width: 1px) and (max-width: 1260px) {
+  .header-panels { max-width: 1100px !important; }
+}
 
-.testimonials[_ngcontent-ng-c3794406119] .slider-thumb[_ngcontent-ng-c3794406119] { width: 50px; height: 11px; background: rgb(113, 118, 131); border-radius: 8px; position: absolute; top: 0px; left: 0px; cursor: grab; transition: width 0.2s; }
+@media (min-width: 1px) and (max-width: 1160px) {
+  .header-panels { max-width: 960px !important; }
+}
 
-.testimonials[_ngcontent-ng-c3794406119] .slider-thumb[_ngcontent-ng-c3794406119]:active { cursor: grabbing; }
+.visible-sm { display: none; }
 
-@media (max-width: 1200px) {
-  .testimonials[_ngcontent-ng-c3794406119] .container[_ngcontent-ng-c3794406119] { padding: 0px 60px; }
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .visible-sm { display: block !important; }
+  .hidden-sm { display: none !important; }
+}
+
+@media screen and (max-width: 991px) {
+  .header-panels { max-width: 708px !important; }
+}
+
+@media screen and (max-width: 767px) {
+  .visible-xs { display: block !important; }
+  .hidden-xs { display: none !important; }
+}
+
+body { font-size: 14px; margin: 0px; }
+
+*, ::after, ::before { box-sizing: border-box; }
+
+.clearfix::before { display: table; content: " "; }
+
+.clearfix::after { clear: both; display: table; content: " "; }
+
+div.modal-backdrop { background-color: rgba(0, 0, 0, 0.5); }
+
+ngb-rating { outline: 0px; }
+
+.payment-return-container { display: flex; align-items: center; justify-content: center; height: 100vh; background: rgb(255, 255, 255); }
+
+.payment-return-content { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 24px; }
+
+.payment-return-spinner { width: 40px; height: 40px; border: 3px solid rgb(233, 234, 236); border-radius: 50%; margin-bottom: 24px; }
+
+.paypal-spinner { border-top-color: rgb(0, 182, 139); animation: 0.8s linear 0s infinite normal none running ppSpin; }
+
+.venmo-spinner { border-top-color: rgb(61, 149, 206); animation: 0.8s linear 0s infinite normal none running vmSpin; }
+
+.payment-return-title { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 600; color: rgb(21, 23, 46); margin: 0px 0px 8px; }
+
+.payment-return-subtitle { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 400; color: rgb(107, 114, 128); margin: 0px; }
+
+@keyframes ppSpin { 
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes vmSpin { 
+  100% { transform: rotate(360deg); }
 }
 
 @media (max-width: 1024px) {
-  .testimonials[_ngcontent-ng-c3794406119] .container[_ngcontent-ng-c3794406119] { padding: 0px 40px; }
-}
-
-@media (max-width: 991px) {
-  .testimonials[_ngcontent-ng-c3794406119] { padding: 60px 0px; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-grid[_ngcontent-ng-c3794406119] { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; padding: 0px; margin: 0px auto; overflow-x: visible; scroll-snap-type: none; }
-  .testimonials[_ngcontent-ng-c3794406119] .slider-bar-container[_ngcontent-ng-c3794406119] { margin-top: 32px; }
-}
-
-@media (max-width: 768px) {
-  .testimonials[_ngcontent-ng-c3794406119] { padding: 60px 0px; overflow: hidden; }
-  .testimonials[_ngcontent-ng-c3794406119] .container[_ngcontent-ng-c3794406119] { padding: 0px 24px; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-header[_ngcontent-ng-c3794406119] { max-width: 320px; margin: 0px auto 40px; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-header[_ngcontent-ng-c3794406119] h2[_ngcontent-ng-c3794406119] { font-size: 24px; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-header[_ngcontent-ng-c3794406119] p[_ngcontent-ng-c3794406119] { font-size: 15px; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-grid[_ngcontent-ng-c3794406119] { display: flex; overflow-x: auto; gap: 16px; padding: 0px 24px; margin: 0px -24px; scroll-snap-type: x mandatory; scrollbar-width: none; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-grid[_ngcontent-ng-c3794406119]::-webkit-scrollbar { display: none; }
-  .testimonials[_ngcontent-ng-c3794406119] .slider-bar-container[_ngcontent-ng-c3794406119] { margin-top: 32px; }
-}
-
-@media (max-width: 480px) {
-  .testimonials[_ngcontent-ng-c3794406119] .container[_ngcontent-ng-c3794406119] { padding: 0px 15px; }
-  .testimonials[_ngcontent-ng-c3794406119] h2[_ngcontent-ng-c3794406119] { font-size: 26px; font-weight: 600; }
-  .testimonials[_ngcontent-ng-c3794406119] .testimonials-grid[_ngcontent-ng-c3794406119] { margin: 0px; width: 100%; gap: 15px; }
-  .testimonials[_ngcontent-ng-c3794406119] .slider-bar-container[_ngcontent-ng-c3794406119] { margin-top: 24px; }
+  .termly-styles-root-b0aebb { box-shadow: rgba(0, 0, 0, 0.25) 0px 0px 35px 0px; padding: 2.5em 2.86em; box-sizing: border-box; max-height: 25vh !important; }
 }

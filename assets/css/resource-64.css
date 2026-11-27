@@ -1,41 +1,17 @@
 
 
-@keyframes go2264125279 { 
-  0% { transform: scale(0) rotate(45deg); opacity: 0; }
-  100% { transform: scale(1) rotate(45deg); opacity: 1; }
-}
+html { overflow: hidden; }
 
-@keyframes go3020080000 { 
-  0% { transform: scale(0); opacity: 0; }
-  100% { transform: scale(1); opacity: 1; }
-}
+body { font: 12px Roboto, Arial, sans-serif; background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); height: 100%; width: 100%; overflow: hidden; position: absolute; margin: 0px; padding: 0px; }
 
-@keyframes go463499852 { 
-  0% { transform: scale(0) rotate(90deg); opacity: 0; }
-  100% { transform: scale(1) rotate(90deg); opacity: 1; }
-}
+#player { width: 100%; height: 100%; }
 
-@keyframes go1268368563 { 
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
+h1 { text-align: center; color: rgb(255, 255, 255); }
 
-@keyframes go1310225428 { 
-  0% { transform: scale(0) rotate(45deg); opacity: 0; }
-  100% { transform: scale(1) rotate(45deg); opacity: 1; }
-}
+h3 { margin-top: 6px; margin-bottom: 3px; }
 
-@keyframes go651618207 { 
-  0% { height: 0px; width: 0px; opacity: 0; }
-  40% { height: 0px; width: 6px; opacity: 1; }
-  100% { opacity: 1; height: 10px; }
-}
+.player-unavailable { position: absolute; inset: 0px; padding: 25px; font-size: 13px; }
 
-@keyframes go901347462 { 
-  0% { transform: scale(0.6); opacity: 0.4; }
-  100% { transform: scale(1); opacity: 1; }
-}
+.player-unavailable .message { text-align: left; margin: 0px -5px 15px; padding: 0px 5px 14px; border-bottom: 1px solid rgb(136, 136, 136); font-size: 19px; font-weight: normal; }
 
-.go4109123758 { z-index: 9999; }
-
-.go4109123758 > * { pointer-events: auto; }
+.player-unavailable a { color: rgb(22, 122, 198); text-decoration: none; }

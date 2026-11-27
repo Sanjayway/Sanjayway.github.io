@@ -1,0 +1,104 @@
+
+
+.text-center[_ngcontent-ng-c1544229389] { text-align: center; }
+
+.multiple-date-picker[_ngcontent-ng-c1544229389] { user-select: none; }
+
+.multiple-date-picker[_ngcontent-ng-c1544229389], .picker-days-row[_ngcontent-ng-c1544229389], .picker-days-week-row[_ngcontent-ng-c1544229389], .picker-top-row[_ngcontent-ng-c1544229389] { width: 100%; color: rgb(153, 153, 153); font-size: 10.5px; font-weight: 400; }
+
+.picker-top-row[_ngcontent-ng-c1544229389] { padding-top: 0px !important; text-align: center; }
+
+.picker-top-row[_ngcontent-ng-c1544229389] > div[_ngcontent-ng-c1544229389] { display: inline-block; }
+
+.picker-navigate[_ngcontent-ng-c1544229389] { width: 16.5%; }
+
+.picker-navigate[_ngcontent-ng-c1544229389] p[_ngcontent-ng-c1544229389] { margin-bottom: 0px; color: rgb(95, 95, 95); font-size: 17px; font-weight: 600; }
+
+.picker-navigate[_ngcontent-ng-c1544229389]:hover { cursor: pointer; }
+
+.picker-navigate.disabled[_ngcontent-ng-c1544229389], .picker-navigate.disabled[_ngcontent-ng-c1544229389]:hover { color: rgb(221, 221, 221); cursor: default; visibility: hidden; }
+
+.picker-month[_ngcontent-ng-c1544229389] { width: 160px; font-size: 16px; font-weight: 700; color: rgb(0, 0, 0); font-family: Montserrat-Bold; }
+
+.picker-days-week-row[_ngcontent-ng-c1544229389] > div[_ngcontent-ng-c1544229389] { font-weight: 700; font-size: 14px; color: rgb(51, 51, 51); font-family: Montserrat-Bold; }
+
+.picker-days-week-row[_ngcontent-ng-c1544229389] { padding: 10px 0px; }
+
+.picker-days-row[_ngcontent-ng-c1544229389] > div[_ngcontent-ng-c1544229389], .picker-days-week-row[_ngcontent-ng-c1544229389] > div[_ngcontent-ng-c1544229389] { width: 14.28%; display: inline-block; }
+
+.multiple-date-picker[_ngcontent-ng-c1544229389] .past[_ngcontent-ng-c1544229389] { position: relative; z-index: -1; color: rgb(189, 189, 189); }
+
+.picker-day[_ngcontent-ng-c1544229389], .picker-top-row[_ngcontent-ng-c1544229389] { padding: 10px 0px; }
+
+.pop-wrap[_ngcontent-ng-c1544229389] { display: none; }
+
+.pop-price[_ngcontent-ng-c1544229389] { position: relative; }
+
+.pop-price[_ngcontent-ng-c1544229389]:hover .pop-wrap[_ngcontent-ng-c1544229389] { display: block; width: 47px; height: 23px; border: 1px solid rgb(220, 220, 220); background: rgb(255, 255, 255); font-size: 12px; position: absolute; line-height: 23px; top: -29px; left: -3px; color: rgb(0, 0, 0); }
+
+.picker-off.pop-price[_ngcontent-ng-c1544229389]:hover .pop-wrap[_ngcontent-ng-c1544229389] { display: none; }
+
+.pop-wrap[_ngcontent-ng-c1544229389]::before { content: ""; display: block; position: absolute; left: 13px; top: 100%; width: 0px; height: 0px; border-width: 9px; border-style: solid; border-color: rgb(214, 214, 215) transparent transparent; border-image: none; }
+
+.pop-wrap[_ngcontent-ng-c1544229389]::after { content: ""; display: block; position: absolute; left: 15px; top: 100%; width: 0px; height: 0px; border: 7px solid transparent; }
+
+.picker-day[_ngcontent-ng-c1544229389] { background-color: rgb(255, 255, 255); box-sizing: border-box; color: rgb(0, 0, 0); font-size: 14px; font-weight: 400; margin: 1px 0px; padding: 8px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; cursor: pointer; position: relative; }
+
+.picker-day.today.picker-off[_ngcontent-ng-c1544229389] { color: rgb(187, 187, 187); }
+
+.picker-day.today.picker-selected[_ngcontent-ng-c1544229389] { color: rgb(255, 255, 255); }
+
+@media (min-width: 768px) {
+  .picker-day.today[_ngcontent-ng-c1544229389]:hover:not(.picker-off) { color: rgb(255, 255, 255); }
+}
+
+@media (min-width: 768px) {
+  .picker-day[_ngcontent-ng-c1544229389]:not(.picker-off):not(.picker-empty):not(.middle-range):hover { color: rgb(255, 255, 255) !important; z-index: 0; }
+  .picker-day[_ngcontent-ng-c1544229389]:not(.picker-off):not(.picker-empty):not(.middle-range):hover::before { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 36px; height: 36px; background-color: rgb(0, 132, 137); border-radius: 50%; z-index: -1; }
+}
+
+.picker-day.picker-selected[_ngcontent-ng-c1544229389] { color: rgb(255, 255, 255) !important; z-index: 0; }
+
+.picker-day.picker-selected[_ngcontent-ng-c1544229389]::before { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 36px; height: 36px; background-color: rgb(0, 132, 137); border-radius: 50%; z-index: -1; }
+
+.picker-day.picker-selected.middle-range[_ngcontent-ng-c1544229389] { background-color: rgb(225, 249, 249) !important; color: rgb(0, 0, 0) !important; }
+
+.picker-day.picker-selected.middle-range[_ngcontent-ng-c1544229389]::before { display: none; }
+
+.picker-day.picker-selected.checkin-date[_ngcontent-ng-c1544229389] { background: linear-gradient(90deg, rgb(255, 255, 255) 50%, rgb(225, 249, 249) 50%); }
+
+.picker-day.picker-selected.checkout-date[_ngcontent-ng-c1544229389] { background: linear-gradient(90deg, rgb(225, 249, 249) 50%, rgb(255, 255, 255) 50%); }
+
+.picker-day.picker-selected.click-selection-active[_ngcontent-ng-c1544229389]:not(.picker-off) { background-color: rgb(208, 212, 37); color: rgb(86, 142, 171); }
+
+.picker-day.picker-off[_ngcontent-ng-c1544229389], .picker-day.picker-off[_ngcontent-ng-c1544229389]:hover { background-color: rgb(255, 255, 255); color: rgb(187, 187, 187); cursor: default; }
+
+.picker-day.picker-empty[_ngcontent-ng-c1544229389], .picker-day.picker-empty[_ngcontent-ng-c1544229389]:hover { background-color: rgb(255, 255, 255); cursor: default; }
+
+.picker-day.picker-empty[_ngcontent-ng-c1544229389]::before { display: none; }
+
+.picker-day.stay-dates[_ngcontent-ng-c1544229389] { background-color: rgb(120, 188, 66); color: rgb(255, 255, 255); }
+
+.picker-day.stay-dates.picker-selected[_ngcontent-ng-c1544229389] { background-color: rgb(208, 212, 37); color: rgb(86, 142, 171); }
+
+.picker-day.today.stay-dates[_ngcontent-ng-c1544229389] { background-color: rgb(0, 165, 206); color: rgb(247, 251, 101); }
+
+.picker-day.today.stay-dates.picker-selected[_ngcontent-ng-c1544229389] { background-color: rgb(208, 212, 37); color: rgb(86, 142, 171); }
+
+.picker-day.stay-dates.picker-off[_ngcontent-ng-c1544229389] { background-color: rgba(91, 136, 56, 0.6); color: rgba(255, 255, 255, 0.6); }
+
+.picker-day.stay-dates[_ngcontent-ng-c1544229389]:not(.picker-off):hover { background-color: rgba(0, 165, 206, 0.5); color: rgb(247, 251, 101); }
+
+.picker-day.stay-dates.picker-selected.click-selection-active[_ngcontent-ng-c1544229389]:not(.picker-off) { background-color: rgb(208, 212, 37); color: rgb(86, 142, 171); }
+
+input[_ngcontent-ng-c1544229389] { border: 0px; border-radius: 3px; height: 30px; max-width: 100px; text-align: center; }
+
+.picker-day.picker-empty.picker-selected.middle-range[_ngcontent-ng-c1544229389] { background-color: rgb(255, 255, 255) !important; }
+
+.picker-day.picker-other-month.picker-selected[_ngcontent-ng-c1544229389] { background: rgb(255, 255, 255) !important; color: rgb(0, 0, 0) !important; }
+
+.picker-day.picker-other-month.picker-selected[_ngcontent-ng-c1544229389]::before { display: none; }
+
+@media (max-width: 767px) {
+  .picker-day.picker-selected[_ngcontent-ng-c1544229389]::before { width: 28px; height: 28px; }
+}

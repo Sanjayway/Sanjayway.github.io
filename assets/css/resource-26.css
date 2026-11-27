@@ -1,0 +1,56 @@
+
+
+.way-app-banner[_ngcontent-ng-c432604908] { background: linear-gradient(135deg, rgb(27, 37, 29), rgb(6, 25, 8)); color: rgb(255, 255, 255); position: relative; overflow: hidden; font-family: "Bricolage Grotesque", sans-serif; border-radius: 20px; margin: 20px; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .container[_ngcontent-ng-c432604908] { max-width: 1200px; margin: 0px auto; padding: 0px 20px; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .banner-content[_ngcontent-ng-c432604908] { display: flex; align-items: center; justify-content: space-between; position: relative; min-height: 400px; }
+
+@media (min-width: 768px) {
+  .way-app-banner[_ngcontent-ng-c432604908] .banner-content.animate[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] .mobile-phone[_ngcontent-ng-c432604908] { transform: translateY(0px); opacity: 1; }
+}
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] { max-width: 500px; padding: 115px 0px 90px; align-self: center; display: flex; flex-direction: column; justify-content: center; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .way-logo[_ngcontent-ng-c432604908] { height: 37px; width: 121px; margin-bottom: 50px; display: block; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] h2[_ngcontent-ng-c432604908] { font-size: 46px; font-weight: 600; margin-bottom: 30px; line-height: 1.2; color: rgb(255, 255, 255); }
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .features-list[_ngcontent-ng-c432604908] .feature-item[_ngcontent-ng-c432604908] { display: flex; align-items: center; margin-bottom: 15px; font-size: 24px; font-weight: 400; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .features-list[_ngcontent-ng-c432604908] .feature-item[_ngcontent-ng-c432604908] .bullet-point[_ngcontent-ng-c432604908] { color: rgb(167, 171, 179); margin-right: 10px; font-size: 1.5rem; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .features-list[_ngcontent-ng-c432604908] .feature-item[_ngcontent-ng-c432604908] span[_ngcontent-ng-c432604908]:not(.bullet-point) { color: rgb(224, 224, 224); }
+
+.way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .download-app-btn[_ngcontent-ng-c432604908] { display: none; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] { flex: 1 1 0%; display: flex; justify-content: flex-end; align-items: flex-end; position: relative; align-self: flex-end; }
+
+.way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] .mobile-phone[_ngcontent-ng-c432604908] { max-width: 100%; height: auto; max-height: 500px; filter: drop-shadow(rgba(0, 0, 0, 0.3) 0px 20px 40px); }
+
+@media (min-width: 768px) {
+  .way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] .mobile-phone[_ngcontent-ng-c432604908] { transform: translateY(100px); opacity: 0; transition: transform 1.2s ease-out, opacity 1.2s ease-out; }
+}
+
+@media (max-width: 768px) {
+  .way-app-banner[_ngcontent-ng-c432604908] { margin: 10px; border-radius: 15px; padding-bottom: 0px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .container[_ngcontent-ng-c432604908] { padding: 0px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .banner-content[_ngcontent-ng-c432604908] { flex-direction: column; text-align: left; align-items: flex-start; min-height: auto; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] { width: 100%; padding: 55px 20px 0px; align-self: auto; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .way-logo[_ngcontent-ng-c432604908] { width: 67px; height: 20px; margin-bottom: 20px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] h2[_ngcontent-ng-c432604908] { font-size: 26px; margin-bottom: 20px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .features-list[_ngcontent-ng-c432604908] .feature-item[_ngcontent-ng-c432604908] { justify-content: flex-start; font-size: 16px; margin-bottom: 5px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .features-list[_ngcontent-ng-c432604908] .feature-item[_ngcontent-ng-c432604908] .bullet-point[_ngcontent-ng-c432604908] { font-size: 16px; margin-right: 5px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .download-app-btn[_ngcontent-ng-c432604908] { display: block; background: rgb(12, 240, 187); color: rgb(2, 49, 38); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 8px; padding: 16px 24px; font-size: 16px; font-weight: 600; width: 100%; margin-top: 30px; cursor: pointer; font-family: "Plus Jakarta Sans", sans-serif; }
+  .way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] { align-self: flex-start; width: auto; max-width: none; margin-left: 0px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] .mobile-phone[_ngcontent-ng-c432604908] { height: auto; width: auto; max-width: 100%; display: block; }
+}
+
+@media (max-width: 480px) {
+  .way-app-banner[_ngcontent-ng-c432604908] { margin: 0px; padding-bottom: 0px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .container[_ngcontent-ng-c432604908] { padding: 0px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .way-logo[_ngcontent-ng-c432604908] { margin-bottom: 25px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .text-content[_ngcontent-ng-c432604908] .download-app-btn[_ngcontent-ng-c432604908] { margin-top: 25px; padding: 14px 20px; font-size: 14px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] { align-self: flex-start; width: auto; max-width: none; margin-left: 0px; }
+  .way-app-banner[_ngcontent-ng-c432604908] .phone-container[_ngcontent-ng-c432604908] .mobile-phone[_ngcontent-ng-c432604908] { height: auto; width: auto; max-width: 100%; display: block; }
+}

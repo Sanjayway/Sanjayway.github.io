@@ -1,0 +1,1356 @@
+
+
+.refrf-btn[_ngcontent-ng-c697214657] { background: linear-gradient(152.78deg, rgb(0, 132, 137) 21.93%, rgb(58, 219, 225) 111.19%); border-width: 2px 0px 2px 2px; border-style: solid none solid solid; border-color: rgb(255, 255, 255) currentcolor rgb(255, 255, 255) rgb(255, 255, 255); border-image: none; position: fixed; top: 245px; right: 0px; display: flex; align-items: center; flex-direction: row; height: 40px; color: rgb(255, 255, 255); font-size: 14px; font-family: Montserrat-Bold; border-radius: 100px 0px 0px 100px; z-index: 1; }
+
+.refrf-btn[_ngcontent-ng-c697214657]:hover { box-shadow: rgb(170, 170, 170) 1px 1px 8px -1px; }
+
+.refrf-btn[_ngcontent-ng-c697214657] svg[_ngcontent-ng-c697214657] { margin-left: 2px; margin-right: 8px; }
+
+@media (max-width: 767px) {
+  .refrf-btn[_ngcontent-ng-c697214657] { display: none; }
+}
+
+.hdttp[_ngcontent-ng-c697214657] { min-height: 600px; position: relative; margin-bottom: 83px; background: linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0)); }
+
+.hdttp.nomrfgero[_ngcontent-ng-c697214657] { margin-bottom: 0px; }
+
+.d-none[_ngcontent-ng-c697214657] { display: none !important; }
+
+main-header-new .landing-header-container { top: 0px; left: 0px; right: 0px; width: 100%; z-index: 1000; position: fixed !important; }
+
+main-header-new .landing-header-container:where(.transparent-header) { background-color: rgba(0, 0, 0, 0.5) !important; }
+
+main-header-new .log-c .l-part { display: none !important; }
+
+body.has-mobile-banner main-header-new .landing-header-container { top: 116px !important; }
+
+.anchorClass[_ngcontent-ng-c697214657] { cursor: pointer; }
+
+.new-tag[_ngcontent-ng-c697214657] { display: inline-block; background: rgb(231, 254, 248); border-radius: 52px; color: rgb(5, 97, 76); font-size: 12px; margin-left: 3px; position: relative; top: -4px; left: -2px; padding: 0px 5px !important; border-bottom-width: medium !important; border-bottom-style: none !important; border-bottom-color: currentcolor !important; }
+
+.sebibtn[_ngcontent-ng-c697214657] { width: auto; position: relative; display: inline-block; }
+
+.sebibtn[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { border: 1px solid rgb(220, 220, 220); border-radius: 112px; width: 289px; height: 38px; font-size: 14px; padding: 0px 40px 0px 23px; cursor: pointer; color: rgb(0, 0, 0); }
+
+.sebibtn[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657]::placeholder { color: rgb(0, 0, 0); }
+
+.sebibtn[_ngcontent-ng-c697214657] .fltschicon[_ngcontent-ng-c697214657] { position: absolute; top: 4px; right: 4px; display: inline-block; background: url("../images/parking-top-SC644O5V.svg") -176px -292px no-repeat; width: 30px; height: 30px; }
+
+.hdr-bg-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-bg-R5YK2RCC.jpg") 0% 0% / cover no-repeat; }
+
+.tpvideo[_ngcontent-ng-c697214657] { max-width: 100%; width: 100%; z-index: -1; position: absolute; height: 600px; object-fit: cover; }
+
+.log-c[_ngcontent-ng-c697214657] { padding-top: 37px; max-width: 1176px; margin: 0px auto; }
+
+@media (min-width: 1441px) {
+  .log-c[_ngcontent-ng-c697214657] { padding-left: 100px; padding-right: 100px; max-width: 100%; }
+}
+
+.l-part[_ngcontent-ng-c697214657] { display: none; float: left; width: 15%; }
+
+.r-butns[_ngcontent-ng-c697214657] { text-align: right; float: right; width: 19%; position: relative; display: flex; align-items: center; justify-content: flex-end; }
+
+.aphover[_ngcontent-ng-c697214657]:hover .subbox[_ngcontent-ng-c697214657] { display: block; }
+
+.drdbox[_ngcontent-ng-c697214657] { width: 201px; border-radius: 10px; background-color: rgb(255, 255, 255); position: absolute; top: 41px; right: 0px; z-index: 1; display: none; border: 1px solid rgb(220, 220, 220); }
+
+.drdbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] { margin: 0px; list-style: none; text-align: left; border-bottom: 1px solid rgb(220, 220, 220); padding: 18px 0px; }
+
+.drdbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657]:last-child { border-bottom: 0px; }
+
+.drdbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { padding: 7px 28px; font-size: 16px; color: rgb(0, 0, 0); line-height: 1.07; font-family: Montserrat-Medium; cursor: pointer; }
+
+.drdbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:hover { text-decoration: underline; }
+
+.drdbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { font-size: 16px; color: rgb(0, 0, 0); line-height: 1.07; font-family: Montserrat-Medium; }
+
+.flt-schwrap[_ngcontent-ng-c697214657] { display: none; }
+
+.waycomlogo[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; background: url("https://www.way.com/media/way-logo-grp-QNBIE5KC.png") -28px -42px / 612px 376px no-repeat; width: 104px; height: 31px; margin-top: 4px; }
+
+.dwap[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(255, 255, 255); border: 0px; background-color: transparent; padding: 0px; margin: 0px; display: inline-block; vertical-align: middle; }
+
+.refer-btn[_ngcontent-ng-c697214657] { width: 106px; height: 38px; background: rgb(255, 255, 255); border-radius: 100px; font-family: Montserrat-medium; font-size: 14px; line-height: 18px; letter-spacing: 0.7px; color: rgb(0, 132, 137); margin-right: 3%; vertical-align: middle; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; display: none; }
+
+@media (max-width: 767px) {
+  .refer-btn[_ngcontent-ng-c697214657] { display: inline-block; width: 98px; height: 34px; margin-right: -5px !important; }
+}
+
+.cartic[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/cart-icons-O4LCIDBK.svg") -36px -3px no-repeat; width: 19px; height: 24px; display: inline-block; vertical-align: middle; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin-left: 15px; position: relative; }
+
+.cartic[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { border-radius: 4px; background-color: rgb(237, 20, 74); position: absolute; right: -10px; top: 0px; width: auto; height: 13px; z-index: 824; color: rgb(255, 255, 255); font-size: 10px; text-align: center; cursor: pointer; padding: 0px 5px; line-height: 1.1; }
+
+.lgsiu[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: middle; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: url("../images/parking-top-SC644O5V.svg") -131px -7px no-repeat; width: 74px; height: 38px; margin-left: 15px; position: relative; }
+
+.lgsiu[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { width: 27px; height: 27px; border-radius: 50%; object-fit: cover; position: absolute; top: 5px; right: 5px; background-color: rgb(255, 255, 255); }
+
+.angle-up[_ngcontent-ng-c697214657] { display: inline-block; background: url("../images/parking-top-SC644O5V.svg") -206px -69px no-repeat; width: 13px; height: 8px; }
+
+.angle-down[_ngcontent-ng-c697214657] { display: inline-block; background: url("../images/parking-top-SC644O5V.svg") -206px -87px no-repeat; width: 13px; height: 8px; }
+
+.topnavig[_ngcontent-ng-c697214657] { display: none; float: left; width: 56%; text-align: center; }
+
+.serchc[_ngcontent-ng-c697214657] { float: none; width: 62%; margin: 80px auto 0px; display: flex; justify-content: flex-start; align-items: center; flex-direction: column; position: relative; overflow: visible; visibility: visible !important; transition: -ms-transform 0.15s, -webkit-transform 0.15s, transform 0.15s, opacity 0.15s 20ms, visibility 0.15s !important; }
+
+.tabs-bt[_ngcontent-ng-c697214657] { text-align: center; width: 800px; margin: 0px auto 30px; }
+
+.tabs-bt[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { font-size: 16px; color: rgb(255, 255, 255); border-width: medium medium 1px; border-style: none none solid; border-color: currentcolor currentcolor rgb(255, 255, 255); border-image: none; background-color: transparent; padding: 0px 12px 10px 0px; }
+
+.tabs-bt[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] { border-bottom: 3px solid rgb(255, 255, 255); padding-bottom: 9px; }
+
+.tabs-bt[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657]:focus { outline: none; }
+
+@media (max-width: 768px) {
+  .tabs-bt[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { padding: 0px 10px; }
+}
+
+.tabs-bt[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657]:last-child { padding-right: 0px; }
+
+.burger-btn[_ngcontent-ng-c697214657] { padding: 0px; margin: 0px; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon[_ngcontent-ng-c697214657] { cursor: pointer; height: 18px; position: relative; transform: rotate(0deg); transition: 0.5s ease-in-out; width: 18px; z-index: 0; top: 2px; left: 7px; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { border-bottom: 2px solid rgb(255, 255, 255); border-radius: 9px; display: block; height: 1px; right: 0px; left: auto; opacity: 1; position: absolute; transform: rotate(0deg); transition: 0.25s ease-in-out; width: 18px; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657]:nth-child(1) { top: 0px; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657]:nth-child(2) { top: 6px; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657]:nth-child(3) { top: 12px; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon.animate-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657]:nth-child(1) { top: 6px; transform: rotate(135deg); }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon.animate-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657]:nth-child(2) { right: -50px; opacity: 0; }
+
+.burger-btn[_ngcontent-ng-c697214657] .nav-icon.animate-icon[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657]:nth-child(3) { top: 6px; transform: rotate(-135deg); }
+
+.serchrou[_ngcontent-ng-c697214657] { width: 770px; height: 76px; border-radius: 112px; background-color: rgb(255, 255, 255); margin: 0px auto; border: 1px solid rgb(220, 220, 220); position: relative; overflow: visible; z-index: 2; }
+
+.serchrou.active[_ngcontent-ng-c697214657] .tpsearchbtn[_ngcontent-ng-c697214657] { width: 125px; }
+
+.serchrou.active[_ngcontent-ng-c697214657] .schtext[_ngcontent-ng-c697214657] { display: inline-block; }
+
+.serchrou.active[_ngcontent-ng-c697214657] .pmain[_ngcontent-ng-c697214657] { width: 83%; }
+
+.serchrou[_ngcontent-ng-c697214657] ~ .sgstion-wrap[_ngcontent-ng-c697214657], .serchrou[_ngcontent-ng-c697214657] ~ .clboxx[_ngcontent-ng-c697214657] { left: 0px; right: 0px; margin-left: auto; margin-right: auto; width: 770px; transform: none; }
+
+@media (max-height: 600px) {
+  .serchrou[_ngcontent-ng-c697214657] ~ .sgstion-wrap[_ngcontent-ng-c697214657] .sgstion-scroll-inner[_ngcontent-ng-c697214657] { max-height: 200px; overflow-y: auto; }
+}
+
+.schicon[_ngcontent-ng-c697214657] { background: url("../images/parking-top-SC644O5V.svg") -222px -20px no-repeat; width: 15px; height: 15px; display: inline-block; line-height: normal; vertical-align: middle; }
+
+.schtext[_ngcontent-ng-c697214657] { display: none; font-size: 14px; color: rgb(255, 255, 255); font-family: Montserrat-Medium; vertical-align: top; margin-left: 10px; }
+
+.grenstar[_ngcontent-ng-c697214657] { background: url("../images/parking-top-SC644O5V.svg") -168px -77px no-repeat; width: 13px; height: 12px; display: inline-block; line-height: normal; }
+
+.pmain[_ngcontent-ng-c697214657] { float: left; width: 87%; }
+
+.pmain[_ngcontent-ng-c697214657] label[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(0, 0, 0); font-family: Montserrat-Medium; margin-bottom: 3px; display: block; cursor: pointer; }
+
+.pmainsearc-al[_ngcontent-ng-c697214657] { float: left; width: 100%; height: 76px; padding: 18px 27px; }
+
+.pmainsearc-al[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { padding: 0px; margin: 0px; border: 0px; color: rgb(72, 72, 72); height: 18px; width: 100%; font-size: 14px; font-family: Montserrat-Regular; }
+
+.pmainsearc[_ngcontent-ng-c697214657] { float: left; width: 44%; height: 76px; padding: 18px 27px; position: relative; }
+
+.pmainsearc.active[_ngcontent-ng-c697214657]::before, .pmainsearc[_ngcontent-ng-c697214657]:hover::before { position: absolute; content: " "; top: -1px; left: -1px; border-radius: 49px; box-shadow: rgba(0, 0, 0, 0.17) 0px 4px 19px; border: 1px solid rgb(220, 220, 220); background-color: transparent; height: 76px; width: 100%; z-index: 0; pointer-events: none; }
+
+.pmainsearc[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { padding: 0px; margin: 0px; border: 0px; color: rgb(72, 72, 72); height: 18px; width: 100%; font-size: 14px; font-family: Montserrat-Regular; }
+
+.pmainsearc[_ngcontent-ng-c697214657] input.err[_ngcontent-ng-c697214657]::placeholder { color: red; }
+
+@media (hover: none) {
+  .pmainsearc.active[_ngcontent-ng-c697214657]::before, .pmainsearc[_ngcontent-ng-c697214657]:hover::before { content: none; }
+}
+
+.pmainsearc[_ngcontent-ng-c697214657]:hover + .pdate.pdate1[_ngcontent-ng-c697214657]::after { content: none; }
+
+.pdate1[_ngcontent-ng-c697214657]:hover::after, .pdate1.active[_ngcontent-ng-c697214657] + .pdate.pdate2[_ngcontent-ng-c697214657]::after { content: none; }
+
+.pdate.pdate1[_ngcontent-ng-c697214657]:hover::after, .pdate.pdate1.active[_ngcontent-ng-c697214657]::after { content: none; }
+
+.pdate.pdate2[_ngcontent-ng-c697214657]:hover::after, .pdate.pdate2.active[_ngcontent-ng-c697214657]::after { content: none; }
+
+.pdate[_ngcontent-ng-c697214657] { width: 27%; float: left; height: 76px; padding: 18px 22px; position: relative; cursor: pointer; }
+
+.pdate.pdate1[_ngcontent-ng-c697214657]::after, .pdate.pdate2[_ngcontent-ng-c697214657]::after { content: ""; border-right: 1px solid rgb(220, 220, 220); position: absolute; left: 0px; height: 46px; width: 1px; top: 15px; }
+
+.pdate.active[_ngcontent-ng-c697214657]::before, .pdate[_ngcontent-ng-c697214657]:hover::before { position: absolute; content: " "; top: -1px; left: 0px; border-radius: 49px; box-shadow: rgba(0, 0, 0, 0.17) 0px 4px 19px; border: 1px solid rgb(220, 220, 220); background-color: transparent; height: 76px; width: 100%; z-index: 0; pointer-events: none; }
+
+.pdate[_ngcontent-ng-c697214657] span.setdates[_ngcontent-ng-c697214657] { display: block; color: rgb(72, 72, 72); font-size: 13px; overflow: hidden; font-family: Montserrat-Regular; white-space: nowrap; }
+
+.tpsearchbtn[_ngcontent-ng-c697214657] { text-align: center; padding: 0px; margin: 0px; float: right; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: 63px; height: 63px; border-radius: 100px; background-color: rgb(231, 19, 70); position: absolute; top: 6px; right: 7px; }
+
+.slectedds[_ngcontent-ng-c697214657] { float: left; display: inline-block; width: 26%; margin-right: 0px; cursor: pointer; position: relative; text-align: center; border-radius: 49px; box-shadow: rgba(0, 0, 0, 0.17) 0px 4px 19px; background-color: rgb(255, 255, 255); height: 75px; padding: 27px 0px; }
+
+.slectedds[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-size: 14px; font-family: Montserrat-Medium; border: 0px; padding: 0px; background: transparent; text-transform: uppercase; }
+
+.slectedds[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657]:focus { outline: none; }
+
+.inputst[_ngcontent-ng-c697214657] { float: left; padding: 27px 0px; width: 61%; }
+
+.input-ser[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(0, 0, 0); border: 0px; height: auto; width: 100%; outline: none; padding-left: 26px; }
+
+.input-ser[_ngcontent-ng-c697214657]::placeholder { color: rgb(129, 129, 129); }
+
+.input-ser[_ngcontent-ng-c697214657]:focus { outline: none; }
+
+.clboxx[_ngcontent-ng-c697214657] { background-color: rgb(255, 255, 255); border: 0.3px solid rgb(220, 220, 220); border-radius: 37px; width: 770px; margin: 0px auto; position: absolute; left: 50%; transform: translate(-50%); top: calc(100% + 11px); padding: 35px; overflow: hidden; z-index: 1; }
+
+.cal-o[_ngcontent-ng-c697214657] { float: left; width: 62%; padding-right: 25px; }
+
+.tmpro[_ngcontent-ng-c697214657] { float: left; width: 38%; border-left: 1px solid rgb(220, 220, 220); min-height: 276px; padding: 0px 30px; }
+
+button.scrlbtn[_ngcontent-ng-c697214657] { background-color: rgb(255, 255, 255); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; text-align: center; width: 100%; padding: 0px; }
+
+button.scrlbtn.up[_ngcontent-ng-c697214657] { margin-bottom: 15px; }
+
+button.scrlbtn.down[_ngcontent-ng-c697214657] { margin-top: 15px; }
+
+.tpl[_ngcontent-ng-c697214657] { overflow: hidden auto; height: 226px; width: 120px; margin: 0px auto; }
+
+.tpl[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] { margin: 0px; padding: 0px; text-align: center; font-size: 12px; color: rgb(72, 72, 72); list-style: none; }
+
+.tpl[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { list-style: none; padding: 5px 0px; cursor: pointer; font-size: 14px; }
+
+.tpl[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.active[_ngcontent-ng-c697214657] { background-color: rgb(0, 132, 137); color: rgb(255, 255, 255); font-size: 18px; font-weight: 500; border-radius: 15px; }
+
+.tpl[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.active[_ngcontent-ng-c697214657]:hover { color: rgb(255, 255, 255); }
+
+.tpl[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:hover { color: rgb(0, 132, 137); }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] { background-color: rgb(255, 255, 255); border: 0.3px solid rgb(220, 220, 220); border-radius: 37px; width: 770px; display: none; padding-top: 16px; padding-bottom: 10px; overflow: hidden; z-index: 1; position: absolute; left: 50%; transform: translate(-50%); top: calc(100% + 11px); margin: 0px; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] { margin: 0px; padding: 0px; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { list-style: none; padding: 10px 13px 10px 65px; border-bottom: 1px solid rgb(220, 220, 220); position: relative; cursor: pointer; white-space: nowrap; overflow: hidden; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:last-child, .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { -webkit-text-stroke: 0px rgb(224, 224, 224); font-family: Montserrat-Medium; line-height: normal; font-size: 16px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-bottom: 2px; color: rgb(83, 90, 83); }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] li.selected[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:hover, .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] li.selected[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:hover { background-color: rgba(0, 0, 0, 0.05); }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] .resname[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .resname[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: middle; width: 100%; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] .resname[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .resname[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); margin-bottom: 0px; font-size: 16px; font-family: Montserrat-Medium; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] .resname[_ngcontent-ng-c697214657] p.submane[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .resname[_ngcontent-ng-c697214657] p.submane[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); font-size: 14px; margin: 0px; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] .ancr[_ngcontent-ng-c697214657] { color: rgb(0, 132, 137) !important; margin-bottom: 0px !important; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .pgglbox[_ngcontent-ng-c697214657] { border-bottom: 1px solid rgb(220, 220, 220); border-top: 1px solid rgb(220, 220, 220); padding-left: 26px; padding-top: 8px; padding-right: 11px; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .pgglbox.btmo[_ngcontent-ng-c697214657] { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .pgglbox[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { margin-bottom: 5px; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .pgglbox[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(129, 129, 129); font-family: Montserrat-Bold; margin-bottom: 10px; }
+
+.sgstion-wrap[_ngcontent-ng-c697214657] .mgt[_ngcontent-ng-c697214657], .sgstion-wrap[_ngcontent-ng-c697214657] h5[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); line-height: normal; font-size: 16px; font-family: Montserrat-Bold; -webkit-text-stroke: 0px rgb(224, 224, 224); margin: 5px 0px; padding: 0px 17px; }
+
+.sgstion-wrap.scrolllable[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] { display: block; max-height: 313px; overflow: auto; }
+
+.sgstion-wrap.scrolllable[_ngcontent-ng-c697214657] .pgglbox[_ngcontent-ng-c697214657], .sgstion-wrap.scrolllable[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657], .sgstion-wrap.scrolllable[_ngcontent-ng-c697214657] #googleResult[_ngcontent-ng-c697214657] { display: none; }
+
+.pinicon[_ngcontent-ng-c697214657] { vertical-align: middle; display: inline-block; background: url("https://www.way.com/media/search-icons-7RCQYNTH.svg") -75px -112px no-repeat; width: 20px; height: 26px; position: absolute; left: 26px; top: 20px; }
+
+.parking-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/search-icons-7RCQYNTH.svg") -274px -115px no-repeat; width: 30px; height: 20px; position: absolute; top: 23px; left: 20px; }
+
+.carwash-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/search-icons-7RCQYNTH.svg") -482px -114px no-repeat; width: 23px; height: 21px; position: absolute; top: 22px; left: 22px; }
+
+.activities-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/search-icons-7RCQYNTH.svg") -176px -111px no-repeat; width: 21px; height: 28px; position: absolute; top: 10px; left: 24px; }
+
+.events-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/Desktop_NewHomeSprite-ODRIE34D.svg") -753px 0px no-repeat; width: 18px; height: 20px; position: absolute; top: 22px; left: 28px; }
+
+.performer-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/Desktop_NewHomeSprite-ODRIE34D.svg") -483px 0px no-repeat; width: 20px; height: 16px; position: absolute; top: 20px; left: 27px; }
+
+.venue-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/Desktop_NewHomeSprite-ODRIE34D.svg") -514px 0px no-repeat; width: 20px; height: 20px; position: absolute; top: 14px; left: 27px; }
+
+.eventvenue-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/Desktop_NewHomeSprite-ODRIE34D.svg") -776px -3px no-repeat; width: 17px; height: 14px; position: absolute; top: 26px; left: 28px; }
+
+.evpageMain[_ngcontent-ng-c697214657] { top: 254px; right: 0px; left: 0px; text-align: center; width: 100%; margin-bottom: 20px; }
+
+.evpageMain[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 40px; color: rgb(255, 255, 255); margin: 0px 0px 12px; font-family: Montserrat-Bold; }
+
+.txtonvi[_ngcontent-ng-c697214657] { position: absolute; bottom: 31px; left: 100px; }
+
+.txtonvi[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657], .txtonvi[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657]:where(.txtonvi-title) { font-size: 35px; color: rgb(255, 255, 255); margin: 0px 0px 10px; font-family: Montserrat-Bold; }
+
+.txtonvi[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657]:where(:not(.txtonvi-title)) { font-size: 18px; color: rgb(255, 255, 255); margin: 0px; font-family: Montserrat-Bold; }
+
+.cmnn.fptct[_ngcontent-ng-c697214657] { border-bottom: 1px solid rgb(220, 220, 220); margin-bottom: 120px; }
+
+.cmnn.fptct[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 34px; width: 60%; margin-bottom: 60px; }
+
+.tproub[_ngcontent-ng-c697214657] { padding-bottom: 40px; border-bottom: 1px solid rgb(220, 220, 220); }
+
+.tproub[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { height: 50px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: transparent; font-size: 18px; color: rgb(0, 0, 0); padding: 0px 40px; }
+
+.tproub[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] { color: rgb(255, 255, 255); background: rgb(0, 132, 137); border-radius: 42px; }
+
+.shopl[_ngcontent-ng-c697214657] { float: left; width: 50%; }
+
+.shopl[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-size: 34px; font-family: Montserrat-Bold; margin: 40px 0px 0px; }
+
+.shopr[_ngcontent-ng-c697214657] { float: left; width: 50%; }
+
+.shopr[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(0, 0, 0); margin: 0px; }
+
+.shopr[_ngcontent-ng-c697214657] p.pttil[_ngcontent-ng-c697214657] { font-size: 16px; font-family: Montserrat-Bold; margin-bottom: 10px; }
+
+.shopr[_ngcontent-ng-c697214657] p.pttil[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(0, 0, 0); margin: 0px; }
+
+.alhte[_ngcontent-ng-c697214657] { padding: 40px 0px; }
+
+.alhte[_ngcontent-ng-c697214657] + .alhte[_ngcontent-ng-c697214657] { border-top: 1px solid rgb(220, 220, 220); }
+
+.ibod[_ngcontent-ng-c697214657] { float: left; width: 20%; }
+
+.cbod[_ngcontent-ng-c697214657] { float: left; width: 80%; }
+
+.iconddd[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/ot-desktop-LXZCTLGP.svg") -103px -337px no-repeat; display: inline-block; width: 14px; height: 14px; margin-left: 14px; }
+
+.g-h-star[_ngcontent-ng-c697214657] { display: inline-block; background: url("../images/parking-top-SC644O5V.svg") -126px -76px no-repeat; width: 16px; height: 15px; }
+
+.g-star[_ngcontent-ng-c697214657] { display: inline-block; background: url("../images/parking-top-SC644O5V.svg") -105px -76px no-repeat; width: 15px; height: 15px; margin-right: 8.5px; }
+
+.arp-icon[_ngcontent-ng-c697214657] { vertical-align: middle; display: inline-block; background: url("https://www.way.com/media/search-icons-7RCQYNTH.svg") -73px -156px no-repeat; width: 23px; height: 23px; position: absolute; left: 26px; }
+
+@media (max-width: 767px) {
+  .arp-icon[_ngcontent-ng-c697214657] { position: relative; margin-left: 0px; margin-right: 5px; left: 0px; }
+}
+
+.cruise-picon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/fairy-icon-EFIB6YXE.png") 0% 0% / 26px auto no-repeat; width: 26px; height: 26px; display: inline-block; position: absolute; left: 26px; top: 12px; }
+
+@media (max-width: 767px) {
+  .cruise-picon[_ngcontent-ng-c697214657] { position: relative; margin-left: 0px; left: 0px; top: 10px; background-size: 20px auto; }
+}
+
+#googleResultAirport[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { border-bottom: 1px solid rgb(220, 220, 220) !important; }
+
+.apl-logo[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: middle; background: url("../images/parking-top-SC644O5V.svg") -62px -66px no-repeat; width: 25px; height: 30px; margin-right: 14px; }
+
+.g-logo[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: middle; background: url("../images/parking-top-SC644O5V.svg") -16px -67px no-repeat; width: 28px; height: 30px; margin-right: 10px; }
+
+.gapboxs[_ngcontent-ng-c697214657] { position: absolute; bottom: 31px; right: 100px; }
+
+.gapboxs[_ngcontent-ng-c697214657] .trr[_ngcontent-ng-c697214657] { text-align: right; }
+
+.ggl-box[_ngcontent-ng-c697214657] { float: left; width: 175px; border-right: 1px solid rgb(255, 255, 255); padding-right: 25px; text-align: center; }
+
+.ggl-box[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { text-decoration: none; }
+
+.ggl-box[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 16px; color: rgb(255, 255, 255); font-family: Montserrat-Medium; line-height: 30px; }
+
+.apl-box[_ngcontent-ng-c697214657] { float: left; width: 170px; padding-left: 25px; text-align: center; }
+
+.apl-box[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { text-decoration: none; }
+
+.apl-box[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 16px; color: rgb(255, 255, 255); font-family: Montserrat-Medium; line-height: 30px; margin-left: -2px; }
+
+.cmnn[_ngcontent-ng-c697214657] { max-width: 1080px; margin: 0px auto; }
+
+.cmnn[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 37px; color: rgb(0, 0, 0); font-family: Montserrat-Medium; margin-bottom: 38px; }
+
+.cmnn.savbx[_ngcontent-ng-c697214657] { max-width: 1180px; }
+
+.lfboxbg[_ngcontent-ng-c697214657] { background: url("../images/parking-top-SC644O5V.svg") -275px -13px no-repeat; }
+
+.lefbox[_ngcontent-ng-c697214657] { float: left; width: 48%; }
+
+.lefbox[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); margin-bottom: 0px; font-size: 24px; font-family: Montserrat-Medium; }
+
+.lefbox[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { margin-bottom: 14px; margin-top: 54px; font-size: 37px; font-weight: 600; font-family: Montserrat-Medium; }
+
+.lefbox[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); }
+
+.lefbox.wayplus[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; color: rgb(0, 132, 137); }
+
+.lefbox.wayplus[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 37px; color: rgb(0, 0, 0); line-height: 46px; padding-right: 50px; }
+
+.box-4[_ngcontent-ng-c697214657] { float: left; width: 57%; margin-right: -30px; margin-left: -30px; }
+
+.box-4[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 160px; height: 50px; border-radius: 4px; color: rgb(255, 255, 255); background-color: rgb(0, 132, 137); border: 0px; font-size: 16px; font-family: Montserrat-Bold; }
+
+.box-4[_ngcontent-ng-c697214657] button.instbtn[_ngcontent-ng-c697214657] { width: 264px; }
+
+.osdf[_ngcontent-ng-c697214657] { float: left; width: 50%; padding-right: 30px; padding-left: 30px; margin-bottom: 30px; }
+
+.osdf[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; font-size: 16px; margin-bottom: 11px; color: rgb(0, 0, 0); }
+
+.osdf[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-size: 14px; }
+
+.osdf[_ngcontent-ng-c697214657] p.min100[_ngcontent-ng-c697214657] { min-height: 100px; }
+
+.airportsp-icon[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; margin-bottom: 13px; background: url("../images/parking-top-SC644O5V.svg") -114px -131px no-repeat; width: 56px; height: 54px; }
+
+.hourlyp-icon[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; margin-bottom: 13px; background: url("../images/parking-top-SC644O5V.svg") -24px -126px no-repeat; width: 65px; height: 54px; }
+
+.hourlyp-icn[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; margin-bottom: 13px; background: url("../images/parking-top-SC644O5V.svg") -24px -126px no-repeat; width: 65px; height: 54px; }
+
+.monthlyp-icon[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; margin-bottom: 13px; background: url("../images/parking-top-SC644O5V.svg") -24px -202px no-repeat; width: 56px; height: 54px; }
+
+.eventp-icon[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; margin-bottom: 13px; background: url("../images/parking-top-SC644O5V.svg") -27px -274px no-repeat; width: 55px; height: 54px; }
+
+.insu-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -5px -6px no-repeat; width: 57px; height: 54px; display: inline-block; vertical-align: top; }
+
+.crwsh-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -71px -6px no-repeat; width: 58px; height: 55px; display: inline-block; vertical-align: top; }
+
+.afi-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -137px -6px no-repeat; width: 58px; height: 55px; display: inline-block; vertical-align: top; }
+
+.gss-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -204px -6px no-repeat; width: 54px; height: 54px; display: inline-block; vertical-align: top; }
+
+.evc-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -268px -6px no-repeat; width: 56px; height: 54px; display: inline-block; vertical-align: top; }
+
+.sel-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -5px -69px no-repeat; width: 61px; height: 54px; display: inline-block; vertical-align: top; }
+
+.grow-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -72px -69px no-repeat; width: 56px; height: 54px; display: inline-block; vertical-align: top; }
+
+.unlock-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -138px -69px no-repeat; width: 54px; height: 54px; display: inline-block; vertical-align: top; }
+
+.wyp-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -203px -69px no-repeat; width: 61px; height: 54px; display: inline-block; vertical-align: top; }
+
+.rsaa-icn[_ngcontent-ng-c697214657] { background: url("../images/newhome-icons-GLOK4XYF.svg") -273px -69px no-repeat; width: 58px; height: 54px; display: inline-block; vertical-align: top; }
+
+.pplus[_ngcontent-ng-c697214657] { margin-top: 100px; }
+
+.pplus[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); text-align: center; font-size: 22px; font-family: Montserrat-Medium; }
+
+.slidg[_ngcontent-ng-c697214657] { width: 64%; float: left; }
+
+.trstpi[_ngcontent-ng-c697214657] { width: 34%; float: left; padding-left: 44px; }
+
+.trstpi[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-size: 37px; font-family: Montserrat-Medium; margin-bottom: 20px; margin-top: 44px; }
+
+.trsbox[_ngcontent-ng-c697214657] { background: url("../images/comman-bottom-2-BV3BKXGQ.svg") 0px -83px no-repeat; width: 210px; height: 114px; display: none; }
+
+.itsmnbo[_ngcontent-ng-c697214657] { border-radius: 4px; border: 1px solid rgb(220, 220, 220); background-color: rgb(255, 255, 255); padding: 20px; position: relative; margin-bottom: 55px; margin-right: 5px; }
+
+.imgsbox[_ngcontent-ng-c697214657] { float: left; width: 58%; }
+
+.imgsbox[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { width: 100%; height: 212px; object-fit: cover; border-radius: 8px; }
+
+.imgsbox[_ngcontent-ng-c697214657] iframe[_ngcontent-ng-c697214657] { width: 100%; height: 212px; border-radius: 8px; }
+
+.imgfloat[_ngcontent-ng-c697214657] { position: absolute; bottom: -55px; left: 21px; z-index: 12; }
+
+.imgfloat[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { object-fit: cover; width: 68px; height: 68px; border-radius: 50%; display: inline-block; margin-right: 10px; }
+
+.imgfloat[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; margin-bottom: 2px; font-family: Montserrat-Bold; }
+
+.small-trustp[_ngcontent-ng-c697214657] { display: inline-block; background: url("../images/comman-bottom-2-BV3BKXGQ.svg") -265px -138px no-repeat; width: 69px; height: 17px; }
+
+.inline-block[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: middle; margin-top: 20px; }
+
+.tetsbox[_ngcontent-ng-c697214657] { width: 42%; float: left; padding-right: 31px; }
+
+.tetsbox[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-size: 18px; margin-bottom: 9px; font-family: Montserrat-Bold; }
+
+.tetsbox[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(83, 90, 83); margin-bottom: 21px; display: block; font-family: Montserrat-Medium; }
+
+.tetsbox[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background-color: transparent; text-decoration: underline; display: block; color: rgb(0, 132, 137); font-size: 16px; font-family: Montserrat-Medium; }
+
+.bmner[_ngcontent-ng-c697214657] { margin-top: 90px; text-align: center; }
+
+.bmner[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); margin-bottom: 26px; font-size: 18px; font-family: Montserrat-Bold; }
+
+.bmner[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 239px; height: 50px; border-radius: 4px; font-size: 16px; color: rgb(255, 255, 255); border: 0px; background-color: rgb(0, 132, 137); margin: 0px auto; display: block; }
+
+.grn-quotes[_ngcontent-ng-c697214657] { display: inline-block; vertical-align: top; background: url("../images/comman-bottom-2-BV3BKXGQ.svg") 0px -22px no-repeat; width: 33px; height: 21px; margin-bottom: 10px; }
+
+.blog-fav[_ngcontent-ng-c697214657] { margin-top: 90px; }
+
+.wd-25[_ngcontent-ng-c697214657] { width: 25%; float: left; padding-left: 10px; padding-right: 10px; margin-bottom: 30px; }
+
+.blog-row[_ngcontent-ng-c697214657] { margin-left: -10px; margin-right: -10px; }
+
+.blog-row[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { color: rgb(0, 132, 137); font-size: 14px; font-family: Montserrat-Regular; display: inline-block; text-align: right; margin-right: 10px; }
+
+.bgbox[_ngcontent-ng-c697214657] { box-shadow: rgba(0, 0, 0, 0.05) 0px 0px 28px; background-color: rgb(255, 255, 255); border-radius: 4px; }
+
+.bgbox[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { border-radius: 4px; width: 100%; object-fit: cover; height: 156px; }
+
+.contblo[_ngcontent-ng-c697214657] { padding: 20px; }
+
+.contblo[_ngcontent-ng-c697214657] span.tags[_ngcontent-ng-c697214657] { border-radius: 24px; background-color: rgb(242, 242, 242); font-size: 12px; color: rgb(0, 0, 0); display: inline-block; padding: 3px 5px; margin-right: 14px; margin-bottom: 7px; }
+
+.contblo[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 16px; font-family: Montserrat-Bold; margin-bottom: 18px; margin-top: 10px; color: rgb(0, 0, 0); }
+
+.contblo[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { display: block; color: rgb(0, 0, 0); font-size: 14px; }
+
+.contblo[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { color: rgb(0, 132, 137); font-size: 14px; font-family: Montserrat-Regular; display: block; margin-top: 15px; text-align: left; }
+
+.contblo[_ngcontent-ng-c697214657] .tagsd[_ngcontent-ng-c697214657] { min-height: 61px; }
+
+.leftaero[_ngcontent-ng-c697214657] { background: url("../images/comman-bottom-2-BV3BKXGQ.svg") -51px -29px no-repeat; width: 20px; height: 7px; display: inline-block !important; }
+
+.wap[_ngcontent-ng-c697214657] { background-color: rgb(245, 246, 247); background-size: 100% 100%; margin: 0px 0px -100px; padding-top: 100px; }
+
+.wap[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-size: 24px; margin-bottom: 110px; margin-top: 20px; font-family: Montserrat-Medium; }
+
+.way-app-banner-section[_ngcontent-ng-c697214657] { margin-bottom: -70px; }
+
+.loc-ic[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/downloadsection_new-Z5MW5E5X.svg") -169px 20px no-repeat; width: 100px; height: 100px; }
+
+.dwnld[_ngcontent-ng-c697214657]::before { content: " "; border: 1px dashed rgb(0, 206, 251); width: 55%; top: 92px; position: absolute; z-index: -1; left: 22%; }
+
+.dwnld[_ngcontent-ng-c697214657] .round[_ngcontent-ng-c697214657] { border: 1px solid rgb(245, 246, 247); border-radius: 50%; box-shadow: rgba(0, 0, 0, 0.12) 0px 10px 28px; background-color: rgb(255, 255, 255); width: 75px; height: 75px; margin: auto; position: relative; }
+
+.dwnld[_ngcontent-ng-c697214657] .round.sideline[_ngcontent-ng-c697214657]::after { content: " "; position: absolute; top: 38px; left: 79px; width: 250px; height: 1px; border-top: 1px dashed rgb(0, 132, 137); }
+
+.dwnld[_ngcontent-ng-c697214657] { margin: 0px 52px; }
+
+.dwnld[_ngcontent-ng-c697214657] .quot-ic[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/downloadsection-FBK6EQM3.svg") -2282px -189px no-repeat; width: 75px; height: 75px; display: inline-block; }
+
+.dwnld[_ngcontent-ng-c697214657] .revard-ic[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/reward-icon-USNLU46I.svg") 0px 0px no-repeat; width: 75px; height: 75px; display: inline-block; }
+
+.dwnld[_ngcontent-ng-c697214657] .bel-ic[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/downloadsection-FBK6EQM3.svg") -2497px -206px no-repeat; width: 75px; height: 75px; display: inline-block; }
+
+.dwnld[_ngcontent-ng-c697214657] .doc-ic[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/downloadsection-FBK6EQM3.svg") -2706px -193px no-repeat; width: 75px; height: 75px; display: inline-block; }
+
+.dwnld[_ngcontent-ng-c697214657] .cl[_ngcontent-ng-c697214657] { padding: 0px 25px; }
+
+.dwnld[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-family: Montserrat-Bold; margin: 21px 10px 25px; font-size: 16px; }
+
+.dwnld[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; font-family: Montserrat-Regular; line-height: 1.43; color: rgb(0, 0, 0); }
+
+.txt-app[_ngcontent-ng-c697214657] { width: 54%; margin: 110px auto; }
+
+.txt-app[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { width: 396px; border-radius: 5px; background-color: rgb(255, 255, 255); border: 0px; padding: 13px; margin-right: 10px; }
+
+.txt-app[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 14px; color: rgb(0, 0, 0); text-align: left; display: block; margin-bottom: 14px; margin-left: 5px; font-family: Montserrat-Medium; }
+
+.txt-app-desk[_ngcontent-ng-c697214657] { width: 668px; background: rgb(255, 255, 255); border-radius: 12px; padding: 24px 34px; text-align: left; margin-top: 0px; }
+
+.txt-app-desk[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { color: rgb(129, 129, 129); font-size: 18px; margin: 0px 0px 20px; }
+
+.txt-app-desk[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] b[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); font-family: Montserrat-Bold; }
+
+.txt-app-desk[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { border: 1px solid rgb(220, 220, 220); border-radius: 5px; font-size: 16px; }
+
+@media (max-width: 1200px) {
+  .txt-app[_ngcontent-ng-c697214657] { width: 64%; }
+}
+
+.appBtn[_ngcontent-ng-c697214657] { width: 188px; background: rgb(0, 132, 137); padding: 10px; color: rgb(255, 255, 255); margin-bottom: 4px; }
+
+.error-green[_ngcontent-ng-c697214657] { color: green; text-align: left; margin-top: 10px; }
+
+.error-red[_ngcontent-ng-c697214657] { color: rgb(231, 19, 70); text-align: left; margin-top: 10px; }
+
+@media (min-width: 1px) and (max-width: 767px) {
+  .haveBanner .flt-schwrap { top: 116px !important; }
+}
+
+.slick-slider { position: relative; display: block; box-sizing: border-box; user-select: auto; touch-action: pan-y; -webkit-tap-highlight-color: transparent; }
+
+.slick-slider { display: table !important; table-layout: fixed !important; width: 100% !important; }
+
+.slick-list { position: relative; display: block; overflow: hidden; margin: 0px; padding: 0px; }
+
+.slick-list:focus { outline: 0px; }
+
+.slick-list.dragging { cursor: pointer; }
+
+.slick-slider .slick-list, .slick-slider .slick-track { transform: translateZ(0px); }
+
+.slick-track { position: relative; top: 0px; left: 0px; display: block; margin-left: auto; margin-right: auto; }
+
+.slick-track::after, .slick-track::before { display: table; content: ""; }
+
+.slick-track::after { clear: both; }
+
+.slick-loading .slick-track { visibility: hidden; }
+
+.slick-slide { display: none; float: left; height: 100%; min-height: 1px; }
+
+[dir="rtl"] .slick-slide { float: right; }
+
+.slick-slide img { display: block; }
+
+.slick-slide.slick-loading img { display: none; }
+
+.slick-initialized .slick-slide { display: block; }
+
+.slick-loading .slick-slide { visibility: hidden; }
+
+.slick-vertical .slick-slide { display: block; height: auto; border: 1px solid transparent; }
+
+.slick-arrow.slick-hidden { display: none; }
+
+.slick-dotted.slick-slider { margin-bottom: 30px; }
+
+.slick-dots { bottom: -40px; position: absolute; display: block; width: 100%; padding: 0px; margin: 0px; list-style: none; text-align: center; }
+
+.slick-dots li { position: relative; display: inline-block; width: 15px; height: 15px; margin: 0px; padding: 0px; cursor: pointer; }
+
+.slick-dots li button { font-size: 0px; line-height: 0; display: block; width: 20px; height: 20px; padding: 5px; cursor: pointer; color: transparent; border: 0px; outline: 0px; background: 0px 0px; }
+
+.slick-dots li button:focus, .slick-dots li button:hover { outline: 0px; }
+
+.slick-dots li button:focus::before, .slick-dots li button:hover::before { opacity: 1; }
+
+.slick-dots li button::before { font-family: slick; font-size: 30px; line-height: 20px; position: absolute; top: 0px; left: 0px; width: 20px; height: 20px; content: "•"; text-align: center; opacity: 0.25; color: rgb(0, 0, 0); -webkit-font-smoothing: antialiased; }
+
+.slick-dots li.slick-active button::before { opacity: 1; color: rgb(129, 129, 129); }
+
+.slick-slide { height: auto; margin-top: 20px; }
+
+:focus { outline: 0px; }
+
+.slick-next { font-size: 0px; line-height: 0; position: absolute; top: 50%; display: block; width: 20px; height: 20px; padding: 0px; transform: translateY(-50%); cursor: pointer; color: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; outline: 0px; background: 0px 0px; }
+
+.slick-next:focus, .slick-next:hover, .slick-prev:focus, .slick-prev:hover { color: transparent; outline: 0px; background: 0px 0px; }
+
+.slick-next:focus::before, .slick-next:hover::before, .slick-prev:focus::before, .slick-prev:hover::before { opacity: 1; }
+
+.slick-next.slick-disabled::before, .slick-prev.slick-disabled::before { opacity: 0.25; }
+
+.slick-next::before, .slick-prev::before { font-family: slick; font-size: 20px; line-height: 1; opacity: 0.75; color: rgb(255, 255, 255); -webkit-font-smoothing: antialiased; }
+
+.slick-prev { left: -25px; }
+
+[dir="rtl"] .slick-prev { right: -25px; left: auto; }
+
+.slick-prev::before { content: " "; }
+
+[dir="rtl"] .slick-prev::before { content: " "; }
+
+.slick-next { right: -25px; }
+
+[dir="rtl"] .slick-next { right: auto; left: -25px; }
+
+.slick-next::before { content: " "; }
+
+[dir="rtl"] .slick-next::before { content: " "; }
+
+.slick-next.slick-disabled, .slick-prev.slick-disabled { cursor: not-allowed !important; }
+
+.adicns.sideaerows .slick-prev { background: url("../images/comman-bottom-2-BV3BKXGQ.svg") -346px -20px no-repeat; width: 60px; height: 60px; display: inline-block; position: absolute; left: -60px; top: 35px; cursor: pointer; }
+
+.adicns.sideaerows .slick-next { background: url("../images/comman-bottom-2-BV3BKXGQ.svg") -363px -95px no-repeat; width: 60px; height: 60px; display: inline-block; position: absolute; right: -60px; top: 65px; cursor: pointer; }
+
+.addaerow .qoutesslider .slick-prev { background: url("../images/comman-bottom-2-BV3BKXGQ.svg") -346px -20px no-repeat; width: 60px; height: 60px; display: inline-block; position: absolute; cursor: pointer; right: 45px; left: auto; bottom: -10px; z-index: 50; }
+
+.addaerow .qoutesslider .slick-next { background: url("../images/comman-bottom-2-BV3BKXGQ.svg") -363px -95px no-repeat; width: 60px; height: 60px; display: inline-block; position: absolute; cursor: pointer; inset: auto -10px -40px auto; z-index: 50; }
+
+@media (min-width: 1px) and (max-width: 1024px) {
+  .adicns.sideaerows .slick-prev { left: -30px; }
+  .adicns.sideaerows .slick-next { right: -30px; }
+}
+
+@media (min-width: 1px) and (max-width: 767px) {
+  .addaerow .qoutesslider .slick-prev { right: 55px; }
+  .addaerow .qoutesslider .slick-next { right: 5px; }
+}
+
+@media (min-width: 1px) and (max-width: 1260px) {
+  .log-c[_ngcontent-ng-c697214657], .cmnn[_ngcontent-ng-c697214657] { max-width: 1100px; }
+}
+
+@media (min-width: 1px) and (max-width: 1160px) {
+  .log-c[_ngcontent-ng-c697214657], .cmnn[_ngcontent-ng-c697214657] { max-width: 960px; }
+  .l-part[_ngcontent-ng-c697214657], .r-butns[_ngcontent-ng-c697214657] { width: 50%; }
+  .serchc[_ngcontent-ng-c697214657] { float: none; width: auto; position: absolute; top: 70px; left: 0px; right: 0px; z-index: 1; }
+  .waypbox[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 30px; }
+  .txtonvi[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657], .txtonvi[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657]:where(.txtonvi-title) { font-size: 29px; }
+  .txtonvi[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657]:where(:not(.txtonvi-title)) { font-size: 20px; }
+}
+
+@media (min-width: 1px) and (max-width: 1024px) {
+  .pplus.gsppk[_ngcontent-ng-c697214657] { margin-top: 0px; }
+  .clm3[_ngcontent-ng-c697214657] { width: 100%; max-width: 343px; float: none; padding: 0px; margin: auto; }
+  .plnt[_ngcontent-ng-c697214657] { margin-bottom: 24px; padding: 30px 16px 35px; height: auto; }
+  .plnt[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { display: inline-block; width: 50%; font-size: 18px !important; margin-bottom: 20px !important; }
+  .plnt[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-family: Montserrat-Medium; margin-bottom: 15px; padding-left: 29px; }
+  .plnt[_ngcontent-ng-c697214657] p.savep[_ngcontent-ng-c697214657] { display: inline-block; font-size: 16px; width: 50%; text-align: right; padding: 0px; }
+  .plnt[_ngcontent-ng-c697214657] p.savep[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 18px; font-family: Montserrat-Bold; }
+  .fmnfre[_ngcontent-ng-c697214657] { bottom: 8px; font-size: 12px; }
+  .redclr[_ngcontent-ng-c697214657] { max-width: 71%; }
+  .waypbox[_ngcontent-ng-c697214657] { top: 176px; }
+  .waypbox[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 37px; }
+  .invitiononly[_ngcontent-ng-c697214657] { margin-top: 100px; }
+  .clboxx[_ngcontent-ng-c697214657] { position: absolute; width: 740px; left: 0px; right: 0px; margin-left: auto; margin-right: auto; transform: none; top: calc(100% + 11px); margin-top: 0px; }
+  .hdttp[_ngcontent-ng-c697214657] { margin-bottom: 30px; }
+  .txtonvi[_ngcontent-ng-c697214657] { left: 0px; right: 0px; text-align: center; bottom: 175px; }
+  .shopl[_ngcontent-ng-c697214657] { width: 30%; }
+  .shopr[_ngcontent-ng-c697214657] { width: 70%; }
+  .cmnn.fptct[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { width: 100%; }
+  .cmnn.fptct[_ngcontent-ng-c697214657] { margin-bottom: 50px; }
+  .log-c[_ngcontent-ng-c697214657] { max-width: 708px; }
+  .l-part[_ngcontent-ng-c697214657] { width: 17%; }
+  .r-butns[_ngcontent-ng-c697214657] { width: 32%; }
+  .serchc[_ngcontent-ng-c697214657] { float: none; width: auto; position: absolute; top: 125px; left: 0px; right: 0px; z-index: 1; }
+  .sgstion-wrap[_ngcontent-ng-c697214657] { position: absolute; width: 740px; left: 0px; right: 0px; margin-left: auto; margin-right: auto; transform: none; top: calc(100% + 11px); margin-top: 0px; }
+  .pdate[_ngcontent-ng-c697214657] { width: 28%; }
+  .pmainsearc[_ngcontent-ng-c697214657] { width: 44%; }
+  .drdbox[_ngcontent-ng-c697214657] { z-index: 2; }
+  .gapboxs[_ngcontent-ng-c697214657], .hdr-bg-insurance[_ngcontent-ng-c697214657] .gapboxs[_ngcontent-ng-c697214657] { bottom: 43px; right: 0px; left: 0px; z-index: 0; }
+  .hdr-bg-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-tab-bg-DSEFE2VF.jpg") 0% 0% / cover no-repeat; }
+  .invitiononly[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 22px; }
+  .dinb[_ngcontent-ng-c697214657] { width: 100%; }
+  .pplus[_ngcontent-ng-c697214657] { margin-top: 80px; }
+  .pplus[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { margin-bottom: 20px; }
+  .ag-left[_ngcontent-ng-c697214657] { width: 100%; float: none; }
+  .agrigt[_ngcontent-ng-c697214657] { float: none; width: 402px; text-align: center; padding: 0px; margin: 70px auto 0px; }
+  .coua[_ngcontent-ng-c697214657] { margin-top: 80px; margin-bottom: 80px; }
+  .fptbs[_ngcontent-ng-c697214657] { max-width: 360px; margin: 0px auto; }
+  .cmnn[_ngcontent-ng-c697214657] { max-width: 708px; }
+  .lefbox[_ngcontent-ng-c697214657] { width: 83%; margin-bottom: 30px; }
+  .lefbox.wayplus[_ngcontent-ng-c697214657] { width: 90%; }
+  .lefbox.wayplus[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { margin-bottom: 50px; }
+  .box-4[_ngcontent-ng-c697214657] { width: 100%; margin-left: 0px; margin-right: 0px; }
+  .box-4[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { text-align: center; margin: 0px auto; display: block; }
+  .cmnn.member-fav[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { margin-bottom: 66px; }
+  .cmnn.blog-fav[_ngcontent-ng-c697214657] { margin-top: 100px; }
+  .slidg[_ngcontent-ng-c697214657] { width: 100%; }
+  .trstpi[_ngcontent-ng-c697214657] { width: 100%; padding-left: 0px; text-align: center; }
+  .trstpi[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { display: inline-block; }
+  .trsbox[_ngcontent-ng-c697214657] { vertical-align: middle; margin-left: 30px; width: 138px; height: 75px; background-size: 300px 177px; }
+  .tabrv[_ngcontent-ng-c697214657] { display: flex; flex-direction: column-reverse; }
+  .tabrv.clytw-rf[_ngcontent-ng-c697214657] { display: block; }
+  .wd-16[_ngcontent-ng-c697214657] { width: 25%; padding-left: 15px; padding-right: 15px; margin-bottom: 18px; }
+  .col-25per[_ngcontent-ng-c697214657] { width: 50%; margin-bottom: 20px; }
+  .ourpartner[_ngcontent-ng-c697214657] { margin-top: 100px; }
+  .bmner[_ngcontent-ng-c697214657] { margin-top: 40px; }
+  .wd-25[_ngcontent-ng-c697214657] { width: 50%; margin-bottom: 20px; }
+  .dwnld[_ngcontent-ng-c697214657] { text-align: left; }
+  .dwnld[_ngcontent-ng-c697214657] .cl[_ngcontent-ng-c697214657] { padding: 0px; margin-bottom: 60px; }
+  .dwnld[_ngcontent-ng-c697214657] .round.sideline[_ngcontent-ng-c697214657]::after { content: " "; position: absolute; top: 80px; left: 36px; width: 1px; height: 57px; z-index: 5; border-left: 1px dashed rgb(0, 132, 137); }
+  .round[_ngcontent-ng-c697214657] { float: left; }
+  .txt-app[_ngcontent-ng-c697214657] { width: 87%; margin-top: 0px; margin-bottom: 70px; }
+  .dwdv[_ngcontent-ng-c697214657] { float: left; width: 84%; margin-left: 10px; }
+  .dwdv.gsrwd[_ngcontent-ng-c697214657] { margin-top: 15px; }
+  .dwdv[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { margin: 0px 0px 7px; }
+  .appBtn[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; width: 268px; font-size: 18px; }
+  .appBtn[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { display: inline-block; margin-bottom: 0px; margin-left: 0px; margin-top: 4px; }
+  .dwicon[_ngcontent-ng-c697214657] { display: inline-block; background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -160px -74px no-repeat; width: 20px; height: 20px; vertical-align: top; }
+  .privc[_ngcontent-ng-c697214657] { margin-top: 100px; }
+  .hst[_ngcontent-ng-c697214657] { width: 100%; text-align: center; }
+  .rountsec[_ngcontent-ng-c697214657] { display: inline-block !important; }
+  .inurow[_ngcontent-ng-c697214657] { margin-left: 0px; margin-right: 0px; margin-top: 80px; }
+  .lfbx[_ngcontent-ng-c697214657] { width: 100%; margin: auto; text-align: center; }
+  .lfbx[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { width: 100%; }
+  .lfbx[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; font-size: 22px; }
+  .rhtbx-n[_ngcontent-ng-c697214657] { float: none; width: 40%; margin: auto auto 32px; text-align: center; }
+  .agnt[_ngcontent-ng-c697214657] { max-width: 100%; border-radius: 0px; border-right: 0px; border-left: 0px; margin-top: 100px; }
+  .agnt[_ngcontent-ng-c697214657] .dgn-phdv[_ngcontent-ng-c697214657] { border-radius: 0px; }
+  .agnt[_ngcontent-ng-c697214657] .agnt-covr[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/family-tab-RLBKVOC7.jpg") 0% 0% / cover no-repeat; display: inline-block; height: 411px; width: 341px; }
+  .agnt[_ngcontent-ng-c697214657] .lif[_ngcontent-ng-c697214657] { padding: 36px 40px 36px 70px; }
+  .agnt[_ngcontent-ng-c697214657] .svbtn[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; }
+  .cmnn.persngt[_ngcontent-ng-c697214657] { width: 100%; padding: 0px; max-width: 100%; }
+  .esstart[_ngcontent-ng-c697214657] { margin-top: 100px; }
+  .cmnn.mvseciu[_ngcontent-ng-c697214657] { max-width: 100%; }
+  .mvseciu[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 16px; width: 100%; margin-bottom: 40px; }
+  .mvseciu[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 122.5px; height: 50px; }
+  .plansinv[_ngcontent-ng-c697214657] { max-width: 370px; }
+  .rubem[_ngcontent-ng-c697214657] { width: 100%; margin-bottom: 40px; }
+  .button-container[_ngcontent-ng-c697214657] { justify-content: center; }
+  .hdttp[_ngcontent-ng-c697214657] { min-height: 670px; }
+  .tpvideo[_ngcontent-ng-c697214657] { height: 670px; }
+}
+
+@media (min-width: 1px) and (max-width: 991px) {
+  .serchrou[_ngcontent-ng-c697214657] { width: 740px; }
+  .serchrou[_ngcontent-ng-c697214657] ~ .sgstion-wrap[_ngcontent-ng-c697214657], .serchrou[_ngcontent-ng-c697214657] ~ .clboxx[_ngcontent-ng-c697214657] { left: 0px; right: 0px; margin-left: auto; margin-right: auto; width: 740px; transform: none; }
+}
+
+@media (min-width: 1px) and (max-width: 767px) {
+  .clboxx[_ngcontent-ng-c697214657], .calender-backdrop[_ngcontent-ng-c697214657] { display: none !important; }
+  .burger-btn[_ngcontent-ng-c697214657] .burger-btn[_ngcontent-ng-c697214657] { left: 3px; }
+  .subbox[_ngcontent-ng-c697214657] { position: fixed; top: 0px; width: 220px; right: 0px; left: auto; border-radius: 0px; height: 100%; }
+  .subbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { border-bottom: 1px solid rgb(238, 238, 238); padding: 10px 28px; }
+  .subbox[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] .backbtnb[_ngcontent-ng-c697214657] { padding: 20px 28px; }
+  .zipboxaoht[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { margin-top: 40px; }
+  .wayplusplan[_ngcontent-ng-c697214657] { margin-top: 50px; }
+  .wayplusplan[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; font-family: Montserrat-Bold; }
+  .wayplusplan[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { font-size: 18px; font-family: Montserrat-Bold; }
+  .redclr[_ngcontent-ng-c697214657] { max-width: 100%; }
+  .waypbox[_ngcontent-ng-c697214657] { top: 209px; }
+  .waypbox.insuboz[_ngcontent-ng-c697214657] { top: 325px; }
+  .waypbox[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 18px; margin-bottom: 8px; }
+  .waypbox[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 14px; width: 65%; margin: 0px auto; line-height: 18px; }
+  .invitiononly[_ngcontent-ng-c697214657] { margin-top: 100px; }
+  .invitiononly[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 22px; }
+  .invitiononly[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 18px !important; font-family: Montserrat-Bold; }
+  .zipboxaoht[_ngcontent-ng-c697214657] .emailpin[_ngcontent-ng-c697214657] { left: 4%; background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -165px -612px no-repeat; width: 23px; height: 18px; }
+  .howitworks[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/how-it-works-mobile-KGII644T.svg") -5px 0px no-repeat; width: 292px; height: 865px; }
+  .howitworks.wyp2e[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/how-it-work-wayp-mobile-JHF35E7N.svg") -2px -5px no-repeat; width: 295px; height: 897px; }
+  .lgsiu[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -131px -7px no-repeat; width: 74px; height: 38px; }
+  .schicon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -222px -20px no-repeat; width: 15px; height: 15px; }
+  .g-logo[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -16px -67px no-repeat; width: 28px; height: 30px; }
+  .g-star[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -105px -76px no-repeat; width: 15px; height: 15px; }
+  .g-h-star[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -126px -76px no-repeat; width: 16px; height: 15px; }
+  .apl-logo[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -62px -66px no-repeat; width: 27px; height: 32px; }
+  .leftaero[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -200px -83px no-repeat; width: 20px; height: 7px; }
+  .lefbox[_ngcontent-ng-c697214657] { width: 100%; }
+  .secwaygren[_ngcontent-ng-c697214657] { padding-bottom: 100px; margin-top: 0px; }
+  .lefbox.wayplus[_ngcontent-ng-c697214657] { width: 70%; }
+  .lefbox.wayplus[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 24px; line-height: 30px; padding-right: 0px; }
+  .lefbox.wayplus[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 18px; }
+  .cmnn[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 24px; text-align: center; }
+  .hdr-bg-wayplus[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/wayplus-mobile-bg-U36RDADM.jpg") 0% 0% / cover no-repeat; }
+  .hdr-bg-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-bg-mob-VZOUYXKT.jpg") 0% 0% / cover no-repeat; }
+  .hdr-bg-insurance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insurance-bg-mobile-OX26H2OQ.jpg") 0% 0% / cover no-repeat; }
+  .hdr-bg-other[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/other-mob-bg-FYFOOPOS.jpg") 0% 0% / cover no-repeat; }
+  .hdr-bg-carwash[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/hdr-carwash-mobile-BDWLMSYT.jpg") 0% 0% / cover no-repeat; }
+  .hdr-bg-autorefinance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-refinance-mobile-SKDS32OP.jpg") 0% 0% / cover no-repeat; min-height: 574px !important; margin-bottom: 10px !important; }
+  .hdr-bg-gas[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/gas-background-mobile-UYI4CUXN.jpg") 0% 0% / cover no-repeat; min-height: 574px !important; margin-bottom: 10px !important; }
+  .gashut[_ngcontent-ng-c697214657] { padding-left: 30px; }
+  .gashut[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { width: 100%; text-align: left; }
+  .log-c[_ngcontent-ng-c697214657] { max-width: 100%; padding-left: 15px; padding-right: 15px; }
+  .dwap[_ngcontent-ng-c697214657] { display: none; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] { position: relative; padding-bottom: 7px; padding-left: 15px; padding-right: 15px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -155px -379px no-repeat; width: 19px; height: 12px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-insurance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -211px -380px no-repeat; width: 17px; height: 12px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-carwash[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -188px -378px no-repeat; width: 13px; height: 12px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-otherservice[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -237px -380px no-repeat; width: 12px; height: 12px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-wayplus[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -257px -373px no-repeat; width: 18px; height: 18px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-gas[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -241px -441px no-repeat; width: 10px; height: 13px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-autorefinance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -313px -135px no-repeat; width: 17px; height: 16px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-blog[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -182px -447px no-repeat; width: 18px; height: 10px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-ev[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -241px -499px no-repeat; width: 12px; height: 13px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-services[_ngcontent-ng-c697214657] { background: url("https://www.way.com/assets/images/services/rm-sprite.png") -308px -64px / 555px 590px no-repeat; width: 14px; height: 17px; display: inline-block; margin-right: 8px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] .mb-mileage-tracker[_ngcontent-ng-c697214657] { width: 16px; height: 13px; background: url("https://www.way.com/media/mileage-tracker-mob-home-header-icon-XG67IF2E.svg") 0% 0% / contain no-repeat; display: inline-block; margin-right: 8px; margin-top: -4px; vertical-align: middle; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { vertical-align: middle; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: rgba(196, 196, 196, 0.4); border-radius: 100px; color: rgb(255, 255, 255); height: 34px; padding: 0px 11px; margin-right: 8px; font-size: 12px; font-family: Montserrat-Bold; margin-bottom: 8px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] { color: rgb(0, 132, 137); background: rgb(255, 255, 255); }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -155px -396px no-repeat; width: 19px; height: 12px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-insurance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -211px -397px no-repeat; width: 17px; height: 12px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-ev[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -241px -517px no-repeat; width: 12px; height: 13px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-services[_ngcontent-ng-c697214657] { background: url("https://www.way.com/assets/images/services/rm-sprite.png") -308px -64px / 555px 590px no-repeat; width: 14px; height: 17px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-carwash[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -188px -395px no-repeat; width: 13px; height: 12px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-otherservice[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -237px -396px no-repeat; width: 12px; height: 12px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-wayplus[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -257px -394px no-repeat; width: 18px; height: 18px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-gas[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -241px -461px no-repeat; width: 10px; height: 13px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-autorefinance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -288px -135px no-repeat; width: 17px; height: 16px; }
+  .tpsearchbtn[_ngcontent-ng-c697214657] { top: -1px; right: -1px; }
+  .chdonwbuton[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -238px -84px no-repeat; width: 11px; height: 6px; float: right; margin-top: 10px; }
+  .serchc[_ngcontent-ng-c697214657] { top: 150px; z-index: 10; }
+  .serchrou[_ngcontent-ng-c697214657] { width: 88%; height: 70px; border-radius: 100px; }
+  .serchrou.active[_ngcontent-ng-c697214657] .tpsearchbtn[_ngcontent-ng-c697214657] { width: 21.4%; }
+  .serchrou.active[_ngcontent-ng-c697214657] .schtext[_ngcontent-ng-c697214657] { display: none; }
+  .pmain[_ngcontent-ng-c697214657] { width: 79%; }
+  .pmain[_ngcontent-ng-c697214657] label[_ngcontent-ng-c697214657] { margin-bottom: 0px; }
+  .pmainsearc-al[_ngcontent-ng-c697214657] { height: 69px; width: 100%; padding: 13px 10px 13px 27px; }
+  .pmainsearc-al[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { font-size: 16px; }
+  .pmainsearc[_ngcontent-ng-c697214657] { height: 69px; width: 100%; padding: 13px 27px; }
+  .pmainsearc[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { font-size: 16px; }
+  .pdate[_ngcontent-ng-c697214657] { display: none; }
+  .tpsearchbtn[_ngcontent-ng-c697214657] { width: 21.4%; height: 70px; }
+  .slectedds[_ngcontent-ng-c697214657] { width: 43%; height: 69px; display: none; }
+  .serviceddd[_ngcontent-ng-c697214657] { display: none; }
+  .inputst[_ngcontent-ng-c697214657] { width: 76%; margin-left: 17px; padding: 24px 0px; }
+  .input-ser[_ngcontent-ng-c697214657] { font-size: 16px; padding-left: 10px; }
+  .pmainsearc.active[_ngcontent-ng-c697214657]::before, .pmainsearc[_ngcontent-ng-c697214657]:hover::before { height: 70px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] { margin-bottom: 20px; }
+  .mb-tabbtn[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657]:last-of-type { margin-right: 0px; }
+  .r-butns[_ngcontent-ng-c697214657] { width: 70%; }
+  .hdttp[_ngcontent-ng-c697214657] { margin-bottom: 40px; }
+  .hdttp.hdr-bg-wayplus[_ngcontent-ng-c697214657] { min-height: 391px; }
+  .waypbox[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 27px; }
+  .txtonvi[_ngcontent-ng-c697214657] { bottom: 100px; }
+  .txtonvi[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657], .txtonvi[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657]:where(.txtonvi-title) { font-size: 22px; }
+  .txtonvi[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657]:where(:not(.txtonvi-title)) { font-size: 15px; }
+  .gapboxs[_ngcontent-ng-c697214657] { bottom: 28px; }
+  .cmnn.fptct[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; margin-bottom: 30px; }
+  .tproub[_ngcontent-ng-c697214657] { text-align: center; }
+  .tproub[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { padding: 0px 15px; font-size: 16px; height: 40px; }
+  .shopl[_ngcontent-ng-c697214657] { float: none; width: 100%; }
+  .shopl[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 24px; margin-top: 15px; }
+  .shopr[_ngcontent-ng-c697214657] { float: none; width: 100%; }
+  .alhte[_ngcontent-ng-c697214657] { padding: 20px 0px; }
+  .ibod[_ngcontent-ng-c697214657] { width: 30%; }
+  .cbod[_ngcontent-ng-c697214657] { width: 70%; }
+  .waypbox.evpagge[_ngcontent-ng-c697214657] { top: 325px; }
+  .fptbs[_ngcontent-ng-c697214657] { margin: 0px auto; padding-left: 15px; padding-right: 15px; }
+  .ggl-box[_ngcontent-ng-c697214657] { width: 50.5%; padding-right: 4.6%; }
+  .ggl-box[_ngcontent-ng-c697214657] .ttr[_ngcontent-ng-c697214657] { padding-right: 10px; }
+  .apl-box[_ngcontent-ng-c697214657] { width: 47%; padding-left: 4.5%; text-align: left; }
+  .flt-schwrap[_ngcontent-ng-c697214657] { position: fixed; top: 800px; border-top-left-radius: 30px; border-top-right-radius: 30px; right: 0px; background: rgb(255, 255, 255); width: 100%; height: calc(-50px + 100vh); z-index: 1000; padding: 15px 3.2% 0px; overflow: scroll; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .cnclbtn[_ngcontent-ng-c697214657] { background-color: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin-bottom: 15px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .pmainsearc.active[_ngcontent-ng-c697214657]::before, .flt-schwrap[_ngcontent-ng-c697214657] .pmainsearc[_ngcontent-ng-c697214657]:hover::before { content: none; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .lefteroran[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -157px -443px no-repeat; width: 9px; height: 18px; display: inline-block; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .serchrou[_ngcontent-ng-c697214657] { width: 100%; margin-bottom: 15px; margin-top: 25px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .tpsearchbtn[_ngcontent-ng-c697214657] { width: 70px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] { margin-bottom: 25px; white-space: normal; display: flex; flex-flow: row; place-content: center; align-items: center; padding: 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { background: rgb(242, 242, 242); color: rgb(129, 129, 129); }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] { background: rgb(230, 243, 244); color: rgb(0, 132, 137); }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -155px -396px no-repeat; width: 19px; height: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-insurance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -211px -397px no-repeat; width: 17px; height: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] .mb-carwash[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -188px -395px no-repeat; width: 13px; height: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] .mb-parking[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -155px -427px no-repeat; width: 19px; height: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] .mb-insurance[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -211px -428px no-repeat; width: 17px; height: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .mb-tabbtn[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] .mb-carwash[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -188px -426px no-repeat; width: 13px; height: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .inner-addon[_ngcontent-ng-c697214657] { position: relative; width: 80%; border-radius: 4px; border: 1px solid rgb(224, 224, 224); float: left; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .searchBox[_ngcontent-ng-c697214657] { font-family: Montserrat-Medium; height: 50px; border-radius: 4px; border: 0px; background-color: rgb(255, 255, 255); width: 100%; padding-left: 32px; padding-right: 10px; font-size: 16px; color: rgb(0, 0, 0); }
+  .flt-schwrap[_ngcontent-ng-c697214657] .pinIconCont[_ngcontent-ng-c697214657] { position: absolute; padding: 13px 10px; pointer-events: none; left: 0px; font-size: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .pinIconCont[_ngcontent-ng-c697214657] .pinIcon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/Desktop_NewHomeSprite-ODRIE34D.svg") -39px 0px no-repeat; width: 14px; height: 20px; display: inline-block; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .shbtnw[_ngcontent-ng-c697214657] { width: 20%; margin-top: 0px; float: left; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .shbtnw[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; font-weight: 400; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: 100%; height: 50px; background-color: transparent; color: rgb(83, 90, 83); text-transform: uppercase; font-size: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .sc-rslt[_ngcontent-ng-c697214657] { padding: 0px; height: auto; border: 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .sc-rslt[_ngcontent-ng-c697214657] h5[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); line-height: normal; font-size: 16px; font-family: Montserrat-Bold; -webkit-text-stroke: 0px rgb(224, 224, 224); margin: 0px 0px 28px; padding: 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] { margin: 0px; padding: 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { list-style: none; cursor: pointer; margin-bottom: 16px; padding: 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] span.ic[_ngcontent-ng-c697214657] { width: 10%; float: left; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] { width: 90%; float: left; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { -webkit-text-stroke: 0px rgb(224, 224, 224); font-family: Montserrat-Medium; line-height: normal; font-size: 16px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-bottom: 2px; color: rgb(83, 90, 83); }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-family: Montserrat-Regular; color: rgb(83, 90, 83); font-size: 14px; line-height: normal; font-weight: 400; -webkit-text-stroke: 0px rgb(224, 224, 224); }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .parking-ic[_ngcontent-ng-c697214657], .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .carwash-ic[_ngcontent-ng-c697214657], .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .activities-ic[_ngcontent-ng-c697214657], .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .performer-ic[_ngcontent-ng-c697214657], .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .venue-ic[_ngcontent-ng-c697214657], .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .eventvenue-ic[_ngcontent-ng-c697214657], .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .events-ic[_ngcontent-ng-c697214657] { position: relative; top: auto; left: auto; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .w-rslt[_ngcontent-ng-c697214657] .lns[_ngcontent-ng-c697214657] .ancr[_ngcontent-ng-c697214657] { color: rgb(0, 132, 137) !important; margin-bottom: 0px !important; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .tp[_ngcontent-ng-c697214657] { border: 0px; padding: 18px 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .tp[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { margin-right: 10px; font-family: Montserrat-Medium; color: rgb(83, 90, 83); font-size: 14px; -webkit-text-stroke: 0px rgb(224, 224, 224); height: 34px; border-radius: 4px; border: 1px solid rgb(224, 224, 224); background-color: rgb(255, 255, 255); padding: 8px 10px; line-height: 0; margin-bottom: 10px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .tp[_ngcontent-ng-c697214657] button.active[_ngcontent-ng-c697214657] { background-color: rgb(0, 132, 137); color: rgb(255, 255, 255); }
+  .flt-schwrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] { padding: 0px; margin: 0px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); font-size: 16px; font-family: Montserrat-Medium; font-weight: 400; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] .pinIcon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/Desktop_NewHomeSprite-ODRIE34D.svg") -39px 0px no-repeat; width: 14px; height: 20px; margin-right: 12px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] .gpowered[_ngcontent-ng-c697214657] { margin-bottom: 16px; }
+  .flt-schwrap[_ngcontent-ng-c697214657] .g-rslt[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { list-style-type: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 42px; cursor: pointer; padding: 0px; }
+  .cmnn[_ngcontent-ng-c697214657] { max-width: 100%; width: 100%; padding-left: 15px; padding-right: 15px; }
+  .lefbox[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 23px; margin-top: 36px; text-align: left; }
+  .lefbox[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 18px; }
+  .box-4[_ngcontent-ng-c697214657] { padding-left: 18px; padding-right: 18px; }
+  .osdf[_ngcontent-ng-c697214657] { width: 100%; padding-right: 0px; padding-left: 0px; text-align: center; margin-bottom: 0px; }
+  .osdf[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { }
+  .osdf[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; margin-bottom: 60px; }
+  .osdf[_ngcontent-ng-c697214657] p.min100[_ngcontent-ng-c697214657] { min-height: auto; }
+  .discountcar-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -133px -466px no-repeat; width: 92px; height: 89px; }
+  .gas-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/roadside-assit-mobile-TIWTBIJY.png") 0px 0px no-repeat; width: 95px; height: 85px; }
+  .insurancessdf-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -22px -571px no-repeat; width: 91px; height: 90px; }
+  .airportsp-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -16px -131px no-repeat; width: 93px; height: 89px; }
+  .hourlyp-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -128px -131px no-repeat; width: 106px; height: 89px; }
+  .monthlyp-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -130px -251px no-repeat; width: 92px; height: 89px; }
+  .eventp-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -17px -360px no-repeat; width: 90px; height: 89px; }
+  .lfboxbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -277px -27px no-repeat; }
+  .cmnn.sutthous[_ngcontent-ng-c697214657] { padding: 0px; }
+  .cmnn.sutthous[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { text-align: left; }
+  .cmnn.sutthous[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { margin-bottom: 45px; }
+  .contblo[_ngcontent-ng-c697214657] span.tags[_ngcontent-ng-c697214657] { padding: 3px 12px; }
+  .bnrblck.bnrblckbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-save-bg-mobile-HJRFAKYM.jpg") 0% 0% / cover no-repeat; padding: 62px 15px; }
+  .cmnn.popcities[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 24px; margin-bottom: 50px; }
+  .popcities[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { display: block; margin-top: 0px; }
+  .popcities[_ngcontent-ng-c697214657] .prtchicgo[_ngcontent-ng-c697214657] { margin-bottom: 30px; }
+  .popcities[_ngcontent-ng-c697214657] .part3b[_ngcontent-ng-c697214657] { width: 100%; padding: 0px; }
+  .popcities[_ngcontent-ng-c697214657] .poprow[_ngcontent-ng-c697214657] { padding: 0px; }
+  .bg-chicago[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/chicago-bg-mobile-GVJLVN37.jpg"); }
+  .bg-austin[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/aus-bg-mob-GBB4OB5J.jpg"); }
+  .bg-los[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/la-bg-mob-F7N5E7PI.jpg"); }
+  .bg-ny[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/ny-bg-mob-MNQYGQXU.jpg"); }
+  .bg-sfon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/sf-bg-mob-IL64VNAF.jpg"); }
+  .cmnn.prtnerwy[_ngcontent-ng-c697214657] { max-width: 100%; padding: 0px; }
+  .cmnn.pplus[_ngcontent-ng-c697214657] { padding: 0px; margin-top: 60px; }
+  .cmnn.pplus[_ngcontent-ng-c697214657] .itsmnbo[_ngcontent-ng-c697214657] { padding-left: 15px; padding-right: 15px; margin-top: 0px; }
+  .wap[_ngcontent-ng-c697214657] { padding-top: 56px; }
+  .wap[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; margin-bottom: 62px; }
+  .ptebg.ptebgbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/partner-bg-parking-mobile-Q4IQOSAU.jpg") 0% 0% / cover no-repeat; }
+  .ptebg.carwashbgg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/partner-bg-carwash-mobile-VABESKHJ.jpg") 0% 0% / cover no-repeat; padding: 68px 60px; }
+  .ptebg[_ngcontent-ng-c697214657] { padding: 51px 60px; }
+  .ptebg[_ngcontent-ng-c697214657] .inteh[_ngcontent-ng-c697214657] { width: 100%; text-align: center; }
+  .ptebg[_ngcontent-ng-c697214657] .inteh[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { font-size: 24px; margin-bottom: 12px; }
+  .ptebg[_ngcontent-ng-c697214657] .inteh[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 16px; margin-bottom: 25px; }
+  .ptebg[_ngcontent-ng-c697214657] .inteh[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { background-color: rgb(0, 132, 137); width: 187px; height: 50px; font-size: 16px; }
+  .ings[_ngcontent-ng-c697214657] { width: 50%; float: left; }
+  .membox[_ngcontent-ng-c697214657] { margin-bottom: 25px; }
+  .tetsbox[_ngcontent-ng-c697214657] { width: 100%; float: none; padding-right: 0px; }
+  .tetsbox[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { margin-bottom: 20px; }
+  .imgsbox[_ngcontent-ng-c697214657] { width: 100%; float: none; }
+  .imgsbox[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657], .imgsbox[_ngcontent-ng-c697214657] iframe[_ngcontent-ng-c697214657] { margin-bottom: 20px; }
+  .itsmnbo[_ngcontent-ng-c697214657] { display: block; flex-wrap: wrap-reverse; border-radius: 0px; border-left-width: medium; border-left-style: none; border-left-color: currentcolor; border-right-width: medium; border-right-style: none; border-right-color: currentcolor; padding: 16px 0px; }
+  .trstpi[_ngcontent-ng-c697214657] { text-align: left; }
+  .trstpi[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { float: left; padding-left: 15px; font-size: 22px; text-align: left; font-family: Montserrat-Bold; margin-top: 18px; }
+  .trsbox[_ngcontent-ng-c697214657] { margin-left: 0px; float: right; }
+  .boxxe3[_ngcontent-ng-c697214657] { margin-bottom: 20px; width: 33.33%; padding-left: 10px; padding-right: 10px; }
+  .comnybox[_ngcontent-ng-c697214657] { width: 100%; margin: 0px auto; }
+  .sidequotes[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; margin-bottom: 16px; }
+  .sidequotes[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { font-size: 14px; }
+  .tglbtj[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { font-size: 14px; padding: 0px 10px; }
+  .wd-16[_ngcontent-ng-c697214657] { width: 50%; padding-left: 7px; padding-right: 7px; }
+  .rowshe[_ngcontent-ng-c697214657] { margin-left: 0px; margin-right: 0px; }
+  .mediasec[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 18px; }
+  .tabs-bt[_ngcontent-ng-c697214657] { display: none; }
+  .ourpartner[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { text-align: center; }
+  .cmnn.member-fav[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { text-align: center; margin-bottom: 50px; }
+  .favrpw[_ngcontent-ng-c697214657] { margin-right: 0px; margin-left: 0px; padding-left: 40px; padding-right: 40px; }
+  .favrpw[_ngcontent-ng-c697214657] .lxx4[_ngcontent-ng-c697214657] { width: 100%; float: none; padding-left: 0px; padding-right: 0px; margin-bottom: 25px; }
+  .wayadrow[_ngcontent-ng-c697214657] { margin-left: 0px; margin-right: 0px; }
+  .col-25per[_ngcontent-ng-c697214657] { width: 100%; float: none; padding-left: 0px; padding-right: 0px; }
+  .blog-row[_ngcontent-ng-c697214657] { margin-left: 0px; margin-right: 0px; }
+  .blog-row[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] { margin-right: 0px; }
+  .wd-25[_ngcontent-ng-c697214657] { width: 100%; float: none; padding-left: 0px; padding-right: 0px; }
+  .wnrmnth[_ngcontent-ng-c697214657] { min-height: 750px; padding: 30px 0px; }
+  .wnrmnth.wnrmnthng[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/winner-mobile-bg-LXGP5P5M.jpg") 0% 0% / cover no-repeat; }
+  .wnrmnth[_ngcontent-ng-c697214657] .tegsd[_ngcontent-ng-c697214657] { width: 100%; text-align: center; float: none; }
+  .wnrmnth[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { white-space: normal; margin-bottom: 28px; }
+  .wnrmnth[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 242px; height: 71px; font-size: 30px; margin-bottom: 28px; }
+  .wnrmnth[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { width: 100%; margin-bottom: 37px; font-size: 16px; }
+  .wnrmnth[_ngcontent-ng-c697214657] .wnrsbg[_ngcontent-ng-c697214657] { float: none; width: 90%; margin: 30px auto 0px; height: auto; }
+  .dwnld[_ngcontent-ng-c697214657] { text-align: center; margin: 0px; }
+  .dwnld[_ngcontent-ng-c697214657] .round[_ngcontent-ng-c697214657] { float: none; margin-bottom: 35px; width: 98px; height: 98px; }
+  .dwnld[_ngcontent-ng-c697214657] .dwdv[_ngcontent-ng-c697214657] { float: none; width: 90%; margin: auto auto 71px; }
+  .dwnld[_ngcontent-ng-c697214657] .quot-ic[_ngcontent-ng-c697214657] { height: 98px; background-position: -2282px -180px; }
+  .dwnld[_ngcontent-ng-c697214657] .bel-ic[_ngcontent-ng-c697214657] { height: 98px; background-position: -2497px -193px; }
+  .dwnld[_ngcontent-ng-c697214657] .doc-ic[_ngcontent-ng-c697214657] { height: 98px; background-position: -2706px -183px; }
+  .dwnld[_ngcontent-ng-c697214657] .revard-ic[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/reward-icon-mobile-KPNFEWWA.svg") 0px 0px no-repeat; width: 98px; height: 98px; }
+  .txt-app[_ngcontent-ng-c697214657] { margin-top: 0px; width: 95%; margin-bottom: 30px; }
+  .txt-app[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { width: 100%; }
+  .appBtn[_ngcontent-ng-c697214657] { width: 100%; margin-top: 24px; }
+  .dwnld[_ngcontent-ng-c697214657] .round.sideline[_ngcontent-ng-c697214657]::after { top: 215px; left: 46px; }
+  .insubdkf[_ngcontent-ng-c697214657] .dwnld[_ngcontent-ng-c697214657] .round.sideline[_ngcontent-ng-c697214657]::after { top: 235px; }
+  .dwnld[_ngcontent-ng-c697214657] .cl[_ngcontent-ng-c697214657] { margin-bottom: 20px; }
+  .bnrblck.bnrblckbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-save-bg-mobile-HJRFAKYM.jpg") 0% 0% / cover no-repeat; padding: 37px 15px 60px; }
+  .bmner[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-family: Montserrat-Regular; width: 90%; margin: 0px auto 30px; }
+  .carwsvoucher-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/carwash-mobile-X2S37V6X.svg") -640px -55px no-repeat; width: 90px; height: 89px; }
+  .carwassubs-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/carwash-mobile-X2S37V6X.svg") -759px -55px no-repeat; width: 90px; height: 89px; }
+  .bnrblck.carwsred[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/red-ng-carwash-mobile-D47HU6J5.jpg") 0% 0% / cover no-repeat; padding: 40px 35px 62px; }
+  .col4[_ngcontent-ng-c697214657] { width: 100%; }
+  .pycws[_ngcontent-ng-c697214657] .ml5[_ngcontent-ng-c697214657] { width: 92%; }
+  .greybsdf[_ngcontent-ng-c697214657] { width: 100%; margin: 0px 0px 18px; }
+  .greybsdf[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; }
+  .greybsdf[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] font[_ngcontent-ng-c697214657] { font-family: Montserrat-Regular; }
+  .ultscdf[_ngcontent-ng-c697214657] { width: 100%; margin: 0px; height: 450px; }
+  .boxcarw[_ngcontent-ng-c697214657] { margin-bottom: 18px; }
+  .autoinc-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -3px -6px no-repeat; width: 98px; height: 89px; }
+  .autohome-inc-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -108px -6px no-repeat; width: 96px; height: 89px; }
+  .auto-rentinc-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -211px -6px no-repeat; width: 100px; height: 90px; }
+  .rvinc-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -319px -6px no-repeat; width: 97px; height: 89px; }
+  .motor-inc-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -430px -6px no-repeat; width: 104px; height: 89px; }
+  .rountsec[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -567px -37px no-repeat; }
+  .lighninitn[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -46px -146px no-repeat; }
+  .persdict[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -127px -149px no-repeat; }
+  .buyonpho[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -261px -159px no-repeat; }
+  .shponlien[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -359px -451px no-repeat; }
+  .clagenmob[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -19px -434px no-repeat; }
+  .phoneicond[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -435px -192px no-repeat; }
+  .faqque[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -994px -122px no-repeat; left: 70%; top: -6px; }
+  .faqbtn[_ngcontent-ng-c697214657] .expandbtn[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -45px -277px no-repeat; }
+  .faqbtn.faqopen[_ngcontent-ng-c697214657] .expandbtn[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -45px -341px no-repeat; }
+  .lftaero[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -123px -297px no-repeat; }
+  .rightaero[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -193px -297px no-repeat; }
+  .howitwork[_ngcontent-ng-c697214657] { margin-top: 80px; padding-bottom: 20px; }
+  .hst[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; margin-bottom: 15px; }
+  .hst[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 18px; margin-bottom: 60px; }
+  .whttb[_ngcontent-ng-c697214657] { width: 100%; padding-left: 60px; padding-right: 60px; float: none; }
+  .privc[_ngcontent-ng-c697214657] { margin-top: 80px; }
+  .rhtbx-n[_ngcontent-ng-c697214657] { width: 100%; }
+  .lfbx[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 24px; margin-bottom: 15px; }
+  .lfbx[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; }
+  .agnt[_ngcontent-ng-c697214657] { margin-top: 50px; border: 0px; padding: 20px 0px; text-align: center !important; }
+  .agnt[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 16px; }
+  .agnt[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] { text-align: left; }
+  .agnt[_ngcontent-ng-c697214657] .svbtn[_ngcontent-ng-c697214657] { width: 100%; margin-top: 30px; font-family: Montserrat-Bold; }
+  .agnt[_ngcontent-ng-c697214657] .agnt-covr[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/family-mobile-TERGUSJN.jpg") 0% 0% / cover no-repeat; height: 462px; width: 100%; }
+  .agnt[_ngcontent-ng-c697214657] .lif[_ngcontent-ng-c697214657] { padding: 58px 40px; text-align: center !important; }
+  .agnt[_ngcontent-ng-c697214657] .row[_ngcontent-ng-c697214657] { margin: 0px; }
+  .esstart[_ngcontent-ng-c697214657] { margin-top: 0px; }
+  .esstart[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; }
+  .zipbox[_ngcontent-ng-c697214657] { position: relative; }
+  .zipbox[_ngcontent-ng-c697214657] input[_ngcontent-ng-c697214657] { width: 100%; margin-right: 0px; margin-bottom: 10px; }
+  .zipbox[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 100%; }
+  .zipbox[_ngcontent-ng-c697214657] .zippin[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/insu-mobile-frame-7M7FI36P.svg") -272px -300px no-repeat; width: 19px; height: 23px; position: absolute; top: 13px; left: 15px; display: inline-block !important; }
+  p.andbox[_ngcontent-ng-c697214657] { margin: 0px; }
+  p.andbox[_ngcontent-ng-c697214657]::after { width: 140px; }
+  p.andbox[_ngcontent-ng-c697214657]::before { width: 140px; }
+  .clagenmob[_ngcontent-ng-c697214657] { margin-top: 50px; }
+  .insurfaq[_ngcontent-ng-c697214657] { margin-top: 66px; }
+  .insurow[_ngcontent-ng-c697214657] { max-width: 100%; padding-left: 15px; padding-right: 15px; }
+  .phbtnnt[_ngcontent-ng-c697214657] { width: 100%; }
+  .insuright[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 24px; width: 75%; margin-bottom: 50px; }
+  .cmnn.thingstodo[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657], .cmnn.pufmel[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { text-align: left; }
+  .cmnn.thingstodo[_ngcontent-ng-c697214657] p.titlsng[_ngcontent-ng-c697214657], .cmnn.pufmel[_ngcontent-ng-c697214657] p.titlsng[_ngcontent-ng-c697214657] { font-size: 16px; margin-bottom: 40px; }
+  .col4box[_ngcontent-ng-c697214657] { width: 100%; }
+  .mvtikestq.mvtikestqbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/moview-ticket-ng-mob-4MNWH64U.jpg") 0% 0% / cover no-repeat; }
+  .mvtikestq[_ngcontent-ng-c697214657] { padding: 55px 31px; text-align: center; }
+  .dwapiuasg.dwapiuasgbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/download-app-bg-mob-5WM3OUGP.jpg") 0% 0% / cover no-repeat; }
+  .dwapiuasg[_ngcontent-ng-c697214657] { padding: 53px 15px; text-align: center; }
+  .hstwihway.hstwihwaybg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/hosting-w-way-mob-ONOEOBFB.jpg") 0% 0% / cover no-repeat; }
+  .hstwihway[_ngcontent-ng-c697214657] { padding: 136px 0px 56px; box-shadow: rgba(0, 0, 0, 0.2) 4px 4px 10px; border-radius: 0px; text-align: center; }
+  .gybusdf[_ngcontent-ng-c697214657] { width: 90%; margin: 0px auto; float: none; text-align: center; }
+  .cmnn.mvseciu[_ngcontent-ng-c697214657], .cmnn.dwnkjhsdfp[_ngcontent-ng-c697214657] { padding: 0px; }
+  .dwapiuasg[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { width: 100%; }
+  .cmnn.hstingwibwy[_ngcontent-ng-c697214657] { padding: 0px; }
+  .cmnn.hstingwibwy[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { margin-bottom: 31px; }
+  .actvuty-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/ot-mobile-ALLSUUWK.svg") -640px -55px no-repeat; width: 89px; height: 89px; }
+  .trasdfnk-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/ot-mobile-ALLSUUWK.svg") -1099px -55px no-repeat; width: 89px; height: 89px; }
+  .no-evnts[_ngcontent-ng-c697214657] { display: block; text-align: center; }
+  .no-evnts[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 16px; }
+  .cmnn.rusercm[_ngcontent-ng-c697214657] { margin-top: 50px; margin-bottom: 80px; }
+  .returnuser[_ngcontent-ng-c697214657] { max-width: 100%; width: 100%; height: auto; }
+  .r-img[_ngcontent-ng-c697214657] { width: 100%; float: none; }
+  .r-img[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { border-radius: 4px; }
+  .r-cnt[_ngcontent-ng-c697214657] { width: 100%; float: none; padding: 16px; }
+  .r-book[_ngcontent-ng-c697214657] { width: 100%; float: none; padding: 0px 16px 19px; }
+  .r-book[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { margin-bottom: 10px; text-align: left; }
+  .r-book[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 100%; }
+  .afinbox[_ngcontent-ng-c697214657] { top: 225px; }
+  .afinbox[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-size: 26px; margin: 0px auto 15px; width: 80%; }
+  .afinbox[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 14px; }
+  .afinbox[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { margin-top: 40px; width: 160px; height: 50px; }
+  .afinbox[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 14px; }
+  .wthgs[_ngcontent-ng-c697214657] { top: 240px; }
+  .wthgs[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 266px; font-size: 18px; margin-top: 65px; }
+  .wthgs[_ngcontent-ng-c697214657] h1[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; }
+  .gsptlogs[_ngcontent-ng-c697214657] { margin-top: 24px; padding-left: 15px; padding-right: 15px; }
+  .gsptlogs[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { margin: 0px auto; padding-bottom: 25px; }
+  .cmnn.prtnerwy.gaspgd[_ngcontent-ng-c697214657] { margin-top: 40px; }
+  .ptebg.ptegasbg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/gas-come-onboard-mobile-5F5PFBFM.jpg") 0% 0% / cover no-repeat; margin-bottom: 0px; }
+  .ptebg.ptegasbg[_ngcontent-ng-c697214657] .inteh[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { background-color: rgb(55, 175, 181); margin: 0px auto; }
+  .lfboxbginsu.gasboxd[_ngcontent-ng-c697214657] { padding-bottom: 5px; max-width: 100%; margin-left: 15px; margin-right: 15px; background: url("../images/parking-top-SC644O5V.svg") -275px -13px no-repeat; }
+  .insuht.gashut[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { max-width: 100%; margin-bottom: 21px; text-align: left; font-size: 37px; }
+  .gaspghd[_ngcontent-ng-c697214657] { padding-top: 50px; padding-bottom: 20px; margin-top: 45px; }
+  .cmnn.blog-fav[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-family: Montserrat-Bold; }
+  .arfi-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -5px -3px no-repeat; width: 93px; height: 90px; display: inline-block; vertical-align: top; margin-bottom: 13px; }
+  .patl-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -105px -3px no-repeat; width: 93px; height: 91px; display: inline-block; vertical-align: top; margin-bottom: 13px; }
+  .krc-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -205px -3px no-repeat; width: 93px; height: 91px; display: inline-block; vertical-align: top; margin-bottom: 13px; }
+  .ers-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -305px -3px no-repeat; width: 93px; height: 91px; display: inline-block; vertical-align: top; margin-bottom: 13px; }
+  .ccp-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -405px -3px no-repeat; width: 93px; height: 91px; display: inline-block; vertical-align: top; margin-bottom: 13px; }
+  .rts-sprt[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -397px -102px no-repeat; }
+  .tim-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -5px -118px no-repeat; width: 47px; height: 49px; display: inline-block; vertical-align: top; float: left; margin-right: 22px; }
+  .asis-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -66px -118px no-repeat; width: 48px; height: 48px; display: inline-block; vertical-align: top; float: left; margin-right: 22px; }
+  .howitworks-af[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/how-it-works-auto-finance-mob-2UJSLLBH.svg") -12px -6px no-repeat; width: 344px; height: 893px; }
+  .secwaygren.msdd[_ngcontent-ng-c697214657] { margin-top: 0px; }
+  .invitiononly.arfinv[_ngcontent-ng-c697214657] { margin-top: 50px; }
+  .limge[_ngcontent-ng-c697214657], .limge[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { width: 100%; }
+  .rtext[_ngcontent-ng-c697214657] { width: 100%; margin-top: 20px; padding-left: 0px; }
+  .rtext[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { margin-bottom: 0px; }
+  .rtext[_ngcontent-ng-c697214657] p.ert[_ngcontent-ng-c697214657] { margin-bottom: 10px; margin-top: 15px; }
+  .dinb[_ngcontent-ng-c697214657] { width: 80%; }
+  .tim-icon[_ngcontent-ng-c697214657], .asis-icon[_ngcontent-ng-c697214657] { margin-right: 15px; }
+  .cmnn.tmsbox[_ngcontent-ng-c697214657] { margin-top: 60px; }
+  .bvcsp[_ngcontent-ng-c697214657] { margin-bottom: 50px; }
+  .bvcrev[_ngcontent-ng-c697214657] { display: flex; flex-direction: column-reverse; }
+  .pplus[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; }
+  .agentclg[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/agent-group-mobile-IDSE2OME.jpg") 0px 0px no-repeat; width: 290px; height: 580px; }
+  .ag-left[_ngcontent-ng-c697214657] { text-align: center; }
+  .agrigt[_ngcontent-ng-c697214657] { margin-top: 50px; width: 344px; }
+  .agrigt[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 16px; }
+  .coua[_ngcontent-ng-c697214657] { margin-top: 60px; margin-bottom: 60px; }
+  .wht-call-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/auto-re-fin-mobile-H2KP6WFI.svg") -134px -135px no-repeat; width: 20px; height: 20px; }
+  .tabrv.clytw-rf[_ngcontent-ng-c697214657] .trstpi[_ngcontent-ng-c697214657] { margin-top: 40px; }
+  .lfboxbginsu.lfboxway[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/parking-top-mobile-3NLTZ4FK.png") -277px -27px no-repeat; margin-top: 54px; }
+  .lfboxbginsu.lfboxway[_ngcontent-ng-c697214657] .insuht[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { margin-top: 0px; }
+  .lfboxbginsu.lfboxway[_ngcontent-ng-c697214657] .insuht[_ngcontent-ng-c697214657] img.visible-xs[_ngcontent-ng-c697214657] { display: inline-block !important; margin-top: 30px; }
+  .lfboxbginsu.lfboxway[_ngcontent-ng-c697214657] .insuht[_ngcontent-ng-c697214657] img.hidden-xs[_ngcontent-ng-c697214657] { display: none !important; }
+  .lfboxbginsu.lfboxway[_ngcontent-ng-c697214657] .insuht[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 18px; color: rgb(83, 90, 83); margin-bottom: 24px; max-width: 80%; margin-top: 34px; font-family: Montserrat-Bold; }
+  .lfboxbginsu.lfboxway[_ngcontent-ng-c697214657] .insuht[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { font-size: 24px; width: 90%; margin: 0px auto 40px; }
+  .waypbox.wayp2[_ngcontent-ng-c697214657] { top: 230px; }
+  .waypbox.wayp2[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657] { font-size: 22px; width: 100%; line-height: normal; }
+  .waypbox.wayp2[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 185px; height: 44px; font-size: 16px; margin-top: 45px; }
+  .hdr-bg-wayplus.wayplus2[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/wayplus2-bg-mob-DIRFIKZC.jpg") 0% 0% / cover no-repeat; min-height: 585px; }
+  .textsj[_ngcontent-ng-c697214657] { max-width: 318px; }
+  .plansinv[_ngcontent-ng-c697214657] { max-width: 320px; padding-bottom: 20px; }
+  .wayrubs[_ngcontent-ng-c697214657] { padding: 32px 20px; }
+  .wayrubs[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { margin-left: 0px; margin-right: 0px; }
+  .wayrubt[_ngcontent-ng-c697214657] { margin-left: 32px; margin-right: 32px; }
+  .greysd[_ngcontent-ng-c697214657] { margin-bottom: 0px; }
+  .cmnn.pplus.gsppk[_ngcontent-ng-c697214657] { margin-top: 50px; }
+  .cmnn.pplus.gsppk[_ngcontent-ng-c697214657] .tabrv[_ngcontent-ng-c697214657] { display: block; }
+  .cmnn.pplus.gsppk[_ngcontent-ng-c697214657] .trstpi[_ngcontent-ng-c697214657] { text-align: center; margin-bottom: -40px; }
+  .cmnn.pplus.gsppk[_ngcontent-ng-c697214657] .trstpi[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { width: 100%; text-align: center; margin-top: 50px; font-size: 24px; padding-left: 0px; }
+  .cmnn.pplus.gsppk[_ngcontent-ng-c697214657] .trsbox[_ngcontent-ng-c697214657] { float: none; margin: 0px auto; background: url("../images/comman-bottom-2-BV3BKXGQ.svg") 0px -83px no-repeat; width: 210px; height: 114px; display: none; }
+  .strinbinx[_ngcontent-ng-c697214657] { padding: 50px 0px; }
+  .strinbinx[_ngcontent-ng-c697214657] h2[_ngcontent-ng-c697214657], .strinbinx[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { font-size: 20px; }
+  .strinbinx[_ngcontent-ng-c697214657] .boeed[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/start-earn-mob-UTSRO36H.svg") 0px 0px no-repeat; width: 243px; height: 804px; }
+  .dwwrt[_ngcontent-ng-c697214657] img[_ngcontent-ng-c697214657] { height: 35px; }
+  .dwwrt[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657] + a[_ngcontent-ng-c697214657] { margin-left: 15px; }
+}
+
+.askEmail[_ngcontent-ng-c697214657] .modal-dialog[_ngcontent-ng-c697214657] { max-width: 477px; }
+
+.askEmail[_ngcontent-ng-c697214657] .modal-body[_ngcontent-ng-c697214657] { padding-left: 40px; padding-right: 40px; }
+
+.askEmail[_ngcontent-ng-c697214657] .svfg[_ngcontent-ng-c697214657] { margin-top: 38px; margin-bottom: 34px; }
+
+@media (max-width: 767px) {
+  .askEmail[_ngcontent-ng-c697214657] .modal-dialog[_ngcontent-ng-c697214657] { max-width: 318px; margin: 0px auto; }
+  .askEmail[_ngcontent-ng-c697214657] .modal-body[_ngcontent-ng-c697214657] { padding-left: 18px; padding-right: 18px; }
+  .askEmail[_ngcontent-ng-c697214657] .text[_ngcontent-ng-c697214657] { font-size: 14px; }
+  .askEmail[_ngcontent-ng-c697214657] .yes-btn[_ngcontent-ng-c697214657], .askEmail[_ngcontent-ng-c697214657] .no-btn[_ngcontent-ng-c697214657] { font-size: 16px; width: 100%; }
+  .askEmail[_ngcontent-ng-c697214657] .yes-btn[_ngcontent-ng-c697214657] { margin-bottom: 18px !important; }
+}
+
+.askEmail[_ngcontent-ng-c697214657] .title[_ngcontent-ng-c697214657] { font-size: 22px; font-family: CircularStdBold; margin-bottom: 15px; margin-top: 0px; color: rgb(0, 0, 0); }
+
+.askEmail[_ngcontent-ng-c697214657] .text[_ngcontent-ng-c697214657] { color: rgb(83, 90, 83); font-size: 14px; margin-bottom: 15px; }
+
+.askEmail[_ngcontent-ng-c697214657] .text[_ngcontent-ng-c697214657] b[_ngcontent-ng-c697214657] { color: rgb(0, 0, 0); font-family: CircularStdMedium; }
+
+.askEmail[_ngcontent-ng-c697214657] .emailinuput[_ngcontent-ng-c697214657] { width: 99%; height: 50px; padding: 10px; border-radius: 4px; border: 0.5px solid rgb(204, 204, 204); background-color: rgb(255, 255, 255); text-align: center; }
+
+.askEmail[_ngcontent-ng-c697214657] .yes-btn[_ngcontent-ng-c697214657] { margin-top: 0px; height: 50px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: rgb(231, 19, 70); font-size: 18px; font-family: CircularStdBold; border-radius: 4px; color: rgb(255, 255, 255); width: 266px; margin-bottom: 9px; }
+
+.askEmail[_ngcontent-ng-c697214657] .no-btn[_ngcontent-ng-c697214657] { border-radius: 4px; border: 1px solid rgb(129, 129, 129); background: transparent; height: 50px; color: rgb(83, 90, 83); font-family: CircularStdBold; font-size: 18px; width: 100%; margin-bottom: 33px; }
+
+.askEmail[_ngcontent-ng-c697214657] .error-red[_ngcontent-ng-c697214657] { color: rgb(231, 19, 70); text-align: left; margin-bottom: 10px; }
+
+@media (min-width: 1px) and (max-width: 350px) {
+  .hdttp.hdr-bg-wayplus[_ngcontent-ng-c697214657] { min-height: 430px; }
+  .ggl-box[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657], .apl-box[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 12px; }
+  .plnt[_ngcontent-ng-c697214657] h3[_ngcontent-ng-c697214657] { font-size: 14px !important; }
+  .plnt[_ngcontent-ng-c697214657] p[_ngcontent-ng-c697214657] { padding-left: 17px; font-size: 13px; }
+  .plnt[_ngcontent-ng-c697214657] p.savep[_ngcontent-ng-c697214657] { font-size: 14px; }
+  .plnt[_ngcontent-ng-c697214657] p.savep[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 15px; }
+}
+
+.referral-banner[_ngcontent-ng-c697214657] { mix-blend-mode: normal; height: 86px; width: 100%; position: relative; bottom: 82.7px; padding-top: 18px; padding-bottom: 19px; }
+
+.referral-banner[_ngcontent-ng-c697214657] .icon-img[_ngcontent-ng-c697214657] { width: 52px; height: 52px; margin-right: 30px; }
+
+.referral-banner[_ngcontent-ng-c697214657] .bnr-text[_ngcontent-ng-c697214657] { font-family: Montserrat-bold; font-size: 24px; line-height: 30px; letter-spacing: -0.00482986px; color: rgb(255, 255, 255); }
+
+.referral-banner[_ngcontent-ng-c697214657] .nav-arrow[_ngcontent-ng-c697214657] { margin-left: 100px; }
+
+.referral-banner[_ngcontent-ng-c697214657] .nav-arrow-img[_ngcontent-ng-c697214657] { width: 12px; height: 22px; margin-top: -6px; }
+
+@media (min-width: 1px) and (max-width: 760px) {
+  .referral-banner[_ngcontent-ng-c697214657] { height: 50px; padding-top: 12px; padding-bottom: 12px; bottom: 40px; }
+  .referral-banner[_ngcontent-ng-c697214657] .icon-img[_ngcontent-ng-c697214657] { width: 27px; height: 27px; margin-right: 30px; }
+  .referral-banner[_ngcontent-ng-c697214657] .bnr-text[_ngcontent-ng-c697214657] { margin-top: 20px; margin-bottom: 15px; font-size: 20px; line-height: 25px; }
+  .referral-banner[_ngcontent-ng-c697214657] .nav-arrow[_ngcontent-ng-c697214657] { margin-left: 40px; }
+  .referral-banner[_ngcontent-ng-c697214657] .nav-arrow-img[_ngcontent-ng-c697214657] { width: 9px; height: 17px; }
+}
+
+@media (min-width: 766px) and (max-width: 1080px) {
+  .referral-banner[_ngcontent-ng-c697214657] { bottom: 30px; height: 65px; padding-top: 14px; padding-bottom: 19px; }
+  .referral-banner[_ngcontent-ng-c697214657] .icon-img[_ngcontent-ng-c697214657] { width: 39px; height: 39px; margin-right: 30px; }
+  .referral-banner[_ngcontent-ng-c697214657] .bnr-text[_ngcontent-ng-c697214657] { font-size: 16px; line-height: 20px; }
+  .referral-banner[_ngcontent-ng-c697214657] .nav-arrow[_ngcontent-ng-c697214657] { margin-left: 50px; }
+  .referral-banner[_ngcontent-ng-c697214657] .nav-arrow-img[_ngcontent-ng-c697214657] { width: 7px; height: 14px; }
+}
+
+.referbnr[_ngcontent-ng-c697214657] { background: rgb(230, 243, 244); border: 1px solid rgb(0, 0, 0); padding: 5px; height: 220px; }
+
+@media (max-width: 766px) {
+  .referbnr[_ngcontent-ng-c697214657] { height: 100% !important; }
+}
+
+.referbnr[_ngcontent-ng-c697214657] { padding-left: 17px; }
+
+.referbnr[_ngcontent-ng-c697214657] .header-lbl[_ngcontent-ng-c697214657] { font-size: 35px; line-height: 46px; color: rgb(0, 0, 0); font-family: Montserrat-Medium; margin-top: 12px; }
+
+.referbnr[_ngcontent-ng-c697214657] .msg-lb[_ngcontent-ng-c697214657] { font-size: 14px; line-height: 18px; font-family: Montserrat-Medium; color: rgb(0, 0, 0); margin-top: 25px; width: 600px; }
+
+.referbnr[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 148px; height: 50px; background: rgb(0, 132, 137); border-radius: 4px; font-size: 16px; line-height: 20px; text-align: center; color: rgb(255, 255, 255); font-family: Montserrat-bold; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; margin-top: 6px; }
+
+.referbnr[_ngcontent-ng-c697214657] .home-refer-img[_ngcontent-ng-c697214657] { margin-left: 610px; mix-blend-mode: darken; margin-top: -12.2rem; width: -webkit-fill-available; }
+
+@media (max-width: 766px) {
+  .referbnr[_ngcontent-ng-c697214657] .home-refer-img[_ngcontent-ng-c697214657] { margin-left: 0px; width: 100%; height: 100%; margin-top: 0rem; }
+}
+
+@media (min-width: 766px) and (max-width: 1080px) {
+  .referbnr[_ngcontent-ng-c697214657] { height: 220px; padding: 5px 5px 5px 17px; }
+  .referbnr[_ngcontent-ng-c697214657] .header-lbl[_ngcontent-ng-c697214657] { font-size: 35px; line-height: 46px; margin-top: 12px; }
+  .referbnr[_ngcontent-ng-c697214657] .msg-lb[_ngcontent-ng-c697214657] { font-size: 14px; line-height: 18px; margin-top: 25px; }
+  .referbnr[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 148px; height: 50px; border-radius: 4px; font-size: 16px; line-height: 20px; margin-top: 6px; }
+  .referbnr[_ngcontent-ng-c697214657] .home-refer-img[_ngcontent-ng-c697214657] { margin-left: 200px; mix-blend-mode: darken; margin-top: -12.2rem; }
+}
+
+@media (max-width: 766px) {
+  .referbnr[_ngcontent-ng-c697214657] { background: rgb(230, 243, 244); height: 220px; padding: 5px 5px 5px 17px; }
+  .referbnr[_ngcontent-ng-c697214657] .header-lbl[_ngcontent-ng-c697214657] { font-size: 37px; line-height: 46px; margin-top: 12px; margin-bottom: 0px !important; }
+  .referbnr[_ngcontent-ng-c697214657] .msg-lb[_ngcontent-ng-c697214657] { font-size: 14px; line-height: 18px; margin-top: 5px !important; margin-bottom: 10px !important; }
+  .referbnr[_ngcontent-ng-c697214657] button[_ngcontent-ng-c697214657] { width: 148px; height: 50px; border-radius: 4px; font-size: 16px; line-height: 20px; margin-top: 2px !important; }
+  .button-container[_ngcontent-ng-c697214657] { justify-content: center; }
+  .custom-button-divider[_ngcontent-ng-c697214657] { width: 90%; height: 1px; background-color: rgb(57, 57, 57); margin-top: 26px; margin-left: auto; margin-right: auto; }
+  .hdttp[_ngcontent-ng-c697214657] { min-height: 670px; }
+  .tpvideo[_ngcontent-ng-c697214657] { height: 670px; }
+}
+
+.mainPointer[_ngcontent-ng-c697214657] { cursor: pointer; }
+
+.button-container[_ngcontent-ng-c697214657] { display: flex; gap: 10px; margin-top: 24px; }
+
+.custom-button[_ngcontent-ng-c697214657] { background-color: transparent; color: rgb(255, 255, 255); display: flex; width: 170px; height: 36px; padding: 12px; justify-content: center; align-items: center; gap: 10px; flex-shrink: 0; border-radius: 6px; border: 1px solid rgb(161, 161, 161); }
+
+@media (max-width: 767px) {
+  .custom-button[_ngcontent-ng-c697214657] { height: 30px; }
+}
+
+.custom-button[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { color: rgb(255, 255, 255); font-family: Mulish-regular; font-weight: 400; font-size: 16px; font-style: normal; line-height: 0%; }
+
+@media (max-width: 767px) {
+  .custom-button[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { font-size: 14px; }
+}
+
+.button-container[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657], .button-container[_ngcontent-ng-c697214657] a[_ngcontent-ng-c697214657]:hover { text-decoration: none; }
+
+.calender-backdrop[_ngcontent-ng-c697214657] { position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; z-index: 1; }
+
+.right-menu-items-block[_ngcontent-ng-c697214657] { display: none; align-items: center; }
+
+.cart-btn-container[_ngcontent-ng-c697214657] { display: flex; align-items: center; justify-content: center; padding: 8px; border-radius: 4px; transition: background-color 0.2s; }
+
+.cart-btn-container[_ngcontent-ng-c697214657] .show-cart-btn[_ngcontent-ng-c697214657] { transition: transform 0.2s; }
+
+.cart-btn-container[_ngcontent-ng-c697214657]:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+.cart-btn-container[_ngcontent-ng-c697214657]:hover .show-cart-btn[_ngcontent-ng-c697214657] { transform: scale(1.1); }
+
+.show-cart-btn[_ngcontent-ng-c697214657] { min-width: 20px; height: 24px; background: url("https://www.way.com/assets/images/parking/parking-homepage-sprite.png") -10px -4px / 132px 127px no-repeat; border: 0px; position: relative; padding: 0px; }
+
+.show-cart-btn[_ngcontent-ng-c697214657] span[_ngcontent-ng-c697214657] { color: rgb(255, 255, 255); font-family: Inter; font-size: 8px; font-style: normal; font-weight: 500; line-height: 1.5; border-radius: 7px; border: 1px solid rgb(255, 253, 253); background: var(--Way-Red, #E71346); width: 14px; height: 14px; display: block; position: absolute; top: -4px; right: -6px; }
+
+.profile-btn[_ngcontent-ng-c697214657] { width: 31px; height: 18px; background: url("https://www.way.com/assets/images/parking/parking-homepage-sprite.png") -34px -7px / 132px 127px no-repeat; border: 0px; }
+
+.menu-list-container[_ngcontent-ng-c697214657] { display: none; }
+
+.dropdown-menu.show[_ngcontent-ng-c697214657] { display: block; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] { width: 209px; max-height: 509px; z-index: 99; border: 1px solid var(--gainsboro); padding: 20px 0px; overflow-y: auto; box-shadow: rgba(16, 24, 40, 0.08) 0px 6px 15px -2px, rgba(16, 24, 40, 0.08) 0px 6px 15px -2px; scrollbar-width: thin; scrollbar-color: var(--Icon-Disable, #BDC0C6) #FFF; left: auto !important; right: 0px !important; top: 15px !important; transform: translateY(29px) !important; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] { padding: 0px; margin: 0px; list-style: none; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657]:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { padding: 12px 32px; color: var(--Text-Secondary, #555963); font-family: var(--Font-Family-Paragraph, Inter); font-size: 14px; font-style: normal; font-weight: 500; line-height: 140%; cursor: pointer; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:hover { background-color: var(--Surface-Oxford-blue-Subtle, #F1F2FB); }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.refer-earn[_ngcontent-ng-c697214657] { display: flex; align-items: center; justify-content: space-around; border-radius: 8px; border: 1px solid var(--Stroke-Border-Green-1, #CEFDF2); background: radial-gradient(332.65% 138.52% at 100% 0%, rgba(0, 255, 196, 0.12), rgba(255, 255, 255, 0.2) 24%, rgba(255, 255, 255, 0.2) 63.33%, rgba(181, 255, 238, 0.2)), rgb(255, 255, 255); padding: 16px; color: var(--Text-Primary, #15172E); font-family: var(--Font-Family-Heading, "Plus Jakarta Sans"); font-size: 14px; font-style: normal; font-weight: 600; line-height: 140%; margin-top: 20px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.refer-earn-link[_ngcontent-ng-c697214657] { margin-bottom: 20px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] .refer-icon[_ngcontent-ng-c697214657] { background: url("https://www.way.com/media/header-redesign-sprite-IT2OJN6Y.png") -181px -33px / 245px 64px no-repeat; width: 23px; height: 19px; display: inline-block; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] .refer-earn-right-arrow[_ngcontent-ng-c697214657] { display: none; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] .menu-category-blck[_ngcontent-ng-c697214657] { padding: 20px 0px; border-top: 1px solid rgb(233, 234, 236); }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] .menu-category-blck.not-logged-in-vert-cat[_ngcontent-ng-c697214657] { border-top-width: medium; border-top-style: none; border-top-color: currentcolor; padding-top: 0px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] .menu-category-blck.logout-cat[_ngcontent-ng-c697214657] { padding-bottom: 0px; }
+
+.overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] .menu-category-blck.logout-cat[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { color: var(--Text-Tertiary, #717683); font-weight: 400; text-decoration: underline; }
+
+.download-icon[_ngcontent-ng-c697214657] { width: 20px; height: 20px; display: inline-block; cursor: pointer; background: url("https://www.way.com/media/download-white-arrow-FMNF24IO.png") 0% 0% / contain no-repeat; }
+
+@keyframes _ngcontent-ng-c697214657_slideDown { 
+  0% { transform: translateY(-100%); opacity: 0; }
+  100% { transform: translateY(0px); opacity: 1; }
+}
+
+.slide-down[_ngcontent-ng-c697214657] { animation: 0.3s ease 0s 1 normal forwards running _ngcontent-ng-c697214657_slideDown; }
+
+@media screen and (max-width: 425px) {
+  .right-menu-items-block[_ngcontent-ng-c697214657] .get-way-app-btn[_ngcontent-ng-c697214657] { display: none; }
+}
+
+@media screen and (min-width: 425px) and (max-width: 767px) {
+  .right-menu-items-block[_ngcontent-ng-c697214657] .get-way-app-btn[_ngcontent-ng-c697214657] { display: none; }
+}
+
+@media screen and (min-width: 767px) and (max-width: 1200px) {
+  .right-menu-items-block[_ngcontent-ng-c697214657] .get-way-app-btn[_ngcontent-ng-c697214657] { padding: 8px 20px; }
+}
+
+@media screen and (max-width: 1279px) {
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] { width: 100vw; max-height: calc(-40px + 100vh); padding: 20px; border-radius: 0px; z-index: 9999; background-color: rgb(255, 255, 255); overflow-y: auto; position: fixed !important; top: 40px !important; }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] { padding-bottom: 20px; }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657] { padding: 20px 12px; border-bottom: 1px solid var(--Stroke-Divider-Base-1, #F3F5F9); }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li[_ngcontent-ng-c697214657]:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; padding-bottom: 0px; }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.refer-earn-link[_ngcontent-ng-c697214657] { margin-bottom: 0px; padding-bottom: 20px; }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.refer-earn[_ngcontent-ng-c697214657] { justify-content: flex-start; column-gap: 8px; padding: 16px; border: 1px solid var(--Stroke-Border-Green-1, #CEFDF2); }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul[_ngcontent-ng-c697214657] li.refer-earn[_ngcontent-ng-c697214657] .refer-earn-right-arrow[_ngcontent-ng-c697214657] { width: 7px; height: 12px; background: url("https://www.way.com/media/header-redesign-sprite-IT2OJN6Y.png") -217px -35px / 245px 64px no-repeat; display: inline-block; margin-left: auto; }
+  .overlay.menu-list-container[_ngcontent-ng-c697214657] .menu-list-block[_ngcontent-ng-c697214657] ul.menu-category-blck[_ngcontent-ng-c697214657] { border-top: 1px solid var(--Stroke-Divider-Base-1, #F3F5F9); padding-top: 0px; }
+}
