@@ -338,6 +338,31 @@ body.ol-on{overflow:hidden}
 @media (max-width:1280px){.v3an{padding:9px 24px}}
 @media (max-width:640px){.v3an{padding:9px 16px}.v3an-r span{display:none}}
 
+/* floating Ask AI (bottom right) and its small chat panel */
+.v3ai{position:fixed;right:24px;bottom:24px;z-index:55;display:flex;align-items:center;gap:7px;height:42px;padding:0 16px 0 13px;border-radius:99px;color:#fff;font:600 14px/1 var(--f-p);
+  background:linear-gradient(100deg,#6b70fd,#9d6bf5 55%,#0cf0bb);box-shadow:0 14px 34px -10px rgba(107,112,253,.6);transition:transform .35s var(--ease),box-shadow .35s var(--ease),opacity .3s var(--ease)}
+.v3ai svg{width:17px;height:17px}.v3ai:hover{transform:translateY(-2px);box-shadow:0 18px 40px -10px rgba(107,112,253,.7)}.v3ai:active{transform:scale(.96)}
+.v3ai[aria-expanded="true"]{opacity:0;transform:scale(.9);pointer-events:none}
+.v3aip{position:fixed;right:24px;bottom:24px;z-index:56;width:380px;max-height:min(560px,calc(100vh - 120px));display:flex;flex-direction:column;border-radius:16px;background:#fff;color:var(--ink);
+  box-shadow:0 0 0 1px rgba(16,18,35,.06),0 30px 70px -20px rgba(16,18,35,.35);opacity:0;visibility:hidden;transform:translateY(12px) scale(.97);transform-origin:100% 100%;
+  transition:opacity .3s var(--ease),transform .45s var(--ease),visibility 0s linear .3s}
+.v3aip.on{opacity:1;visibility:visible;transform:none;transition:opacity .3s var(--ease),transform .45s var(--ease),visibility 0s}
+.v3aip .hd{display:flex;align-items:center;gap:8px;padding:16px 16px 12px;border-bottom:1px solid #eef0f3}.v3aip .hd>svg{width:18px;height:18px;color:#7d6bf8}
+.v3aip .hd b{font:700 15px/20px var(--f-p)}.v3aip .hd small{font:600 12px/15px var(--f-p);color:#8c8c8c}
+.v3aip .x{margin-left:auto;width:32px;height:32px;border-radius:50%;font-size:14px;color:var(--mute);transition:background .25s}.v3aip .x:hover{background:#f4f5f7}
+.v3aip .bd{flex:1;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.v3aip .bd p{font:400 14px/21px var(--f-i)}.v3aip .bd p b{font-weight:600}
+.v3aip .q{align-self:flex-end;max-width:85%;padding:8px 12px;border-radius:14px 14px 4px 14px;background:#f1effe;font:500 14px/20px var(--f-i)}
+.v3aip .sug{display:flex;flex-direction:column;gap:8px}.v3aip .sug button{text-align:left;padding:10px 12px;border-radius:10px;background:#f6f6f6;font:500 13px/18px var(--f-i);transition:background .25s}.v3aip .sug button:hover{background:#eee}
+.v3aip .rw{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;box-shadow:inset 0 0 0 1px #eef0f3;animation:v3fu .5s var(--ease) backwards}
+.v3aip .rw b{display:block;font:600 13px/18px var(--f-i)}.v3aip .rw small{font:400 12px/16px var(--f-i);color:var(--mute)}.v3aip .rw em{font-style:normal;font:600 12px/1 var(--f-i);padding:6px 10px;border-radius:99px;background:var(--dk);color:#fff}
+.v3aip .f{display:flex;gap:8px;padding:12px;border-top:1px solid #eef0f3}
+.v3aip .f input{flex:1;min-width:0;height:42px;padding:0 14px;border-radius:99px;border:0;outline:0;background:#f6f6f6;font:500 14px/1 var(--f-i);color:var(--ink)}
+.v3aip .f input:focus{box-shadow:inset 0 0 0 1.5px #9d6bf5;background:#fff}
+.v3aip .f button{width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(100deg,#6b70fd,#9d6bf5)}.v3aip .f button svg{width:18px;height:18px}
+body.mm-on .v3ai,body.ol-on .v3ai{display:none}
+@media (max-width:640px){.v3ai{right:16px;bottom:16px;height:40px}.v3aip{right:12px;left:12px;bottom:12px;width:auto}}
+
 /* mobile menu */
 .v3burger{display:none;position:relative;width:44px;height:44px;border-radius:6px;transition:background .3s var(--ease)}.v3burger:hover{background:#f4f5f7}
 .v3burger span{position:absolute;left:12px;width:20px;height:1.75px;border-radius:2px;background:var(--ink);transition:transform .4s var(--ease),opacity .25s var(--ease),top .4s var(--ease)}
@@ -528,6 +553,12 @@ body.mm-on{overflow:hidden}
     <div class="v3fcol"><div class="v3fg"><h4>Airport Parking</h4><a href="#">Airport Parking</a><a href="#">PHL Airport Parking</a><a href="#">LAX Parking</a><a href="#">Newark Airport Parking</a><a href="#" class="u">See More</a></div><div class="v3fg"><h4>Gas station</h4><a href="#">Gas Prices</a><a href="#">Gas Stations Near Me</a></div></div><div class="v3fcol"><div class="v3fg"><h4>City Parking</h4><a href="#">NYC Parking</a><a href="#">San Francisco Parking</a><a href="#">Chicago Parking</a><a href="#">LA City Parking</a><a href="#" class="u">See More</a></div><div class="v3fg"><h4>Partners</h4><a href="#">Partner with us</a><a href="#">Enterprise Way+</a><a href="#">Enterprise Roadside</a><a href="#">Enterprise Mileage Tracker</a></div></div><div class="v3fcol"><div class="v3fg"><h4>Car Wash</h4><a href="#">Carwash in Houston</a><a href="#">Carwash in Minneapolis</a><a href="#">Carwash in Tucson</a><a href="#">Carwash in El Paso</a><a href="#" class="u">See More</a></div><div class="v3fg"><h4>Let Us Help You</h4><a href="#">About Us</a><a href="#">Careers</a><a href="#">Contact Us</a><a href="#" class="u">See More</a></div></div>
   </div><div class="v3fc-bot"><span>Copyright © 2026 way.com. All rights reserved.</span><span><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Notice</a><a href="#">Cookie Preferences</a></span></div></div>
 </footer>
+<button type="button" class="v3ai" id="v3ai" aria-expanded="false" aria-controls="v3aip"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 3.5c.5 3.6 2.9 6 6.5 6.5-3.6.5-6 2.9-6.5 6.5-.5-3.6-2.9-6-6.5-6.5 3.6-.5 6-2.9 6.5-6.5Z" fill="currentColor"/><path d="M18 13.5c.25 1.8 1.45 3 3.25 3.25-1.8.25-3 1.45-3.25 3.25-.25-1.8-1.45-3-3.25-3.25 1.8-.25 3-1.45 3.25-3.25Z" fill="currentColor"/></svg><span>Ask AI</span></button>
+<div class="v3aip" id="v3aip" role="dialog" aria-label="Ask Way AI" aria-hidden="true">
+  <div class="hd"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 3.5c.5 3.6 2.9 6 6.5 6.5-3.6.5-6 2.9-6.5 6.5-.5-3.6-2.9-6-6.5-6.5 3.6-.5 6-2.9 6.5-6.5Z" fill="currentColor"/><path d="M18 13.5c.25 1.8 1.45 3 3.25 3.25-1.8.25-3 1.45-3.25 3.25-.25-1.8-1.45-3-3.25-3.25 1.8-.25 3-1.45 3.25-3.25Z" fill="currentColor"/></svg><b>Way AI</b><small>Preview</small><button type="button" class="x" aria-label="Close">✕</button></div>
+  <div class="bd" id="v3aib"></div>
+  <form class="f" id="v3aif"><input id="v3aiq" type="text" autocomplete="off" placeholder="Ask anything about parking, washes, gas…" aria-label="Ask Way AI"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 3.5c.5 3.6 2.9 6 6.5 6.5-3.6.5-6 2.9-6.5 6.5-.5-3.6-2.9-6-6.5-6.5 3.6-.5 6-2.9 6.5-6.5Z" fill="currentColor"/><path d="M18 13.5c.25 1.8 1.45 3 3.25 3.25-1.8.25-3 1.45-3.25 3.25-.25-1.8-1.45-3-3.25-3.25 1.8-.25 3-1.45 3.25-3.25Z" fill="currentColor"/></svg></button></form>
+</div>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -738,6 +769,26 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   $$('[data-oldlook]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open()}));
   addEventListener('message',e=>{if(e.data==='way:new-look')close()});
   addEventListener('keydown',e=>{if(e.key==='Escape')close()})})();
+
+/* floating Ask AI: a small Way AI panel. shortcut: sample answers until a real assistant endpoint is wired in */
+(()=>{const b=$('#v3ai'),pn=$('#v3aip'),bd=$('#v3aib'),f=$('#v3aif'),q=$('#v3aiq');if(!b)return;
+  const SUG=['Cheapest parking near JFK this weekend','Car wash near me that’s open now','EV chargers on my way to Seattle'];
+  const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const A={parking:['parking',[['Way Lot A · Valet','0.4 mi · from $12/day','Book'],['Garage 7 · Covered','0.9 mi · from $15/day','View'],['Economy Lot · Free shuttle','1.6 mi · from $9/day','View']]],
+    carwash:['car washes',[['Sparkle Express Wash','0.6 mi · from $4/wash','Book'],['Shine Pro Detailing','1.2 mi · from $9/wash','View']]],
+    gas:['gas savings',[['Shell · Main St','0.3 mi · 25¢/gal back','Go'],['Costco Gas','2.4 mi · 12¢/gal back','Go']]],
+    ev:['EV chargers',[['Tesla Supercharger · 12 stalls','on route · 14 mi','Go'],['Electrify America','on route · 31 mi','Go']]],
+    repair:['auto repair shops',[['Precision Auto Care','0.7 mi · 4.9 ★','Book'],['Midtown Motors','1.1 mi · 4.8 ★','View']]]};
+  const kind=t=>/wash|clean|detail/.test(t)?'carwash':/\bgas\b|fuel/.test(t)?'gas':/\bev\b|charg|tesla|electric/.test(t)?'ev':/repair|oil|brake|tire|mechanic/.test(t)?'repair':'parking';
+  const intro=()=>{bd.innerHTML='<p>Hi! Ask me about parking, car washes, gas, EV charging or repairs.</p><div class="sug">'+SUG.map(s=>`<button type="button">${esc(s)}</button>`).join('')+'</div>'};
+  function ask(t){t=t.trim();if(!t)return q.focus();const [what,rows]=A[kind(t.toLowerCase())];
+    bd.insertAdjacentHTML('beforeend',`<div class="q">${esc(t)}</div><p>Here are the best <b>${what}</b> for “${esc(t)}”, sorted by price and distance.</p>`+rows.map((r,i)=>`<div class="rw" style="animation-delay:${i*90}ms"><span><b>${r[0]}</b><small>${r[1]}</small></span><em>${r[2]}</em></div>`).join(''));
+    bd.querySelector('.sug')?.remove();q.value='';bd.scrollTop=bd.scrollHeight}
+  const set=on=>{pn.classList.toggle('on',on);pn.setAttribute('aria-hidden',!on);b.setAttribute('aria-expanded',on);if(on){if(!bd.children.length)intro();setTimeout(()=>q.focus(),150)}else b.focus()};
+  b.addEventListener('click',()=>set(true));pn.querySelector('.x').addEventListener('click',()=>set(false));
+  bd.addEventListener('click',e=>{const s=e.target.closest('.sug button');if(s)ask(s.textContent)});
+  f.addEventListener('submit',e=>{e.preventDefault();ask(q.value)});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&pn.classList.contains('on'))set(false)})})();
 
 </script>
 </body>
