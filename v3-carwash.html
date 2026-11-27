@@ -161,7 +161,11 @@ video.v3bg{left:-11.52%;top:-8.4%;width:123%;height:122.2%}  /* the design's cro
 .v3grid.out .v3card{opacity:0;transform:translateY(-8px);transition:opacity .16s,transform .2s}
 .v3card .im{height:260px;border-radius:12px;overflow:hidden;background:#eaeaea}
 .v3card .im img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}.v3card:hover .im img{transform:scale(1.04)}
-.v3card h3{font:600 18px/27px var(--f-i);margin-bottom:8px}.v3card p{font:400 14px/21px var(--f-i);color:var(--mute);padding-right:24px}
+.v3card h3{font:600 18px/27px var(--f-i);margin-bottom:8px}
+.v3card h3{display:flex;align-items:center;gap:10px}
+.v3card h3 .ar{display:inline-flex;width:13px;height:20px;opacity:0;transform:translate(-8px,4px) rotate(-45deg);transition:opacity .35s var(--ease),transform .5s var(--ease)}
+.v3card h3 .ar svg{width:12.8px;height:20px}
+.v3card:hover .ar,.v3card:focus-visible .ar{opacity:1;transform:rotate(-45deg)}  /* the refer CTA arrow, tilted to point up-right */.v3card p{font:400 14px/21px var(--f-i);color:var(--mute);padding-right:24px}
 
 /* testimonials */
 .v3t{padding:120px 0}.v3t.grey{background:#fafafa;padding:120px 0 84px}
@@ -322,6 +326,18 @@ section.v3t{overflow:hidden}
 .dp.mob .dp-sl button{flex:none;width:auto;height:34px;margin:0;padding:0 12px;line-height:34px}
 .v3sg.mob .sg-it{height:52px;padding:8px 10px}
 
+/* announcement bar + old-look overlay (old.html), as on the earlier homepage */
+.v3an{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px;padding:9px 80px;background:#000;color:#fff;font:500 12px/16px var(--f-p)}
+.v3an a{text-decoration:underline;text-underline-offset:2px;transition:text-underline-offset .3s var(--ease),opacity .3s}.v3an a:hover{text-underline-offset:4px;opacity:.85}
+.v3an .v3an-r{display:flex;align-items:center;gap:8px;flex:none;font-size:14px;line-height:18px;text-decoration:none;white-space:nowrap}
+.v3an-r svg{width:12.8px;height:20px;transition:transform .45s var(--ease)}.v3an-r:hover svg{transform:translateX(3px)}
+.oldlook{position:fixed;inset:0;z-index:300;background:#fff;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .6s var(--ease),transform .8s var(--ease),visibility 0s linear .6s}
+.oldlook.on{opacity:1;visibility:visible;transform:none;transition:opacity .6s var(--ease),transform .8s var(--ease),visibility 0s}
+.oldlook iframe{display:block;width:100%;height:100%;border:0}
+body.ol-on{overflow:hidden}
+@media (max-width:1280px){.v3an{padding:9px 24px}}
+@media (max-width:640px){.v3an{padding:9px 16px}.v3an-r span{display:none}}
+
 /* mobile menu */
 .v3burger{display:none;position:relative;width:44px;height:44px;border-radius:6px;transition:background .3s var(--ease)}.v3burger:hover{background:#f4f5f7}
 .v3burger span{position:absolute;left:12px;width:20px;height:1.75px;border-radius:2px;background:var(--ink);transition:transform .4s var(--ease),opacity .25s var(--ease),top .4s var(--ease)}
@@ -439,6 +455,7 @@ body.mm-on{overflow:hidden}
 </style>
 </head>
 <body>
+<div class="v3an"><p>You're viewing the new Way.com. Prefer the old look? <a href="#" data-oldlook>Switch back</a></p><a href="#" class="v3an-r" data-oldlook><span>Revert to Old Look</span><svg aria-hidden="true" width="12.8" height="20" viewBox="0 0 12.8 20" fill="none"><g transform="matrix(1 0 0 1 0.0003906250058207661 4.311108589172363)"><path d="M6.484 0L8.63 0L12.8 5.689L8.63 11.378L6.484 11.378L10 6.599L0 6.599L0 4.779L10 4.779L6.484 0Z" fill-rule="evenodd" fill="rgba(255,255,255,1)"/></g></svg></a></div>
 <header class="v3h"><div class="v3h-in">
   <div class="v3h-l">
     <div class="v3lg"><a href="#" class="v3logo" id="vswBtn" aria-label="Way home, switch homepage version" aria-haspopup="menu" aria-expanded="false"><svg aria-hidden="true" width="86.805" height="26.001" viewBox="0 0 86.805 26.001" fill="none"><g transform="matrix(1 0 0 1 0 -3.987297532148659e-7)"><g transform="matrix(1 0 0 1 0.00006103515625 -0.00010721025319071487)"><g transform="matrix(1 0 0 1 0.00006103515625 -0.00010721025319071487)"><path d="M15.764 22.336C15.495 22.386 15.221 22.412 14.947 22.412L14.568 22.412C14.332 22.412 14.095 22.392 13.863 22.35C13.842 22.346 13.822 22.343 13.802 22.339C12.544 22.105 11.497 21.516 10.659 20.57C10.464 20.349 10.259 20.136 10.049 19.91C9.843 20.13 9.645 20.331 9.459 20.541C8.711 21.388 7.794 21.975 6.679 22.252C6.533 22.289 6.384 22.317 6.235 22.344C5.984 22.388 5.729 22.411 5.473 22.411L4.859 22.411C4.801 22.411 4.745 22.393 4.687 22.386C4.047 22.315 3.442 22.135 2.865 21.855C-0.256 20.334 -0.971 16.333 1.436 13.869C1.983 13.309 2.513 12.733 3.049 12.166C2.874 11.889 2.699 11.62 2.534 11.346C1.739 10.034 1.358 8.636 1.577 7.102C1.862 5.109 2.765 3.435 4.314 2.112C6.329 0.392 8.691 -0.263 11.335 0.094C13.454 0.381 15.219 1.342 16.618 2.918C17.799 4.248 18.442 5.802 18.582 7.558C18.685 8.854 18.33 10.039 17.691 11.157C17.494 11.502 17.275 11.834 17.063 12.177C17.557 12.702 18.042 13.238 18.549 13.755C19.274 14.495 19.783 15.343 19.989 16.353C20.008 16.447 20.024 16.54 20.04 16.635C20.077 16.859 20.095 17.086 20.095 17.314L20.095 17.4C20.095 17.604 20.083 17.809 20.051 18.01C20.044 18.058 20.036 18.105 20.026 18.152C19.598 20.255 18.311 21.602 16.222 22.231C16.073 22.276 15.919 22.308 15.764 22.336ZM5.126 9.971C5.126 9.971 7.441 7.892 10.061 7.892C12.371 7.892 14.982 9.986 14.982 9.986C14.982 9.986 15.107 9.774 15.159 9.675C15.406 9.206 15.621 8.723 15.627 8.187C15.648 6.553 15 5.201 13.727 4.152C12.355 3.021 10.757 2.643 8.996 2.945C6.584 3.359 4.584 5.364 4.485 7.892C4.455 8.655 4.74 9.312 5.126 9.971ZM13.174 12.308C13.174 12.308 11.361 10.938 10.061 10.937C8.763 10.936 6.931 12.297 6.931 12.297L10.057 15.637L13.174 12.308ZM8.068 17.771C8.068 17.771 8.068 17.771 8.068 17.771C7.021 16.655 5.979 15.544 4.931 14.427C4.423 14.873 3.965 15.41 3.515 15.914C3.029 16.457 2.854 17.098 3.015 17.802C3.21 18.659 3.76 19.225 4.619 19.47C5.493 19.719 6.297 19.552 6.962 18.931C7.349 18.57 7.695 18.167 8.068 17.772C8.069 17.772 8.069 17.771 8.068 17.771ZM12.042 17.776C12.356 18.115 12.659 18.442 12.962 18.769C13.583 19.441 14.356 19.7 15.259 19.525C16.115 19.358 16.725 18.864 17.004 18.05C17.284 17.237 17.109 16.496 16.52 15.853C16.383 15.703 16.243 15.556 16.103 15.409C15.798 15.085 15.175 14.427 15.175 14.427C15.175 14.427 13.09 16.656 12.042 17.776Z" fill-rule="nonzero" fill="rgba(16,18,35,1)"/></g></g></g><g transform="matrix(1 0 0 1 26.387523651123047 3.947007656097412)"><path d="M46.173 0.522C46.462 0.522 46.696 0.586 46.883 0.705C47.023 0.794 47.145 0.919 47.245 1.083L47.338 1.261L51.614 10.726L56.205 0.556C56.215 0.533 56.224 0.527 56.226 0.526C56.226 0.526 56.231 0.522 56.248 0.522L60.329 0.522C60.353 0.523 60.369 0.528 60.39 0.557L60.393 0.561L60.396 0.564C60.408 0.579 60.413 0.59 60.416 0.596L60.417 0.597L60.409 0.607L51.577 20.147C51.218 20.942 50.621 21.498 49.778 21.819L49.777 21.82C49.375 21.977 48.975 22.054 48.577 22.054C48.15 22.054 47.72 21.962 47.287 21.776L46.785 21.563C46.764 21.552 46.751 21.543 46.744 21.536C46.738 21.531 46.737 21.527 46.736 21.525C46.736 21.525 46.736 21.523 46.735 21.521C46.735 21.519 46.735 21.515 46.735 21.51C46.736 21.499 46.74 21.483 46.749 21.459L49.501 15.371L42.829 0.631C42.827 0.625 42.826 0.62 42.825 0.617L42.825 0.616C42.826 0.594 42.83 0.575 42.839 0.557C42.871 0.524 42.891 0.522 42.898 0.522L46.173 0.522ZM33.626 16.396C33.452 16.407 33.275 16.415 33.096 16.415C33.275 16.415 33.452 16.407 33.626 16.396ZM33.096 0C34.953 0 36.524 0.575 37.817 1.721L37.957 1.845L38.075 1.699C38.715 0.914 39.549 0.523 40.593 0.522L41.131 0.522C41.175 0.522 41.192 0.531 41.195 0.533C41.198 0.537 41.205 0.552 41.205 0.589L41.205 15.647C41.205 15.685 41.198 15.699 41.195 15.703C41.191 15.706 41.174 15.714 41.131 15.714L40.593 15.714C39.549 15.714 38.715 15.322 38.075 14.536L37.957 14.392L37.817 14.516C36.524 15.661 34.953 16.235 33.096 16.235C30.78 16.235 28.811 15.444 27.179 13.86C25.547 12.277 24.729 10.369 24.719 8.126C24.729 5.883 25.547 3.969 27.179 2.375C28.811 0.791 30.78 0 33.096 0ZM3.349 0.522C3.638 0.523 3.871 0.586 4.059 0.705C4.246 0.824 4.399 1.006 4.514 1.261L8.094 9.207L10.125 4.687L8.286 0.618L8.284 0.614C8.276 0.599 8.276 0.59 8.276 0.585C8.277 0.58 8.279 0.569 8.289 0.552C8.308 0.527 8.324 0.522 8.347 0.522L12.11 0.522C12.118 0.522 12.122 0.524 12.126 0.526C12.131 0.53 12.143 0.54 12.157 0.563L16.065 9.206L19.961 0.556C19.971 0.535 19.979 0.528 19.98 0.526C19.981 0.526 19.986 0.523 20.003 0.522L24.068 0.522C24.092 0.522 24.116 0.528 24.146 0.558C24.151 0.568 24.154 0.575 24.156 0.581C24.157 0.583 24.157 0.586 24.157 0.587C24.156 0.592 24.153 0.602 24.146 0.614L24.145 0.618L17.594 15.083L17.593 15.085C17.462 15.385 17.284 15.601 17.063 15.742C16.842 15.884 16.566 15.959 16.224 15.959C15.881 15.959 15.602 15.883 15.378 15.741C15.154 15.599 14.973 15.383 14.837 15.082L14.836 15.082L12.079 9.012L9.322 15.082L9.321 15.082C9.186 15.383 9.004 15.599 8.78 15.741C8.556 15.883 8.278 15.959 7.936 15.959C7.593 15.959 7.314 15.883 7.09 15.741C6.866 15.599 6.685 15.383 6.549 15.082L0.004 0.631C0.002 0.625 0.002 0.62 0.001 0.617L0 0.616C0 0.594 0.006 0.575 0.015 0.557C0.047 0.524 0.067 0.522 0.074 0.522L3.349 0.522ZM33.096 3.74C31.848 3.74 30.78 4.167 29.902 5.019C29.024 5.871 28.583 6.91 28.583 8.126C28.583 9.341 29.025 10.375 29.903 11.217C30.781 12.068 31.848 12.495 33.096 12.495C34.343 12.495 35.406 12.069 36.273 11.217C37.152 10.375 37.594 9.341 37.594 8.126C37.594 6.911 37.152 5.872 36.274 5.02C35.407 4.167 34.343 3.74 33.096 3.74Z" fill-rule="nonzero" fill="rgba(16,18,35,1)"/></g></svg></a>
@@ -628,7 +645,7 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* services: Consumer / Merchant / Enterprise */
 (()=>{const g=$('#v3grid');if(!g||typeof V3CARDS==='undefined')return;const ind=$('#v3segI'),tabs=$$('.v3seg button');
   const T={consumer:'Everything your car needs, <br>in one place.',merchant:'Bring more drivers <br>to your business.',enterprise:'Car services, built <br>into your platform.'};
-  const draw=k=>{g.innerHTML=V3CARDS[k].map((c,i)=>`<a href="#" class="v3card" style="--i:${i}"><div class="im"><img src="${c[0]}" alt="" loading="lazy"></div><div><h3>${c[1]}</h3><p>${c[2]}</p></div></a>`).join('');
+  const draw=k=>{g.innerHTML=V3CARDS[k].map((c,i)=>`<a href="#" class="v3card" style="--i:${i}"><div class="im"><img src="${c[0]}" alt="" loading="lazy"></div><div><h3>${c[1]}<span class="ar" aria-hidden="true">${V3AR}</span></h3><p>${c[2]}</p></div></a>`).join('');
     requestAnimationFrame(()=>requestAnimationFrame(()=>g.classList.add('in')))};
   const mv=b=>{ind.style.width=b.offsetWidth+'px';ind.style.transform=`translateX(${b.offsetLeft-4}px)`;ind.style.left='4px'};
   let cur='consumer',t;draw(cur);requestAnimationFrame(()=>mv(tabs[0]));addEventListener('resize',()=>mv(tabs.find(b=>b.dataset.k===cur)));
@@ -706,11 +723,21 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* mobile menu: the hamburger opens the full-height menu under the header */
 (()=>{const b=$('#v3burger'),m=$('#v3mm');if(!b)return;
-  const set=on=>{m.classList.toggle('on',on);b.setAttribute('aria-expanded',on);b.setAttribute('aria-label',on?'Close menu':'Open menu');document.body.classList.toggle('mm-on',on)};
+  const set=on=>{if(on)m.style.top=$('.v3h').getBoundingClientRect().bottom+'px';  // the announcement bar can sit above the header
+    m.classList.toggle('on',on);b.setAttribute('aria-expanded',on);b.setAttribute('aria-label',on?'Close menu':'Open menu');document.body.classList.toggle('mm-on',on)};
   b.addEventListener('click',()=>set(!m.classList.contains('on')));
   m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
   addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('on')){set(false);b.focus()}});
   matchMedia('(min-width:1281px)').addEventListener('change',e=>{if(e.matches)set(false)})})();
+
+/* Revert to Old Look: the saved old homepage full-screen; its own "Try new look" posts back to close it */
+(()=>{let box=null;
+  const open=()=>{if(!box){box=document.createElement('div');box.className='oldlook';box.innerHTML='<iframe src="old.html" title="Old Way.com homepage"></iframe>';document.body.append(box);box.offsetWidth}
+    requestAnimationFrame(()=>{box.classList.add('on');document.body.classList.add('ol-on')})};
+  const close=()=>{if(box){box.classList.remove('on');document.body.classList.remove('ol-on')}};
+  $$('[data-oldlook]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open()}));
+  addEventListener('message',e=>{if(e.data==='way:new-look')close()});
+  addEventListener('keydown',e=>{if(e.key==='Escape')close()})})();
 
 </script>
 </body>
