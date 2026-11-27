@@ -388,9 +388,13 @@ html{background:#000}
 .search.ai .s-ic svg:first-child{opacity:0;transform:rotate(120deg) scale(.3)}
 .search.ai .s-ic .spk{opacity:1;transform:none}
 /* the AI pill waits until the bar is hovered or focused, so the full placeholder fits at rest */
-.s-tools{display:flex;align-items:center;flex:none;max-width:140px;margin:0 8px 0 10px;padding:2px 3px;overflow:hidden;opacity:1;
-  transition:max-width .6s var(--ease),margin .6s var(--ease),opacity .35s var(--ease)}
-.search:hover .s-tools,.search:focus-within .s-tools,.search.open .s-tools,.search.ai .s-tools{max-width:140px;margin:0 8px 0 10px;opacity:1;transition:max-width .6s var(--ease),margin .6s var(--ease),opacity .45s var(--ease) .1s}
+.s-tools{display:grid;grid-template-columns:1fr;flex:none;margin:0 8px 0 10px;opacity:1;
+  transition:grid-template-columns .7s cubic-bezier(.32,.72,0,1),margin .7s cubic-bezier(.32,.72,0,1),opacity .45s var(--ease)}
+.s-tw{display:flex;align-items:center;min-width:0;overflow:hidden;white-space:nowrap;padding:2px 0}.s-tw>*{flex:none}
+.ai-pill{transition:transform .6s cubic-bezier(.32,.72,0,1),filter .45s var(--ease),opacity .45s var(--ease),box-shadow .4s var(--ease)!important}
+/* the field's AI switch steps aside while typing (Ask AI is in the suggestions window); it stays in AI mode as the way back */
+.search:focus-within:not(.ai) .s-tools,.search.open:not(.ai) .s-tools{grid-template-columns:0fr;margin:0;opacity:0;pointer-events:none;transition:grid-template-columns .6s cubic-bezier(.32,.72,0,1),margin .6s cubic-bezier(.32,.72,0,1),opacity .25s var(--ease)}
+.search:focus-within:not(.ai) .ai-pill,.search.open:not(.ai) .ai-pill{transform:scale(.86) translateX(6px);filter:blur(3px);opacity:0}
 .s-ph{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 18px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}
 .ai-pill{position:relative;height:30px;padding:0 10px 0 8px;border-radius:99px;display:flex;align-items:center;gap:5px;background:#f3f5f9;isolation:isolate;
   font:700 12px/1 var(--f-pjs);transition:transform .3s var(--ease),box-shadow .4s var(--ease)}
@@ -408,7 +412,20 @@ html{background:#000}
 .s-mic{position:relative;width:0;height:36px;margin-left:0;border-radius:50%;background:#f3f5f9;color:#15172e;display:grid;place-items:center;overflow:hidden;opacity:0;transform:scale(.5);pointer-events:none;
   transition:width .6s var(--ease),margin .6s var(--ease),opacity .4s var(--ease),transform .6s var(--ease),background .35s var(--ease),color .35s var(--ease)}
 .s-mic svg{width:18px;height:18px;transition:opacity .25s}
-.search.ai .s-mic{width:36px;margin-left:8px;opacity:1;transform:none;pointer-events:auto;transition-delay:.12s}
+.search.ai .s-mic{width:36px;margin-left:0;margin-right:8px;opacity:1;transform:none;pointer-events:auto;transition-delay:.12s;}
+/* AI mode: mic, then "Ask AI" (sends the prompt), then the right-hand button turns into a round close that returns to location search */
+.ai-pill .ask{display:inline-block;max-width:0;overflow:hidden;vertical-align:bottom;white-space:pre;opacity:0;transition:max-width .7s cubic-bezier(.32,.72,0,1),opacity .35s var(--ease)}
+.search.ai .ai-pill .ask{max-width:3em;opacity:1}
+.search.ai-out .s-tools{transition:grid-template-columns .6s cubic-bezier(.65,0,.35,1) .08s,margin .6s cubic-bezier(.65,0,.35,1) .08s,opacity .35s ease!important}  /* fade first, then the gap closes */
+.search.ai-out .ai-pill{transition:transform .5s cubic-bezier(.65,0,.35,1),filter .4s ease,opacity .35s ease!important}
+.search.ai-out .ai-pill::before{transition:opacity .5s var(--ease)}
+.search.ai-out .s-mic{transition:width .6s cubic-bezier(.65,0,.35,1),margin .6s cubic-bezier(.65,0,.35,1),opacity .35s var(--ease),transform .6s cubic-bezier(.65,0,.35,1)}
+.search.ai-out .btn-search{transition:width .7s cubic-bezier(.65,0,.35,1),background .35s var(--ease),color .35s var(--ease),border-radius .5s var(--ease)}
+.search.ai-out .btn-search .cta{transition:opacity .35s var(--ease) .2s}.search.ai-out .btn-search .bx{transition:opacity .25s var(--ease),transform .45s var(--ease)}
+.search.ai .s-tools{transition:grid-template-columns .7s cubic-bezier(.32,.72,0,1),margin .7s cubic-bezier(.32,.72,0,1),opacity .45s var(--ease) .05s}
+.btn-search .bx{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:rotate(-90deg) scale(.6);transition:opacity .3s var(--ease),transform .5s var(--ease);pointer-events:none}
+.btn-search .bx svg{width:16px;height:16px}
+.btn-search .cta{transition:opacity .25s var(--ease)}
 .s-mic:hover{background:#e8ebf1}
 .s-mic .wv{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2px;opacity:0;transition:opacity .25s}
 .s-mic .wv b{width:2.5px;height:12px;border-radius:2px;background:currentColor;animation:wv .9s ease-in-out infinite}
@@ -419,7 +436,7 @@ html{background:#000}
 @keyframes micPulse{0%{box-shadow:0 0 0 0 rgba(157,107,245,.45)}100%{box-shadow:0 0 0 12px rgba(157,107,245,0)}}
 .btn-search{position:relative;isolation:isolate}
 .btn-search::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(100deg,#6b70fd,#9d6bf5 55%,#b86cf2);opacity:0;transition:opacity .55s var(--ease)}
-.btn-search{transition:background .3s var(--ease),color .5s var(--ease),transform .25s var(--ease),box-shadow .35s var(--ease),border-radius .6s var(--ease)}
+.btn-search{transition:background .3s var(--ease),color .5s var(--ease),transform .25s var(--ease),box-shadow .35s var(--ease),border-radius .6s var(--ease),width .7s cubic-bezier(.32,.72,0,1)}
 .search.ai .btn-search{color:#fff;transition:color .45s var(--ease),transform .25s var(--ease),box-shadow .35s var(--ease),border-radius .6s var(--ease)}
 .search.ai .btn-search::before{opacity:1}
 .search.ai .btn-search:hover{box-shadow:0 10px 26px rgba(107,112,253,.38)}
@@ -429,6 +446,9 @@ html{background:#000}
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:aiSpin 4s linear infinite}
 .search.ai{border-radius:40px;width:559px}  /* the prompt widens a little to fit the mic */
 .search.ai .btn-search{border-radius:40px}
+.search.ai .btn-search{width:46px;background:#f3f5f9;color:#15172e;transition:width .7s cubic-bezier(.32,.72,0,1),background .3s var(--ease),color .3s var(--ease),border-radius .6s var(--ease)}
+.search.ai .btn-search::before{opacity:0}.search.ai .btn-search:hover{background:#e8ebf1;box-shadow:none}
+.search.ai .btn-search .cta{opacity:0}.search.ai .btn-search .bx{opacity:1;transform:none}
 .ai-ring{transition:opacity .7s var(--ease),border-radius .6s var(--ease)}
 .search.ai .ai-ring{border-radius:42px;opacity:1;animation:aiReveal 1.1s cubic-bezier(.65,0,.35,1) both}
 @keyframes aiReveal{from{--rv:0deg}to{--rv:360deg}}
@@ -511,8 +531,51 @@ html{background:#000}
 .dp-sl button:hover:not(:disabled):not(.sel){background:#f3f5f9}
 .dp-sl button:disabled{color:#c9ccd3;text-decoration:line-through;cursor:default}
 .dp-sl button.sel{background:#101223;color:#fff}
+/* parking with dates set: compact Location / Check-in / Check-out bar (version 3; version 2 carries its own copy) */
+@media (min-width:1241px){
+html:not(.v2) .search.full{--full:676px;width:676px;height:70px;margin-bottom:-12px;padding:12px 12px 12px 22px;box-shadow:none}
+html:not(.v2) .hero:has(.search.full) .tr-left{filter:none;opacity:1}  /* the compact bar no longer covers the trust row */
+html:not(.v2) .search.full,html:not(.v2) .search.full.open,html:not(.v2) .search.full:focus-within,html:not(.v2) .search.full.open:hover{background:#f6f6f6}
+html:not(.v2) .search.full .s-left{flex:none;width:169px;height:37px;gap:0}
+html:not(.v2) .search.full .s-ic{width:0;opacity:0;overflow:hidden}
+html:not(.v2) .search.full .s-field{height:37px}
+html:not(.v2) .search.full .s-field::before{content:"Location";display:block;font:600 12px/15px var(--f-pjs);color:#8c8c8c}
+html:not(.v2) .search.full .s-field input{inset:auto 0 0 0;height:18px;padding:0;font:700 13px/18px var(--f-pjs);color:#15172e;text-overflow:ellipsis}
+html:not(.v2) .search.full .s-tools,html:not(.v2) .search.full:hover .s-tools,html:not(.v2) .search.full:focus-within .s-tools,html:not(.v2) .search.full.open .s-tools{grid-template-columns:0fr;margin:0;opacity:0}
+html:not(.v2) .search.full .s-dt{height:37px;padding:0;margin-left:33px;gap:4px;border-radius:6px;overflow:visible}
+html:not(.v2) .search.full .s-dt[data-i="0"]{width:102px}.search.full .s-dt[data-i="1"]{width:118px}
+html:not(.v2) .s-dt::before{left:-17px;top:2.5px;bottom:2.5px;background:rgba(208,208,209,.42);opacity:1}
+html:not(.v2) .s-dt:hover::before,html:not(.v2) .s-dt.on::before,html:not(.v2) .s-dt:hover+.s-dt::before,html:not(.v2) .s-dt.on+.s-dt::before{opacity:1}
+html:not(.v2) .s-dt:hover,html:not(.v2) .s-dt.on{background:#ebebec;box-shadow:0 0 0 8px #ebebec}
+html:not(.v2) .s-dt small{font:600 12px/15px var(--f-pjs);color:#8c8c8c}
+html:not(.v2) .s-dt .v{font:700 13px/18px var(--f-pjs);color:#15172e}.s-dt .v svg{display:none}
+html:not(.v2) .search.full .btn-search{width:171px;margin-left:auto}
+html:not(.v2) .search.full.monthly{--full:525px;width:525px}
+html:not(.v2) .search.full.monthly .s-dt[data-i="1"]{width:0;margin-left:0;opacity:0;pointer-events:none;transition:width .6s var(--ease),margin .6s var(--ease),opacity .25s var(--ease)}
+}
+/* parking type pills at the top of the suggestions panel */
+.v2-pt{display:flex;gap:10px;padding:20px 20px 16px;border-bottom:1px solid #f0f0f0}.v2-pt[hidden]{display:none}
+/* Ask AI sits top right of the window, on the parking-type row (level with the list heading when that row is hidden) */
+.sr-askw{position:static}.sr-ask{top:21px}.v2-pt[hidden]~.sr-askw .sr-ask{top:10px}
+.v2-pt button{display:flex;align-items:center;height:32px;padding:4px 14px;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 2px rgba(0,0,0,.03);font:700 13px/24px var(--f-pjs);color:#585353;white-space:nowrap;transition:background .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease)}
+.v2-pt button i{display:grid;place-items:center;width:0;height:16px;margin-right:0;opacity:0;overflow:hidden;transition:width .35s var(--ease),margin .35s var(--ease),opacity .3s var(--ease)}
+.v2-pt button i svg{flex:none;width:16px;height:16px}
+.v2-pt button:hover{background:#f6f6f6;color:#000}
+.v2-pt button[aria-checked="true"]{background:#eee;box-shadow:inset 0 0 0 2px rgba(0,0,0,.08);color:#000}
+.v2-pt button[aria-checked="true"] i{width:16px;margin-right:9px;opacity:1}
+.sr-foot{display:none}
+
 /* AI inside the results window */
 .sr-chips{gap:10px}
+/* Ask AI inside the suggestions window: top right, level with the list heading */
+.sr-askw{position:relative;height:0;z-index:2}
+.sr-ask{position:absolute;z-index:3;right:16px;top:9px;display:flex;align-items:center;gap:6px;height:30px;padding:0 12px 0 10px;border-radius:99px;font:700 13px/1 var(--f-pjs);
+  background:linear-gradient(#fff,#fff) padding-box,linear-gradient(100deg,#6b70fd,#9d6bf5 55%,#0cf0bb) border-box;border:1.5px solid transparent;transition:transform .25s var(--ease),background .3s var(--ease),opacity .3s var(--ease)}
+.sr-ask span{background:linear-gradient(90deg,#6b70fd,#9d6bf5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sr-ask svg{width:14px;height:14px}
+.sr-ask:hover{background:linear-gradient(#f6f5ff,#f6f5ff) padding-box,linear-gradient(100deg,#6b70fd,#9d6bf5 55%,#0cf0bb) border-box}.sr-ask:active{transform:scale(.95)}
+.search.ai .sr-askw{display:none}
+.sr-h{padding-right:120px}  /* keep long headings clear of the pill */
 .chip.aichip{display:flex;align-items:center;gap:5px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(100deg,#6b70fd,#9d6bf5,#0cf0bb) border-box;border:1px solid transparent;padding:5px 12px 5px 10px}
 .chip.aichip span{background:linear-gradient(90deg,#6b70fd,#9d6bf5);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
 .chip.aichip svg{width:13px;height:13px}
@@ -1239,7 +1302,6 @@ body.pk-on .pk-hd{display:flex;align-items:center;flex:1;min-width:0;margin-left
 .v2 .search{width:484px;background:#f6f6f6}
 .v2 .hero-c{z-index:3}.v2 .search.full{width:940px}  /* parking dates: widen like v1 so the location, both dates and the CTA fit inside the bar */
 .v2 .search:not(.full):not(.ai):not(.open):not(:focus-within):hover{background:#f1f2f4}
-.v2 .btn-search{background:#000;color:#fff}.v2 .btn-search.busy::after{border-color:rgba(255,255,255,.25);border-top-color:#fff}.v2 .btn-search:hover{background:#1c1c1c;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
 .v2 .search{transition:background .35s var(--ease),box-shadow .4s var(--ease),transform .7s var(--ease),width .45s var(--ease),height .45s var(--ease),border-radius .6s var(--ease)}
 .v2 .search.open,.v2 .search:focus-within,.v2 .search.open:hover{background:#fff}
 .v2 .tr-left{margin-top:41px;gap:39px;height:53.8px}
@@ -1262,33 +1324,25 @@ body.pk-on .pk-hd{display:flex;align-items:center;flex:1;min-width:0;margin-left
 @media (min-width:1241px){
 .v2 .search.full{--full:676px;width:676px;height:70px;margin-bottom:-12px;padding:12px 12px 12px 22px;box-shadow:none}
 .v2 .search.full,.v2 .search.full.open,.v2 .search.full:focus-within,.v2 .search.full.open:hover{background:#f6f6f6}
-.v2 .hero:has(.search.full) .tr-left{filter:none;opacity:1}
 .v2 .search.full .s-left{flex:none;width:169px;height:37px;gap:0}
 .v2 .search.full .s-ic{width:0;opacity:0;overflow:hidden}
 .v2 .search.full .s-field{height:37px}
 .v2 .search.full .s-field::before{content:"Location";display:block;font:600 12px/15px var(--f-pjs);color:#8c8c8c}
 .v2 .search.full .s-field input{inset:auto 0 0 0;height:18px;padding:0;font:700 13px/18px var(--f-pjs);color:#15172e;text-overflow:ellipsis}
-.v2 .search.full .s-tools,.v2 .search.full:hover .s-tools,.v2 .search.full:focus-within .s-tools,.v2 .search.full.open .s-tools{max-width:0;margin:0;opacity:0}
+.v2 .search.full .s-tools,.v2 .search.full:hover .s-tools,.v2 .search.full:focus-within .s-tools,.v2 .search.full.open .s-tools{grid-template-columns:0fr;margin:0;opacity:0}
 .v2 .search.full .s-dt{height:37px;padding:0;margin-left:33px;gap:4px;border-radius:6px;overflow:visible}
-.v2 .search.full .s-dt[data-i="0"]{width:102px}.v2 .search.full .s-dt[data-i="1"]{width:118px}
+.v2 .search.full .s-dt[data-i="0"]{width:102px}.search.full .s-dt[data-i="1"]{width:118px}
 .v2 .s-dt::before{left:-17px;top:2.5px;bottom:2.5px;background:rgba(208,208,209,.42);opacity:1}
 .v2 .s-dt:hover::before,.v2 .s-dt.on::before,.v2 .s-dt:hover+.s-dt::before,.v2 .s-dt.on+.s-dt::before{opacity:1}
 .v2 .s-dt:hover,.v2 .s-dt.on{background:#ebebec;box-shadow:0 0 0 8px #ebebec}
 .v2 .s-dt small{font:600 12px/15px var(--f-pjs);color:#8c8c8c}
-.v2 .s-dt .v{font:700 13px/18px var(--f-pjs);color:#15172e}.v2 .s-dt .v svg{display:none}
+.v2 .s-dt .v{font:700 13px/18px var(--f-pjs);color:#15172e}.s-dt .v svg{display:none}
 .v2 .search.full .btn-search{width:171px;margin-left:auto}
 .v2 .search.full.monthly{--full:525px;width:525px}
 .v2 .search.full.monthly .s-dt[data-i="1"]{width:0;margin-left:0;opacity:0;pointer-events:none;transition:width .6s var(--ease),margin .6s var(--ease),opacity .25s var(--ease)}
 }
-/* parking type pills at the top of the suggestions panel */
-.v2-pt{display:flex;gap:10px;padding:20px 20px 16px;border-bottom:1px solid #f0f0f0}.v2-pt[hidden]{display:none}
-.v2-pt button{display:flex;align-items:center;height:32px;padding:4px 14px;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 2px rgba(0,0,0,.03);font:700 13px/24px var(--f-pjs);color:#585353;white-space:nowrap;transition:background .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease)}
-.v2-pt button i{display:grid;place-items:center;width:0;height:16px;margin-right:0;opacity:0;overflow:hidden;transition:width .35s var(--ease),margin .35s var(--ease),opacity .3s var(--ease)}
-.v2-pt button i svg{flex:none;width:16px;height:16px}
-.v2-pt button:hover{background:#f6f6f6;color:#000}
-.v2-pt button[aria-checked="true"]{background:#eee;box-shadow:inset 0 0 0 2px rgba(0,0,0,.08);color:#000}
-.v2-pt button[aria-checked="true"] i{width:16px;margin-right:9px;opacity:1}
-.v2 .sr-foot{display:none}
+.v2 .search.ai .btn-search{background:#f3f5f9;color:#15172e}.v2 .search.ai .btn-search:hover{background:#e8ebf1;box-shadow:none}  /* AI mode: the CTA is the close button */
+.v2 .hero:has(.search.full) .tr-left{filter:none;opacity:1}
 </style>
 </head>
 <body>
@@ -1404,11 +1458,11 @@ body.pk-on .pk-hd{display:flex;align-items:center;flex:1;min-width:0;margin-left
           </div>
           <button type="button" class="s-dt" data-i="0" tabindex="-1" aria-haspopup="dialog"><small>Check-in</small><span class="v"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2.5" stroke="currentColor" stroke-width="1.3"/><path d="M2 6.5h12M5.5 1.8v2.4M10.5 1.8v2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>Add date &amp; time</span></span></button>
           <button type="button" class="s-dt" data-i="1" tabindex="-1" aria-haspopup="dialog"><small>Check-out</small><span class="v"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2.5" stroke="currentColor" stroke-width="1.3"/><path d="M2 6.5h12M5.5 1.8v2.4M10.5 1.8v2.4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>Add date &amp; time</span></span></button>
-          <div class="s-tools">
-            <button type="button" class="ai-pill" id="aiPill" aria-pressed="false" title="Ask Way AI"><svg  viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="aiG2" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#6b70fd"/><stop offset=".55" stop-color="#9d6bf5"/><stop offset="1" stop-color="#0cf0bb"/></linearGradient></defs><path d="M10 3.5l1.6 4.4a4 4 0 0 0 2.4 2.4l4.4 1.6-4.4 1.6a4 4 0 0 0-2.4 2.4L10 20.3l-1.6-4.4a4 4 0 0 0-2.4-2.4L1.6 11.9 6 10.3a4 4 0 0 0 2.4-2.4L10 3.5Z" fill="url(#aiG2)"/><path d="M18.5 2.5l.6 1.6a1.6 1.6 0 0 0 1 1l1.6.6-1.6.6a1.6 1.6 0 0 0-1 1l-.6 1.6-.6-1.6a1.6 1.6 0 0 0-1-1l-1.6-.6 1.6-.6a1.6 1.6 0 0 0 1-1l.6-1.6Z" fill="url(#aiG2)"/></svg><span class="g">Ask AI</span></button>
+          <div class="s-tools"><div class="s-tw">
             <button type="button" class="s-mic" id="sMic" tabindex="-1" aria-label="Speak your question"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="7" y="2.5" width="6" height="10" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 9.5a5.5 5.5 0 0 0 11 0M10 15v2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><i class="wv" aria-hidden="true"><b></b><b></b><b></b><b></b></i></button>
-          </div>
-          <button class="btn-search" type="submit"><span class="cta" id="sCta"><span>Find Parking</span></span></button>
+            <button type="button" class="ai-pill" id="aiPill" aria-pressed="false" title="Ask Way AI"><svg  viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="aiG2" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="#6b70fd"/><stop offset=".55" stop-color="#9d6bf5"/><stop offset="1" stop-color="#0cf0bb"/></linearGradient></defs><path d="M10 3.5l1.6 4.4a4 4 0 0 0 2.4 2.4l4.4 1.6-4.4 1.6a4 4 0 0 0-2.4 2.4L10 20.3l-1.6-4.4a4 4 0 0 0-2.4-2.4L1.6 11.9 6 10.3a4 4 0 0 0 2.4-2.4L10 3.5Z" fill="url(#aiG2)"/><path d="M18.5 2.5l.6 1.6a1.6 1.6 0 0 0 1 1l1.6.6-1.6.6a1.6 1.6 0 0 0-1 1l-.6 1.6-.6-1.6a1.6 1.6 0 0 0-1-1l-1.6-.6 1.6-.6a1.6 1.6 0 0 0 1-1l.6-1.6Z" fill="url(#aiG2)"/></svg><span class="g"><span class="ask">Ask </span>AI</span></button>
+          </div></div>
+          <button class="btn-search" type="submit"><span class="cta" id="sCta"><span>Find Parking</span></span><span class="bx"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button>
           <span class="ai-ring" aria-hidden="true"><i></i></span>
           <div class="dp" id="dp" role="dialog" aria-label="Choose date and time" aria-hidden="true"><i class="dp-ar"></i>
             <div class="dp-hd"><b id="dpT">Check-in</b><span class="dp-du" aria-live="polite"><i><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.25" stroke="currentColor" stroke-width="1.8"/><path d="M10 6.2V10l2.6 1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b id="dpDur"></b><small>of parking</small></span></div>
@@ -1420,7 +1474,8 @@ body.pk-on .pk-hd{display:flex;align-items:center;flex:1;min-width:0;margin-left
           </div>
           <div class="sr" id="sr" aria-hidden="true">
             <div class="sr-chips" role="radiogroup" aria-label="Service" id="srChips"></div>
-            <div class="v2-pt" role="radiogroup" aria-label="Parking type"><button type="button" role="radio" data-t="airport" aria-checked="false"><i aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><g transform="matrix(1 0 0 1 0 0)"><g transform="matrix(1 0 0 1 1 1)"><g transform="matrix(1 0 0 1 0 0)"><path d="M7 0C6.4 0 6 0.8 6 1.5L6 5L0 8.5L0 10L6 8.5L6 11.5L4 13L4 14L7 13L10 14L10 13L8 11.5L8 8.5L14 10L14 8.5L8 5L8 1.5C8 0.8 7.6 0 7 0Z" fill-rule="nonzero" fill="currentColor"/></g></g></g></svg></i>Airport</button><button type="button" role="radio" data-t="monthly" aria-checked="false"><i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="2.25" y="3" width="11.5" height="10.75" rx="2.25" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 6.5h11M5.5 1.75v2.5M10.5 1.75v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></i>Monthly</button><button type="button" role="radio" data-t="hourly" aria-checked="true"><i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.75V8l2.25 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Hourly / Daily</button><button type="button" role="radio" data-t="cruise" aria-checked="false"><i aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M2.6 10.8h12.8l-1.7 3.4a1.4 1.4 0 0 1-1.25.8h-6.9a1.4 1.4 0 0 1-1.25-.8l-1.7-3.4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.8 10.8V7.2h8.4v3.6M7 7.2V4.6h4v2.6M9 2.6v2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Cruise</button></div><div class="sr-body" id="srBody" aria-live="polite"></div>
+            <div class="v2-pt" role="radiogroup" aria-label="Parking type"><button type="button" role="radio" data-t="airport" aria-checked="false"><i aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><g transform="matrix(1 0 0 1 0 0)"><g transform="matrix(1 0 0 1 1 1)"><g transform="matrix(1 0 0 1 0 0)"><path d="M7 0C6.4 0 6 0.8 6 1.5L6 5L0 8.5L0 10L6 8.5L6 11.5L4 13L4 14L7 13L10 14L10 13L8 11.5L8 8.5L14 10L14 8.5L8 5L8 1.5C8 0.8 7.6 0 7 0Z" fill-rule="nonzero" fill="currentColor"/></g></g></g></svg></i>Airport</button><button type="button" role="radio" data-t="monthly" aria-checked="false"><i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><rect x="2.25" y="3" width="11.5" height="10.75" rx="2.25" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 6.5h11M5.5 1.75v2.5M10.5 1.75v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></i>Monthly</button><button type="button" role="radio" data-t="hourly" aria-checked="true"><i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.5"/><path d="M8 4.75V8l2.25 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Hourly / Daily</button><button type="button" role="radio" data-t="cruise" aria-checked="false"><i aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M2.6 10.8h12.8l-1.7 3.4a1.4 1.4 0 0 1-1.25.8h-6.9a1.4 1.4 0 0 1-1.25-.8l-1.7-3.4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M4.8 10.8V7.2h8.4v3.6M7 7.2V4.6h4v2.6M9 2.6v2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Cruise</button></div><div class="sr-askw"><button type="button" class="sr-ask" id="srAsk"><span>Ask AI</span></button></div>
+            <div class="sr-body" id="srBody" aria-live="polite"></div>
             <div class="sr-foot">Powered by <img src="data:image/png;base64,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" alt="Google"></div>
             
           </div>
@@ -1786,7 +1841,8 @@ const SR=(()=>{
   const AIPH='Ask Way AI anything…';
   const VSW=[['parking','Parking',`<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><g transform="matrix(1 0 0 1 0 0)"><g transform="matrix(1 0 0 1 2.25 2.25)"><g transform="matrix(1 0 0 1 0.75 0)"><path d="M-0.715 4.524C-0.84 4.919 -0.621 5.34 -0.226 5.465C0.169 5.59 0.59 5.371 0.715 4.976L0 4.75L-0.715 4.524ZM1.2 0.95L0.485 0.724L0.485 0.724L1.2 0.95ZM8.8 0.95L9.515 0.724L9.515 0.724L8.8 0.95ZM9.285 4.976C9.41 5.371 9.831 5.59 10.226 5.465C10.621 5.34 10.84 4.919 10.715 4.524L10 4.75L9.285 4.976ZM1 9.5C1 9.086 0.664 8.75 0.25 8.75C-0.164 8.75 -0.5 9.086 -0.5 9.5L0.25 9.5L1 9.5ZM-0.5 11.5C-0.5 11.914 -0.164 12.25 0.25 12.25C0.664 12.25 1 11.914 1 11.5L0.25 11.5L-0.5 11.5ZM10.5 9.5C10.5 9.086 10.164 8.75 9.75 8.75C9.336 8.75 9 9.086 9 9.5L9.75 9.5L10.5 9.5ZM9 11.5C9 11.914 9.336 12.25 9.75 12.25C10.164 12.25 10.5 11.914 10.5 11.5L9.75 11.5L9 11.5ZM0 4.75L0.715 4.976L1.915 1.176L1.2 0.95L0.485 0.724L-0.715 4.524L0 4.75ZM1.2 0.95L1.915 1.176C1.979 0.975 2.058 0.887 2.118 0.843C2.177 0.799 2.287 0.75 2.5 0.75L2.5 0L2.5 -0.75C2.047 -0.75 1.606 -0.641 1.232 -0.368C0.859 -0.095 0.621 0.292 0.485 0.724L1.2 0.95ZM2.5 0L2.5 0.75L7.5 0.75L7.5 0L7.5 -0.75L2.5 -0.75L2.5 0ZM7.5 0L7.5 0.75C7.713 0.75 7.823 0.799 7.882 0.843C7.942 0.887 8.021 0.975 8.085 1.176L8.8 0.95L9.515 0.724C9.379 0.292 9.141 -0.095 8.768 -0.368C8.394 -0.641 7.953 -0.75 7.5 -0.75L7.5 0ZM8.8 0.95L8.085 1.176L9.285 4.976L10 4.75L10.715 4.524L9.515 0.724L8.8 0.95ZM0.25 9.5L-0.5 9.5L-0.5 11.5L0.25 11.5L1 11.5L1 9.5L0.25 9.5ZM9.75 9.5L9 9.5L9 11.5L9.75 11.5L10.5 11.5L10.5 9.5L9.75 9.5Z" fill="rgba(0,0,0,1)"/></g><g transform="matrix(1 0 0 1 0 4.75)"><path d="M1 0L1 0.75L10.5 0.75L10.5 0L10.5 -0.75L1 -0.75L1 0ZM10.5 0L10.5 0.75C10.718 0.75 10.743 0.804 10.72 0.78C10.696 0.757 10.75 0.782 10.75 1L11.5 1L12.25 1C12.25 0.551 12.137 0.077 11.78 -0.28C11.423 -0.637 10.949 -0.75 10.5 -0.75L10.5 0ZM11.5 1L10.75 1L10.75 3.75L11.5 3.75L12.25 3.75L12.25 1L11.5 1ZM11.5 3.75L10.75 3.75C10.75 3.968 10.696 3.993 10.72 3.97C10.743 3.946 10.718 4 10.5 4L10.5 4.75L10.5 5.5C10.949 5.5 11.423 5.387 11.78 5.03C12.137 4.673 12.25 4.199 12.25 3.75L11.5 3.75ZM10.5 4.75L10.5 4L1 4L1 4.75L1 5.5L10.5 5.5L10.5 4.75ZM1 4.75L1 4C0.782 4 0.757 3.946 0.78 3.97C0.804 3.993 0.75 3.968 0.75 3.75L0 3.75L-0.75 3.75C-0.75 4.199 -0.637 4.673 -0.28 5.03C0.077 5.387 0.551 5.5 1 5.5L1 4.75ZM0 3.75L0.75 3.75L0.75 1L0 1L-0.75 1L-0.75 3.75L0 3.75ZM0 1L0.75 1C0.75 0.782 0.804 0.757 0.78 0.78C0.757 0.804 0.782 0.75 1 0.75L1 0L1 -0.75C0.551 -0.75 0.077 -0.637 -0.28 -0.28C-0.637 0.077 -0.75 0.551 -0.75 1L0 1Z" fill="rgba(0,0,0,1)"/></g><g transform="matrix(1 0 0 1 2 7)"><path d="M0 -0.75C-0.414 -0.75 -0.75 -0.414 -0.75 0C-0.75 0.414 -0.414 0.75 0 0.75L0 0L0 -0.75ZM1 0.75C1.414 0.75 1.75 0.414 1.75 0C1.75 -0.414 1.414 -0.75 1 -0.75L1 0L1 0.75ZM6.5 -0.75C6.086 -0.75 5.75 -0.414 5.75 0C5.75 0.414 6.086 0.75 6.5 0.75L6.5 0L6.5 -0.75ZM7.5 0.75C7.914 0.75 8.25 0.414 8.25 0C8.25 -0.414 7.914 -0.75 7.5 -0.75L7.5 0L7.5 0.75ZM0 0L0 0.75L1 0.75L1 0L1 -0.75L0 -0.75L0 0ZM6.5 0L6.5 0.75L7.5 0.75L7.5 0L7.5 -0.75L6.5 -0.75L6.5 0Z" fill="rgba(0,0,0,1)"/></g></g></g></svg>`],['carwash','Car wash',ICON.c_wash],['gas','Gas',ICON.c_gas],['ev','Ev',ICON.c_ev],['repair','Auto repair',`<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10.2 2.1a3.3 3.3 0 0 0-3.4 4.4l-4.4 4.4a1.45 1.45 0 0 0 2.05 2.05l4.4-4.4a3.3 3.3 0 0 0 4.4-3.4l-1.95 1.95-1.85-.45-.45-1.85 1.95-1.95-.75-.75Z" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg>`]];  // order and labels from SWITCHER.fig
   chips.innerHTML=VSW.map(([k,n,ic])=>`<button type="button" class="chip" role="radio" data-v="${k}" aria-checked="${k===vert}"><span class="vi" aria-hidden="true">${ic}</span>${n}</button>`).join('')
-    +`<button type="button" class="chip aichip" data-ai="1">${$('#aiPill svg').outerHTML.replace(/aiG2/g,'aiG4')}<span>AI</span></button>`;
+;
+  $('#srAsk').insertAdjacentHTML('afterbegin',$('#aiPill svg').outerHTML.replace(/aiG2/g,'aiG4'));
   const norm=t=>t.toLowerCase().replace(/[.,'’\-]/g,' ').replace(/\s+/g,' ').trim();
   const hl=(t,q)=>{const i=t.toLowerCase().indexOf(q.toLowerCase());return i<0?esc(t):esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length))};
   // roller: current label slides up and out while the new one rises from below, in sync
@@ -1922,7 +1978,8 @@ const SR=(()=>{
     dts.forEach((d,i)=>d.classList.toggle('on',form.classList.contains('dates')&&i===which));
     if(fade&&dp.animate)$('#dpBd').animate([{opacity:.25,filter:'blur(4px)',transform:'translateY(4px)'},{opacity:1,filter:'blur(0)',transform:'none'}],{duration:260,easing:'cubic-bezier(.22,1,.36,1)'});
   }
-  function openDp(i){const was=form.classList.contains('dates')?which:-1; which=i; const cur=i?co:ci; view=new Date(cur.getFullYear(),cur.getMonth(),1);
+  function openDp(i){editing(false);try{inp.setSelectionRange(inp.value.length,inp.value.length)}catch(e){}  // a date click ends location editing, so its list folds away
+const was=form.classList.contains('dates')?which:-1; which=i; const cur=i?co:ci; view=new Date(cur.getFullYear(),cur.getMonth(),1);
     // final layout of the 915px bar: fields start at 321px and are 178px wide; the 520px popover centres under the active one
     const W=parseFloat(getComputedStyle(form).getPropertyValue('--full'))||940, tl=form.querySelector('.s-tools'), x0=W-6-160-(tl.offsetWidth+18)-392;
     const cx=[275,418][i], dx=Math.min(Math.max(cx-260,0),W-520); dp.style.setProperty('--dx',dx+'px'); dp.style.setProperty('--ax',(cx-dx-7)+'px');
@@ -1977,6 +2034,8 @@ const SR=(()=>{
     else if(e.key==='Escape'&&form.classList.contains('open')){ e.stopPropagation(); close(); }
   });
   chips.addEventListener('mousedown',e=>e.preventDefault());
+  $('#srAsk').addEventListener('mousedown',e=>e.preventDefault());
+  $('#srAsk').addEventListener('click',()=>{const q=inp.value.trim();setAI(true);inp.focus();if(q)ask(q)});
   chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
     if(b.dataset.ai){const q=inp.value.trim();setAI(true);inp.focus();if(q)ask(q);return}
     vert=b.dataset.v;touched=true;
@@ -2005,7 +2064,7 @@ const SR=(()=>{
       txt.animate([{opacity:0,filter:'blur(4px)',transform:'translateY(6px)'},{opacity:1,filter:'blur(0)',transform:'none'}],{duration:420,easing:'cubic-bezier(.22,1,.36,1)'})}};
   function setAI(on){
     if(on===ai)return; ai=on; aiQ=null; aiNote=''; stopRec();
-    form.classList.toggle('ai',on); form.classList.remove('err'); pill.setAttribute('aria-pressed',on); pill.title=on?'Back to location search':'Ask Way AI';
+    form.classList.toggle('ai',on); form.classList.remove('err'); pill.setAttribute('aria-pressed',on); pill.title=on?'Ask Way AI':'Switch to Way AI'; sBtn.setAttribute('aria-label',on?'Close Way AI':'');if(!on)sBtn.removeAttribute('aria-label');
     mic.tabIndex=on?0:-1; inp.setAttribute('aria-label',on?'Ask Way AI':'Enter location, address, or airport');
     swapTxt(on?AIPH:'Enter location, address, or airport ');
     if(form.classList.contains('open')){inp.placeholder=on?AIPH:V[vert][3];render()}
@@ -2013,7 +2072,9 @@ const SR=(()=>{
     setCta(on?'Ask Way AI':V[vert][1]);
   }
   pill.addEventListener('mousedown',e=>e.preventDefault());
-  pill.addEventListener('click',()=>{setAI(!ai);if(form.classList.contains('open'))inp.focus()});
+  pill.addEventListener('click',()=>{if(ai)return form.requestSubmit();setAI(true);if(form.classList.contains('open'))inp.focus()});
+  const sBtn=form.querySelector('.btn-search');
+  sBtn.addEventListener('click',e=>{if(!ai)return;e.preventDefault();form.classList.add('ai-out');clearTimeout(sBtn.t);sBtn.t=setTimeout(()=>form.classList.remove('ai-out'),850);setAI(false);close();inp.blur();sBtn.blur()});
   /* voice: Web Speech API where the browser has it; the words land in the prompt and are asked when you stop talking */
   const Rec=window.SpeechRecognition||window.webkitSpeechRecognition; let rec=null;
   function stopRec(){if(rec){rec.onend=null;try{rec.abort()}catch(e){}rec=null}mic.classList.remove('rec');mic.setAttribute('aria-label','Speak your question')}
